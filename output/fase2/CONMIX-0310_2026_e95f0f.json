@@ -1,0 +1,177 @@
+{
+ "expediente": "CONMIX-0310/2026",
+ "organo": "Ajuntament de Reus",
+ "titulo": "Subministrament d'un sistema de digitalització i classificació automàtica de documents de l'arxiu en paper de RRHH i d'un xatbot per l'espai laboral",
+ "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "IA",
+   "software"
+  ],
+  "tipo_principal": "IA",
+  "cambio_respecto_fase1": true,
+  "motivo": "Decisión INCLUIDA confirmada: suministro e implantación de un sistema de digitalización/clasificación automática con IA (OCR y modelos de IA) y de un asistente virtual conversacional con IA generativa (RAG), con soporte y mantenimiento en la nube. Se retira la etiqueta 'web': el objeto no es desarrollo de una web o app, sino un producto de IA; el xatbot se integra en el portal del empleado existente (intranet, sistemas municipales on premise). 'Web' aparece solo como adjetivo ('Assistent Virtual web') y por los CPV 72420000/72212220. Es una etiqueta marginal; si se prefiere criterio amplio por CPV, podría mantenerse.",
+  "cita": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 4
+  }
+ },
+ "que_piden": {
+  "texto": "Contrato mixto de suministros y servicios (se rige por suministros, art. 18 LCSP) para: (1) suministrar e instalar un sistema de digitalización y clasificación automática con IA de documentos en papel del archivo de RRHH (unos 3.500 expedientes y 120.000 hojas; el escaneo físico lo hace el Ayuntamiento), con funcionamiento y soporte técnico en la nube durante 1 año; (2) suministrar e instalar un asistente virtual web / xatbot conversacional con IA generativa integrado en el espacio laboral de la intranet municipal, para consultas sobre normativa, instrucciones y convenio laboral. Entrega de los sistemas en 6 meses y 1 año posterior de soporte y mantenimiento en la nube. Sin lotes.",
+  "citas": [
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 5
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 9
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "28.181,76 EUR (duración inicial; valor estimado total 33.818,11 EUR incluyendo modificaciones del 20% = 5.636,35 EUR). Máximos por criterio sin IVA: 18.798,50 + 3.759,70 + 5.623,56",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "importe_con_iva": {
+   "valor": "34.099,93 EUR (presupuesto base de licitación IVA incluido: 27.295,42 EUR los 6 primeros meses de suministro [22.746,19 digitalización + 4.549,24 xatbot] + 6.804,51 EUR el año de soporte y mantenimiento en la nube)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "duracion": {
+   "valor": "1 año y 6 meses desde el día siguiente a la formalización; plazo de entrega 6 meses para los sistemas y 1 año posterior de soporte y mantenimiento en la nube",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 9
+   }
+  },
+  "prorrogas": {
+   "numero": "no consta",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 21
+   }
+  },
+  "forma_pago": {
+   "valor": "Facturación de cada sistema tras el acta de recepción conforme (funcionando e implantado); el soporte y mantenimiento en la nube del sistema de digitalización se factura trimestralmente a servicios prestados. Pago contra factura electrónica en los plazos del art. 198 LCSP.",
+   "cita": {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 35
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Precio suministro e instalación del sistema de digitalización y clasificación automática de documentos del archivo en papel de RRHH (precio máximo 18.798,50 EUR sin IVA)",
+    "puntos": "hasta 67",
+    "como_se_calcula": "Fórmula proporcional de precio (Pi = Pmax * (IMax - Ov) / (IMax - Om))",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   },
+   {
+    "criterio": "Precio suministro e instalación del sistema Asistente Virtual web o Xatbot (precio máximo 3.759,70 EUR sin IVA)",
+    "puntos": "hasta 13",
+    "como_se_calcula": "Misma fórmula proporcional de precio",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   },
+   {
+    "criterio": "Precio de soporte y mantenimiento y del servicio en la nube (precio máximo 5.623,56 EUR sin IVA)",
+    "puntos": "hasta 20",
+    "como_se_calcula": "Misma fórmula proporcional de precio",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Pi = Pmax * (IMax – Ov ) / (IMax – Om)\nEssent:\nPmax = Puntuació màxima del criteri\nPi = Puntuació obtinguda per cada licitador\nOm = Import total més baix ofert pels licitadors (IVA exclòs)\nOv = Import total del licitador que es valora (IVA exclòs)\nIMax = Imports màxim de licitació (IVA exclòs)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 13
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Es consideraran, en principi, com a anormals o desproporcionades quan el preu global ofert resultant de la suma de tots els preus oferts es trobi en algun dels següents supòsits:\n- Quan concorrent un sol licitador, sigui inferior al pressupost base de licitació en més de 25 unitats percentuals.\n- Quan concorrin dos licitadors, la que sigui inferior en més de 20 unitats percentuals a l'altra oferta.\n- Quan concorrin tres licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades. No obstant, s'exclourà pel còmput de l'esmentada mitja l'oferta de quantia més elevada quan sigui superior en més de 10 unitats percentuals a l'esmentada mitja.\n- Quan concorrin quatre o més licitadors, les que siguin inferiors en més de 10 unitats percentuals a la mitja aritmètica de les ofertes presentades. No obstant, si entre elles existeixen ofertes que siguin superiors a l'esmentada mitja en més de 10 unitats percentuals, es procedirà al càlcul d'una nova mitja només amb les ofertes que no es trobin en el supòsit indicat. En tot cas, si el número de les restants ofertes és inferior a tres, la nova mitja es calcularà sobre les tres ofertes de menor quantia.",
+   "umbral": "1 licitador: >25 puntos porcentuales bajo el presupuesto base; 2: >20 p.p. bajo la otra oferta; 3 o más: >10 p.p. bajo la media aritmética (con exclusión de ofertas altas >10 p.p. sobre la media)",
+   "metodo": "Sobre el precio global (suma de todos los precios ofertados), según número de licitadores",
+   "nota": "",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 15
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "Data límit de presentació: 10 dies hàbils a comptar des de l'endemà de la publicació de l'anunci de licitació al perfil del contractant.\nSi l'últim dia del termini de presentació fos inhàbil, aquest s'entendrà prorrogat el primer dia hàbil següent.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 18
+   },
+   "n": 10,
+   "tipo": "habiles",
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Presentación telemática de ofertas (eina «presentació telemàtica d'ofertes») en el Perfil del Contractant del Ajuntament de Reus; sobre único",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 18
+  },
+  "coherente": true,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cataluña",
+   "fecha_calculada": "2026-12-09",
+   "festivos_aplicados": [
+    "2026-12-08 Inmaculada Concepción"
+   ]
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 63
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 47
+  }
+ ],
+ "observaciones": [
+  "Pliegos en catalán; citas y textos literales copiados en catalán (apóstrofos normalizados).",
+  "Procedimiento: abierto simplificado sumario (art. 159.6 LCSP) con solo criterios automáticos (precio, 3 componentes, 100 puntos); sin juicio de valor, aunque se exige documentación técnica en sobre único cuyo incumplimiento es causa de exclusión (PCAP p. 14).",
+  "El XML indica importe sin IVA 28.181,76 y valor estimado 33.818,11, coincidentes con el pliego; el XML no trae importe con IVA (pliego: 34.099,93).",
+  "Duración XML '18 MON' coincide con el pliego (1 año y 6 meses).",
+  "Prórrogas: la cláusula cuarta remite al apartado D del cuadro de características, que no recoge ninguna prórroga; se registra 'no consta'.",
+  "El xatbot se instala exclusivamente sobre sistemas municipales on premise (portal empleado epsilon RH de Grupo Castilla) en 6 meses (PPT p. 5).",
+  "Plazo de presentación relativo a la publicación del anuncio: fecha de publicación XML 2026-11-24 y cierre XML 2026-12-09 23:59; el código debe verificar la coherencia con festivos.",
+  "Etiqueta 'web' retirada respecto a fase 1 (ver clasificacion.motivo); decisión marginal."
+ ]
+}

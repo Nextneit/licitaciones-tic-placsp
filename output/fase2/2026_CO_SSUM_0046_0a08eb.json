@@ -1,0 +1,174 @@
+{
+ "expediente": "2026/CO_SSUM/0046",
+ "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+ "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+ "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": false,
+  "motivo": "El objeto es el soporte y mantenimiento de primer nivel de 10 licencias perpetuas CA-Plex 7 (herramienta de desarrollo de software) para dar mantenimiento al patrimonio de aplicaciones del Ayuntamiento; es renovación de soporte de licencias de software. Se confirma la fase 1.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 2
+  }
+ },
+ "que_piden": {
+  "texto": "Soporte y mantenimiento de primer nivel, en castellano, de 10 licencias perpetuas CA-Plex 7.x propiedad del Ayuntamiento, del 1 de enero de 2027 al 31 de diciembre de 2029. El adjudicatario debe ser distribuidor autorizado de CA-Plex, homologado por Broadcom y acreditar experiencia superior a 2 años. La oferta debe incluir precio total, niveles de servicio del fabricante y consulta al soporte del fabricante. Contrato de suministros, procedimiento abierto supersimplificado.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "44.628,09 € (presupuesto base de licitación sin IVA; valor estimado total 44.628,08 € según el pliego)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "importe_con_iva": {
+   "valor": "54.000,00 € (IVA 9.371,91 €)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "duracion": {
+   "valor": "36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "prorrogas": {
+   "numero": "0",
+   "duracion": "No",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "forma_pago": {
+   "valor": "Pago anual; abonos a cuenta: NO. Anualidades IVA incluido: 18.000 € en 2027, 2028 y 2029",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Oferta económica",
+    "puntos": "75,00 (máximo)",
+    "como_se_calcula": "Fórmula proporcional a la baja (ver formula_precio)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 11
+    }
+   },
+   {
+    "criterio": "Mejoras 2.1: experiencia",
+    "puntos": "10,00",
+    "como_se_calcula": "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 11
+    }
+   },
+   {
+    "criterio": "Mejoras 2.2: consultas fuera del soporte oficial",
+    "puntos": "15,00",
+    "como_se_calcula": "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 11
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima) ... Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 11
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "El Departamento gestor, de acuerdo con lo dispuesto con el artículo 149 de la LCSP 2017, podrá apreciar que la proposición de una empresa no podrá ser cumplida, cuando su oferta económica sea considerada anormal o desproporcionada, en aplicación de los criterios objetivos establecidos en el artículo 85 del RGLCSP.",
+   "umbral": "no consta",
+   "metodo": "no consta",
+   "nota": "remite al art. 85 RGLCAP",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 13
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-16 14:00:00",
+  "regla_pliego": {
+   "texto_literal": "no consta",
+   "cita": {},
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Electrónico, obligatoriamente, a través de la Plataforma de contratación de Euskadi (https://www.contratacion.euskadi.eus), antes de la fecha y hora establecidas en el anuncio de licitación",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 19
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "País Vasco",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [
+  {
+   "campo": "importe con IVA",
+   "valor_xml": "null",
+   "valor_pliego": "54.000,00 €",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  }
+ ],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 65
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 2
+  }
+ ],
+ "observaciones": [
+  "El pliego no fija plazo de presentación de ofertas (remite a la fecha del anuncio de licitación); cierre_xml 2026-12-16 14:00 sin regla verificable en el pliego.",
+  "Incoherencia interna en el pliego: la PPT exige experiencia superior a 2 años (p. 2) mientras que el criterio de mejoras puntúa los años que superen los 5 años (p. 11).",
+  "Pequeña incoherencia interna: valor estimado total 44.628,08 € frente a tipo de licitación 44.628,09 € (p. 6).",
+  "Exención de solvencia económica y técnica (art. 159.6 LCSP) (p. 9). Garantía definitiva 5 % (p. 7). Lotes: no procede (p. 6).",
+  "Los criterios automáticos suman 100 puntos (75 + 10 + 15); la carátula marca no ser 'único criterio precio' (p. 7)."
+ ]
+}

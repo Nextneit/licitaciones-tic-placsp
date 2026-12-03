@@ -1,0 +1,271 @@
+{
+ "expediente": "8004330008-2026-0011604",
+ "organo": "Diputació de Tarragona",
+ "titulo": "Subministrament de la plataforma GLPI en modalitat SaaS (llicències, hosting i manteniment avançat) per a la Diputació de Tarragona i els Consells Comarcals",
+ "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": true,
+  "motivo": "Decisión INCLUIDA confirmada: suscripción de licencias GLPI Network Standard en SaaS/hosting en cloud privado, con configuración de la plataforma operativa (catálogo de servicios, tickets, inventario, base de conocimiento) y mantenimiento avanzado. Se corrige la etiqueta de 'software' a 'licencia' (suscripción de licencias SaaS); no hay desarrollo a medida como prestación obligatoria (los plugins/IA solo puntúan como mejora).",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 3
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro de la plataforma de gestión de tickets GLPI en modalidad SaaS para un máximo de 50 usuarios técnicos (Diputació y tres Consells Comarcals). Incluye licencias GLPI Network Standard, hosting en cloud privado del adjudicatario en el EEE con disponibilidad mínima mensual del 99,00% y mantenimiento avanzado (soporte L-V 8.30-15.00h, copias diarias con retención de 7 días, sesiones informativas). Se exige la plataforma operativa desde el primer día, acceso a datos (réplica de BD y/o API REST) y devolución de la BD al final.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 3
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 5
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 6
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 7
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 8
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "57.600,00 € (presupuesto base de licitación, 4 anualidades de 14.400,00 €; valor estimado 59.904,00 € con modificaciones previstas del 4 %, 2.304,00 €)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 3
+   }
+  },
+  "importe_con_iva": {
+   "valor": "69.696,00 € (IVA 21 %: 12.096,00 €)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 3
+   }
+  },
+  "duracion": {
+   "valor": "4 años; inicio previsto 1 de enero de 2027 (o fecha de formalización si es posterior)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  },
+  "prorrogas": {
+   "numero": "0 (prórroga: NO)",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  },
+  "forma_pago": {
+   "valor": "Pagos anuales al inicio de la suscripción de la licencia (2027, 2028, 2029 y 2030), una vez activadas y comprobadas por los técnicos de la Diputació",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Oferta económica",
+    "puntos": "20",
+    "como_se_calcula": "Fórmula Pv con VP=1 e IL=57.600,00 €; ofertas superiores al importe base excluidas; la mayor baja obtiene 20 puntos; importes sin IVA",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 41
+    }
+   },
+   {
+    "criterio": "Mejora de la disponibilidad de la plataforma",
+    "puntos": "0 a 10",
+    "como_se_calcula": "Según documento oficial del proveedor de nube: Nivel Alto 2 pts (99,01%-99,49%), Avanzado 5 pts (99,50%-99,74%), Excelente 10 pts (>=99,75%)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 41
+    }
+   },
+   {
+    "criterio": "Mejoras de mantenimiento: ampliación del horario de mantenimiento base",
+    "puntos": "hasta 5",
+    "como_se_calcula": "Opciones no acumulables: A 2 pts, B 3,5 pts, C 5 pts (por declaración)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 41
+    }
+   },
+   {
+    "criterio": "Mejoras de mantenimiento: minimización del efecto de las paradas de mantenimiento",
+    "puntos": "hasta 5",
+    "como_se_calcula": "Opciones no acumulables: A 2 pts, B 3,5 pts, C 5 pts",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Mejoras de mantenimiento: política de copias de seguridad",
+    "puntos": "hasta 5",
+    "como_se_calcula": "Opciones no acumulables: A 2 pts, B 3,5 pts, C 5 pts (regla 3-2-1, retención 60 días)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Plugins adicionales: conexión remota integrada",
+    "puntos": "10",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Plugins adicionales: automatización del helpdesk con IA (clasificación y enrutado)",
+    "puntos": "10",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Plugins adicionales: asistente virtual (chatbot IA generativa)",
+    "puntos": "5",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Plugins adicionales: mantenimiento predictivo de activos y análisis de riesgos",
+    "puntos": "5",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Explotación de datos y analítica integrada",
+    "puntos": "10",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 43
+    }
+   },
+   {
+    "criterio": "Integración con SITMUN",
+    "puntos": "5",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 43
+    }
+   },
+   {
+    "criterio": "Notificaciones en tiempo real (móvil/chat)",
+    "puntos": "7",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 43
+    }
+   },
+   {
+    "criterio": "Gestión documental integrada en movilidad",
+    "puntos": "3",
+    "como_se_calcula": "Sí/No por declaración",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 43
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Pv = [1 −(Ov −Om\nIL\n) × ( 1\nVP)] × P  On: VP= 1; IL = 57.600,00 €",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 41
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Si concorre una empresa licitadora, es considera que l’oferta és anormal si compleix els dos criteris següents: Que l’oferta econòmica sigui un 25% més baixa que el pressupost de licitació. Que la puntuació que li correspongui en la resta de criteris d’adjudicació diferents del preu sigui superior al 80% de la puntuació total. // Si concorren dues empreses licitadores, es considera oferta anormal la que compleixi el criteri següent: Que la puntuació total que li correspongui en la suma de punts de tots els criteris d’adjudicació sigui superior en més d’un 20% a la puntuació total més baixa. // Si concorren tres o més empreses licitadores, es considera oferta anormal la que compleixi un dels dos criteris següents: Quan no hi ha cap puntuació per sota del 90% de la mitjana aritmètica de totes les puntuacions: que la puntuació de la oferta sigui superior en més d’un 10% a la mitjana aritmètica de totes les puntuacions. Quan hi ha puntuacions per sota del 90% de la mitjana aritmètica de totes les puntuacions: Que, un cop excloses les puntuacions inferiors al 90% de la mitjana aritmètica de totes les puntuacions, la puntuació de la oferta sigui superior en més d’un 10% a la mitjana aritmètica de les puntuacions que no han estat excloses.",
+   "umbral": "1 licitador: precio 25 % por debajo del presupuesto y resto de criterios >80 % de la puntuación total; 2 licitadores: puntuación total >20 % sobre la más baja; 3 o más: puntuación >10 % sobre la media aritmética (excluidas las inferiores al 90 % de la media)",
+   "metodo": "Basado en la puntuación total (precio y resto de criterios), no solo en el precio",
+   "nota": "Criterio basado en puntuación total; audiencia al licitador con plazo no superior a 5 días hábiles (PCAP cláusula 2.2.9, pág. 17)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": "43-44"
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-02 14:00:00",
+  "regla_pliego": {
+   "texto_literal": "El termini de presentació de proposicions no serà inferior a l’establert a l’art. 159 de la LCSP i es concretarà la data  i hora en l’anunci de licitació publicat en el perfil de contractant.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 13
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Sobre electrónico en la Plataforma de contractació electrònica de la Diputació de Tarragona (https://pdc.diputaciodetarragona.cat/)",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 13
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cataluña",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 53
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 8
+  }
+ ],
+ "observaciones": [
+  "Fecha de cierre del XML (2026-12-02 14:00) anterior a la fecha de referencia 03/12/2026: el plazo de presentación ya habría vencido; verificar si hay ampliación o si la licitación sigue abierta.",
+  "El pliego no fija el plazo de presentación (remite al art. 159 LCSP y a la fecha del anuncio); procedimiento: 'OBERT SIMPLIFICAT ABREUJAT' (PCAP pág. 3). El XML publica la licitación el 2026-11-24.",
+  "Sin lotes: el PCAP justifica no dividir en lotes (pág. 2).",
+  "Sin criterios de juicio de valor: 100 puntos automáticos (20 precio + 80 mejoras). Las mejoras de IA (chatbot, clasificación automática, mantenimiento predictivo) son solo puntuables, no obligatorias; el cuadro de baremo suma 20+10+15+30+15+10=100.",
+  "Incoherencia interna en el pliego: el título/objeto dice SaaS, pero PPT pág. 5-6 indica instancia 'On-Premise' de GLPI aprovisionada en cloud privado del adjudicatario (licencia GLPI Network Standard); no afecta a la clasificación.",
+  "Importe con IVA no consta en el XML (con_iva null); el valor con IVA (69.696,00 €) procede del PCAP.",
+  "Desglose anual del presupuesto (PCAP Anexo II, pág. 32): licencia 3.600 € + hosting 4.800 € + mantenimiento avanzado 6.000 € = 14.400 € sin IVA; plazo de garantía 6 meses; revisión de precios: NO (PCAP pág. 5).",
+  "Baja temeraria: el pliego no remite al RGLCAP sino que define parámetros propios en el Anexo XII (págs. 43-44)."
+ ]
+}

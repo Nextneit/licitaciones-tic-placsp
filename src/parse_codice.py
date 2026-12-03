@@ -48,6 +48,7 @@ def _project(pp):
         "tipo_contrato": _t(pp, f"{L}TypeCode"),
         "cpv": [c.text.strip() for c in pp.findall(f".//{L}ItemClassificationCode") if c.text],
         "importes": _amounts(pp.find(f"{L}BudgetAmount")),
+        "nuts": _t(pp, f"{L}RealizedLocation/{L}CountrySubentityCode"),
         "duracion": (f"{dur.text.strip()} {dur.get('unitCode', '')}".strip() if dur is not None and dur.text else None),
     }
 

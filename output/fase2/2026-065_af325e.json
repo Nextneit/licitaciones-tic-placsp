@@ -1,78 +1,228 @@
 {
-  "expediente": "2026-065",
-  "organo": "Gerencia Calviá 2000",
-  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
-  "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
-  "clasificacion": {
-    "decision": "INCLUIDA",
-    "tipos": ["software", "licencia"],
-    "tipo_principal": "licencia",
-    "cambio_respecto_fase1": true,
-    "motivo": "El objeto es la implantación (análisis funcional, configuración, migración de datos de A3EQUIPO) de la aplicación A3Innuva en modalidad de suscripción SaaS (8 usuarios concurrentes) más soporte y mantenimiento: implantación/configuración de plataforma o licencia SaaS. Se mantiene INCLUIDA; se añade la etiqueta 'licencia' y se fija como principal (fase 1: solo 'software').",
-    "cita": {"documento": "PPT 02_PPT.txt", "pagina": 1}
-  },
-  "que_piden": {
-    "texto": "Suministro en modalidad SaaS (suscripción) de la aplicación A3Innuva Laboral-Nóminas (hasta 800 trabajadores) con el módulo de gestión de la formación y el módulo de WebServices, para 8 usuarios concurrentes. Incluye análisis funcional, configuración, puesta en marcha y migración de datos desde A3EQUIPO en un máximo de 30 días naturales desde el inicio. Además, servicio de soporte y mantenimiento (actualizaciones, cambios legales, atención a usuarios con ANS) y formación durante 3 años. Se exige ser Partner Gold de Wolters Kluwer para A3Innuva.",
-    "citas": [
-      {"documento": "PPT 02_PPT.txt", "pagina": 1},
-      {"documento": "PPT 02_PPT.txt", "pagina": 2},
-      {"documento": "PPT 02_PPT.txt", "pagina": 5},
-      {"documento": "PCAP 01_PCAP.txt", "pagina": 6}
-    ]
-  },
-  "cuanto_pagan": {
-    "importe_sin_iva": {"valor": "60.450,00 € (presupuesto máximo/indicativo para la duración inicial; coincide con el valor estimado)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
-    "importe_con_iva": {"valor": "73.144,50 € (IVA 12.694,50 €)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
-    "duracion": {"valor": "3 años desde la formalización del contrato", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 3}},
-    "prorrogas": {"numero": "No admite prórroga (casilla NO marcada)", "duracion": "no consta", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
-    "forma_pago": {"valor": "Pago en un máximo de 30 días desde la aprobación de la conformidad (conformidad en 30 días desde la entrega efectiva); factura mensual a facturas@calvia2000.es. Anualidades (sin IVA): 2027 22.150 €, 2028 19.150 €, 2029 19.150 €. Revisión de precios: no procede.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 8}}
-  },
-  "baremo": {
-    "criterios_automaticos": [
-      {"criterio": "Valoración económica (precio)", "puntos": "hasta 80 (80 %)", "como_se_calcula": "Proporcional a la oferta más baja: (OfM / OfP) x PUN, siendo PUN los puntos del criterio precio, OfM el importe de la oferta menor válida y OfP el importe de la oferta del licitador. Oferta por precios máximos unitarios según modelo de oferta económica (MODELO OFERTA.xlsx, no leído).", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 12}}
-    ],
-    "criterios_juicio_de_valor": [
-      {"criterio": "2.1 Conocimiento funcional de la aplicación (demostración práctica)", "puntos": "hasta 4", "como_se_calcula": "Escala sobre la demostración grabada: Excelente 100 % (4,0), Buena 75 % (3,0), Suficiente 50 % (2,0), Insuficiente 25 % (1,0), No realizada o inadecuada 0 %.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 12}},
-      {"criterio": "2.2 Diagnóstico y resolución de incidencias", "puntos": "hasta 5", "como_se_calcula": "Se valora la metodología para identificar el origen, comprobar, determinar consecuencias, ejecutar/proponer solución y verificar su resolución. No se detalla escala por niveles.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 13}},
-      {"criterio": "2.3 Conocimiento de normativa laboral, fiscal y de Seguridad Social", "puntos": "hasta 3", "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 %.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 13}},
-      {"criterio": "2.4 Organización del soporte, priorización y escalado de incidencias", "puntos": "hasta 5", "como_se_calcula": "Se valora la metodología de gestión de una incidencia desde recepción hasta cierre (registro, clasificación, prioridad, asignación, incidencias críticas, coordinación, seguimiento). No se detalla escala por niveles.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 13}},
-      {"criterio": "2.5 Comunicación y atención al usuario", "puntos": "hasta 3", "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 % (0,00).", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 14}}
-    ],
-    "formula_precio": {
-      "texto_literal": "(OfM / OfP) x PUN",
-      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 12}
-    },
-    "anormalidad_baja_temeraria": {
-      "texto_literal": "Los indicados reglamentariamente",
-      "umbral": "no consta (remite al desarrollo reglamentario, art. 149 LCSP)",
-      "metodo": "no consta",
-      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 7}
-    }
-  },
-  "cierre": {
-    "fecha": "no consta fecha expresa en el pliego; 15 días naturales desde el día siguiente a la publicación en el perfil del contratante (XML: 2026-12-09)",
-    "hora": "23:59",
-    "lugar_o_medio": "Licitación electrónica (herramienta de presentación electrónica de ofertas); sobre mixto (documentación administrativa + juicio de valor) y sobre de criterios cuantificables automáticamente",
-    "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 6},
-    "coincide_con_xml": true
-  },
-  "lotes": [],
-  "discrepancias_xml_pliego": [
-    {"campo": "titulo (nombre de la aplicación)", "valor_xml": "A3NNUVA", "valor_pliego": "A3INNUVA", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 1}}
+ "expediente": "2026-065",
+ "organo": "Gerencia Calviá 2000",
+ "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "software",
+   "licencia"
   ],
-  "documentos": [
-    {"rol": "PCAP", "fichero": "01_PCAP.txt", "estado": "leido", "paginas": 20},
-    {"rol": "PPT", "fichero": "02_PPT.txt", "estado": "leido", "paginas": 7},
-    {"rol": "ADICIONAL", "fichero": "03_ADICIONAL.txt (20260331_DECLARACION RESPONSABLE.pdf)", "estado": "leido", "paginas": 3},
-    {"rol": "ADICIONAL", "fichero": "MODELO OFERTA.xlsx", "estado": "error", "paginas": 0}
-  ],
-  "incidencias": [
-    "MODELO OFERTA.xlsx no se pudo extraer (formato no soportado: xlsx). Contiene el modelo de oferta económica con los precios máximos unitarios; no se ha podido verificar el desglose de precios unitarios ni la estructura de la oferta económica.",
-    "El PCAP no fija fecha de cierre expresa: solo '15 días naturales desde el día siguiente a la publicación' y hora 23:59. Publicación XML 2026-11-24 + 15 días = 2026-12-09, coherente con el XML (cálculo derivado, no literal del pliego).",
-    "Inconsistencia interna PCAP/PPT: el PPT exige además ISO 27001 y ENS nivel medio (PPT p.1), mientras que el PCAP (solvencia técnica, p.5) solo exige ISO 9001 e ISO 14001.",
-    "Inconsistencia en solvencia económica: el PCAP exige volumen anual de negocio de 90.675,00 € como '1,5 veces el valor anual del valor estimado', pero 90.675 equivale a 1,5 x 60.450 (valor estimado total de 3 años), no a la anualidad (aprox. 20.150 €). Se transcribe tal cual (PCAP p.4).",
-    "El PCAP indica 'Se comunicará con una antelación mínima de XX meses' en prórroga (plantilla sin rellenar), irrelevante al no admitirse prórroga.",
-    "No se establecen criterios de desempate, umbrales mínimos ni fases de procedimiento (campos vacíos en PCAP pp.15-16).",
-    "El adicional 03_ADICIONAL.txt es la declaración responsable (formulario), sin baremo ni fórmulas."
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": true,
+  "motivo": "El objeto es la implantación (análisis funcional, configuración, migración de datos de A3EQUIPO) de la aplicación A3Innuva en modalidad de suscripción SaaS (8 usuarios concurrentes) más soporte y mantenimiento: implantación/configuración de plataforma o licencia SaaS. Se mantiene INCLUIDA; se añade la etiqueta 'licencia' y se fija como principal (fase 1: solo 'software').",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 1
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro en modalidad SaaS (suscripción) de la aplicación A3Innuva Laboral-Nóminas (hasta 800 trabajadores) con el módulo de gestión de la formación y el módulo de WebServices, para 8 usuarios concurrentes. Incluye análisis funcional, configuración, puesta en marcha y migración de datos desde A3EQUIPO en un máximo de 30 días naturales desde el inicio. Además, servicio de soporte y mantenimiento (actualizaciones, cambios legales, atención a usuarios con ANS) y formación durante 3 años. Se exige ser Partner Gold de Wolters Kluwer para A3Innuva.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 5
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
   ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "60.450,00 € (presupuesto máximo/indicativo para la duración inicial; coincide con el valor estimado)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 2
+   }
+  },
+  "importe_con_iva": {
+   "valor": "73.144,50 € (IVA 12.694,50 €)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 2
+   }
+  },
+  "duracion": {
+   "valor": "3 años desde la formalización del contrato",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 3
+   }
+  },
+  "prorrogas": {
+   "numero": "No admite prórroga (casilla NO marcada)",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  },
+  "forma_pago": {
+   "valor": "Pago en un máximo de 30 días desde la aprobación de la conformidad (conformidad en 30 días desde la entrega efectiva); factura mensual a facturas@calvia2000.es. Anualidades (sin IVA): 2027 22.150 €, 2028 19.150 €, 2029 19.150 €. Revisión de precios: no procede.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Valoración económica (precio)",
+    "puntos": "hasta 80 (80 %)",
+    "como_se_calcula": "Proporcional a la oferta más baja: (OfM / OfP) x PUN, siendo PUN los puntos del criterio precio, OfM el importe de la oferta menor válida y OfP el importe de la oferta del licitador. Oferta por precios máximos unitarios según modelo de oferta económica (MODELO OFERTA.xlsx, no leído).",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 12
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [
+   {
+    "criterio": "2.1 Conocimiento funcional de la aplicación (demostración práctica)",
+    "puntos": "hasta 4",
+    "como_se_calcula": "Escala sobre la demostración grabada: Excelente 100 % (4,0), Buena 75 % (3,0), Suficiente 50 % (2,0), Insuficiente 25 % (1,0), No realizada o inadecuada 0 %.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 12
+    }
+   },
+   {
+    "criterio": "2.2 Diagnóstico y resolución de incidencias",
+    "puntos": "hasta 5",
+    "como_se_calcula": "Se valora la metodología para identificar el origen, comprobar, determinar consecuencias, ejecutar/proponer solución y verificar su resolución. No se detalla escala por niveles.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   },
+   {
+    "criterio": "2.3 Conocimiento de normativa laboral, fiscal y de Seguridad Social",
+    "puntos": "hasta 3",
+    "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 %.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   },
+   {
+    "criterio": "2.4 Organización del soporte, priorización y escalado de incidencias",
+    "puntos": "hasta 5",
+    "como_se_calcula": "Se valora la metodología de gestión de una incidencia desde recepción hasta cierre (registro, clasificación, prioridad, asignación, incidencias críticas, coordinación, seguimiento). No se detalla escala por niveles.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 13
+    }
+   },
+   {
+    "criterio": "2.5 Comunicación y atención al usuario",
+    "puntos": "hasta 3",
+    "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 % (0,00).",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 14
+    }
+   }
+  ],
+  "formula_precio": {
+   "texto_literal": "(OfM / OfP) x PUN",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 12
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Los indicados reglamentariamente",
+   "umbral": "no consta (el pliego solo remite al reglamento)",
+   "metodo": "no consta",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 7
+   },
+   "nota": "remite al art. 85 RGLCAP"
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   },
+   "n": 15,
+   "tipo": "naturales",
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Licitación electrónica (herramienta de presentación electrónica de ofertas); sobre mixto (documentación administrativa + juicio de valor) y sobre de criterios cuantificables automáticamente",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 6
+  },
+  "coherente": true,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Baleares",
+   "fecha_calculada": "2026-12-09",
+   "festivos_aplicados": []
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [
+  {
+   "campo": "titulo (nombre de la aplicación)",
+   "valor_xml": "A3NNUVA",
+   "valor_pliego": "A3INNUVA",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 1
+   }
+  }
+ ],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 20
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 7
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "03_ADICIONAL.txt (20260331_DECLARACION RESPONSABLE.pdf)",
+   "estado": "leido",
+   "paginas": 3
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "MODELO OFERTA.xlsx",
+   "estado": "error",
+   "paginas": 0
+  }
+ ],
+ "observaciones": [
+  "El PCAP no fija fecha de cierre expresa: solo '15 días naturales desde el día siguiente a la publicación' y hora 23:59. Publicación XML 2026-11-24 + 15 días = 2026-12-09, coherente con el XML (cálculo derivado, no literal del pliego).",
+  "Inconsistencia interna PCAP/PPT: el PPT exige además ISO 27001 y ENS nivel medio (PPT p.1), mientras que el PCAP (solvencia técnica, p.5) solo exige ISO 9001 e ISO 14001.",
+  "Inconsistencia en solvencia económica: el PCAP exige volumen anual de negocio de 90.675,00 € como '1,5 veces el valor anual del valor estimado', pero 90.675 equivale a 1,5 x 60.450 (valor estimado total de 3 años), no a la anualidad (aprox. 20.150 €). Se transcribe tal cual (PCAP p.4).",
+  "El PCAP indica 'Se comunicará con una antelación mínima de XX meses' en prórroga (plantilla sin rellenar), irrelevante al no admitirse prórroga.",
+  "No se establecen criterios de desempate, umbrales mínimos ni fases de procedimiento (campos vacíos en PCAP pp.15-16).",
+  "El adicional 03_ADICIONAL.txt es la declaración responsable (formulario), sin baremo ni fórmulas.",
+  "Tras añadir el lector de .xlsx se leyó MODELO OFERTA.xlsx (04_ADICIONAL, hoja 1): precios máximos sin IVA: línea 1 suscripción anual A3 INNUVA SaaS, 3 uds x 16.900 €; línea 2 migración de A3EQUIPO, 1 ud x 3.000 €; línea 3 bolsa de 90 horas x 75 €; total 60.450 €, coincide con el importe del PCAP."
+ ]
 }

@@ -1,0 +1,374 @@
+{
+ "expediente": "LIC_000014/2026",
+ "organo": "Servei d'Informàtica Local de Menorca, S.A. (SILME, S.A.)",
+ "titulo": "Subministrament d'equipament informàtic i llicència d'AutoCAD LT",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": false,
+  "motivo": "Contrato mixto en 7 lotes. Solo el lote 4 (licencia AutoCAD LT, 3 años, con actualizaciones y mantenimiento del fabricante) encaja como licencia de software; los lotes 1, 2, 3, 5, 6 y 7 son hardware/accesorios (portátiles, ordenadores, monitor, puntero, mochilas, punto de acceso Wi-Fi) y quedan fuera. Se confirma la fase 1. Tipo principal: el XML/fase 1 daba 'software'; el pliego describe la licencia de un producto comercial, por lo que se anota 'licencia' como principal sin cambiar la decisión.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 8
+  },
+  "lotes_que_cumplen": [
+   4
+  ],
+  "lotes_fuera": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ]
+ },
+ "que_piden": {
+  "texto": "Suministro de equipamiento informático (8 portátiles de gama alta, 2 ordenadores de gama media, 1 monitor, 1 puntero inalámbrico, 5 mochilas y 1 punto de acceso Wi-Fi) y de una licencia de AutoCAD LT por 3 años con actualizaciones, asistencia técnica y mantenimiento oficial del fabricante. Procedimiento abierto simplificado abreviado, un único sobre, 7 lotes adjudicables por separado a un único contratista cada uno.",
+  "citas": [
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 8
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "15.185,56 EUR (total, 7 lotes); lote 4: 1.500,00 EUR",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 3
+   }
+  },
+  "importe_con_iva": {
+   "valor": "18.374,53 EUR (total, 7 lotes); lote 4: 1.815,00 EUR (IVA 21%)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 3
+   }
+  },
+  "duracion": {
+   "valor": "Entrega en 14 días naturales desde la formalización/aceptación del contrato; la licencia del lote 4 es por 3 años",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "prorrogas": {
+   "numero": "no",
+   "duracion": "no aplica",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "forma_pago": {
+   "valor": "Factura por FACE, pago en un máximo de 30 días naturales desde la entrega del suministro de cada lote",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Precio (sin IVA)",
+    "puntos": "100",
+    "como_se_calcula": "Fórmula lineal indicada; los precios incluyen todos los conceptos excepto IVA. Ofertas por encima del precio unitario máximo excluidas. Mismo criterio para todos los lotes.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 6
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Puntuación = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "A l'efecte de qualificar les ofertes que continguin possibles valors anormals o desproporcionats, s'estarà expressament, en funció del nombre d'ofertes presentades, als criteris establerts a l'article 85 del Reial Decret 1098/2001, de 12 d'octubre, pel qual s'aprova el Reglament general de la Llei de Contractes de les Administracions Públiques.",
+   "umbral": "no consta (remite al art. 85 RGLCAP)",
+   "metodo": "Art. 85 RGLCAP según número de ofertas; después procedimiento del art. 149 LCSP",
+   "nota": "remite al art. 85 RGLCAP",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 7
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "El termini de presentació de proposicions serà fins al dia i hora que s'indiquen a l'Anunci de licitació.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Plataforma de Contratación del Sector Público (PLACSP), en formato electrónico, un único sobre",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 13
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Baleares",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [
+  {
+   "lote": 1,
+   "titulo": "Ordinador portàtil gamma alta",
+   "unidades": 8,
+   "precio_unitario_maximo_sin_iva": "1.446,28 €",
+   "importe_sin_iva": {
+    "valor": "11570.24 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "13999.99 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  },
+  {
+   "lote": 2,
+   "titulo": "Ordinador gamma mitjana",
+   "unidades": 2,
+   "precio_unitario_maximo_sin_iva": "815,00 €",
+   "importe_sin_iva": {
+    "valor": "1630.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "1972.30 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  },
+  {
+   "lote": 3,
+   "titulo": "Monitor",
+   "unidades": 1,
+   "precio_unitario_maximo_sin_iva": "124,00 €",
+   "importe_sin_iva": {
+    "valor": "124.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "150.04 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  },
+  {
+   "lote": 4,
+   "titulo": "Llicència de programari AutoCAD LT",
+   "unidades": 1,
+   "precio_unitario_maximo_sin_iva": "1.500,00 €",
+   "importe_sin_iva": {
+    "valor": "1500.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "1815.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": true,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato (entrega por correo electrónico de herramientas y códigos de instalación)",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula",
+   "detalle": "Licencia AutoCAD LT por 3 años, 1 unidad, con acceso a últimas versiones, asistencia técnica y mantenimiento oficial del fabricante, soporte a instalación/activación y garantía de exportación en .dxf",
+   "cita_detalle": {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 8
+   }
+  },
+  {
+   "lote": 5,
+   "titulo": "Dispositiu apuntador sense fil per a presentacions",
+   "unidades": 1,
+   "precio_unitario_maximo_sin_iva": "41,32 €",
+   "importe_sin_iva": {
+    "valor": "41.32 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "50.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  },
+  {
+   "lote": 6,
+   "titulo": "Motxilles de transport per a equips portàtils corporatius",
+   "unidades": 5,
+   "precio_unitario_maximo_sin_iva": "20,00 €",
+   "importe_sin_iva": {
+    "valor": "100.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "121.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  },
+  {
+   "lote": 7,
+   "titulo": "Punt d'accés sense fils corporatiu per a l'ampliació de la xarxa inalàmbrica",
+   "unidades": 1,
+   "precio_unitario_maximo_sin_iva": "220,00 €",
+   "importe_sin_iva": {
+    "valor": "220.00 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "importe_con_iva": {
+    "valor": "266.20 EUR",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 3
+    }
+   },
+   "encaja_en_alcance": false,
+   "plazo_entrega": "14 días naturales desde la formalización/aceptación del contrato",
+   "cita_plazo": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   "baremo": "Igual que el general: solo precio, misma fórmula"
+  }
+ ],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 35
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 20
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "LIC_000014_2026.xml (html)",
+   "estado": "leido",
+   "paginas": 0
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "04_ADICIONAL.txt (ANNEXOS EDITABLES.docx)",
+   "estado": "leido",
+   "paginas": 1
+  }
+ ],
+ "observaciones": [
+  "Pliegos en catalán; los textos literales se copian en catalán.",
+  "El plazo de presentación el PCAP lo remite al Anunci de licitació (no leído): regla_pliego sin n/tipo. El PCAP añade que si el último día es sábado, domingo o festivo se prorroga hasta las 23:59 del primer día hábil siguiente (pág. 14). El XML indica cierre 2026-12-09 23:59 (duración XML '14 DAY').",
+  "Baremo solo por precio y sin diferencias entre lotes; la fórmula usa 'preu de licitació' sin precisar si es por lote o unitario.",
+  "El PCAP incluye el CPV 30237270-2 (maletines para portátiles) que no figura en el XML; el XML repite los mismos 9 CPV en todos los lotes. Sin impacto en la clasificación.",
+  "Sin garantía provisional, definitiva ni complementaria. Sin prórrogas ni modificaciones previstas (valor estimado = presupuesto base).",
+  "Solvencia: el PCAP fija como umbral económico 22.778,34 EUR (1,5 veces el valor estimado, pág. 5) pero indica 'Obligació d'acreditar la solvència: NO X'.",
+  "El PPT habla de 'una (1) licencia' de AutoCAD LT para 3 años; el importe del lote 4 (1.500 EUR sin IVA) se refiere a los 3 años.",
+  "El adjunto LIC_000014_2026.xml (HTML/XML) se leyó con BeautifulSoup: no es el anuncio de licitación sino una plantilla DEUC/ESPD (cuestionario de criterios de exclusión y selección, emitida por el Servicio de Informática Local de Menorca el 2026-11-24 11:33:40). No contiene plazos, importes ni baremo. El plazo de presentación sigue sin constar en el pliego (remite al anuncio)."
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "expediente": "PcPG/2026/829652",
+ "organo": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+ "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+ "enlace_placsp": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": false,
+  "motivo": "Suministro de suscripciones de software comercial (dictado/textualización Invox), CPV 48000000 (paquetes de software). Confirmada solo con título y CPV del XML; sin pliegos.",
+  "cita": {
+   "documento": "XML",
+   "ruta": "titulo / cpv_xml"
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro de suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia (según título del XML). No constan cantidad de licencias, alcance ni requisitos técnicos: los pliegos no están disponibles.",
+  "citas": [
+   {
+    "documento": "XML",
+    "ruta": "titulo"
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "no consta",
+   "motivo": "XML con importes incoherentes (ver importes_xml) y pliegos no descargados",
+   "cita": {
+    "documento": "XML",
+    "ruta": "importes_xml"
+   }
+  },
+  "importe_con_iva": {
+   "valor": "no consta",
+   "cita": {
+    "documento": "XML",
+    "ruta": "importes_xml.con_iva"
+   }
+  },
+  "duracion": {
+   "valor": "no consta",
+   "cita": {
+    "documento": "XML",
+    "ruta": "duracion_xml"
+   }
+  },
+  "prorrogas": {
+   "numero": "no consta",
+   "duracion": "no consta",
+   "cita": {}
+  },
+  "forma_pago": {
+   "valor": "no consta",
+   "cita": {}
+  },
+  "importes_xml": {
+   "valor_estimado": 24000.0,
+   "TaxExclusiveAmount_xml": 29040.0,
+   "TotalAmount_xml": null,
+   "incoherencia": "El campo 'sin IVA' (29.040) es mayor que el valor estimado (24.000). 29.040 = 24.000 x 1,21, lo que sugiere un importe con IVA etiquetado como 'sin IVA', pero no consta en el XML y no se infiere. Cumple < 70.000 € con ambos valores.",
+   "cita": {
+    "documento": "XML",
+    "ruta": "importes_xml.estimado / importes_xml.sin_iva"
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "no consta",
+   "cita": {}
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "no consta",
+   "umbral": "no consta",
+   "metodo": "no consta",
+   "nota": "",
+   "cita": {}
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-11 14:00:00",
+  "regla_pliego": {
+   "texto_literal": "no consta",
+   "cita": {},
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "no consta",
+  "cita_lugar": {},
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Galicia",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [
+  {
+   "lote_id": "0",
+   "titulo": "L0 - AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textu ...",
+   "cita": {
+    "documento": "XML",
+    "ruta": "lotes_xml[0]"
+   }
+  }
+ ],
+ "discrepancias_xml_pliego": [],
+ "documentos": [],
+ "observaciones": [
+  "Pliegos no descargados: el XML de PLACSP no trae URLs de documentos. La ficha está en contratosdegalicia.gal, cuyo robots.txt (user-agent *) tiene 'disallow: /' y solo permite /portada.jsp, /inicio.jsp, /preguntas.jsp, /subscricion e /instrucciones.jsp; la ruta /licitacion?N=… no está permitida, así que no se descargan los pliegos. Todo lo no extraíble del XML figura como 'no consta'.",
+  "Clasificación apoyada solo en título y CPV 48000000; confianza razonable (suscripciones de software comercial), pero el alcance real no está verificado con pliego.",
+  "Lote 0 sin importe ni CPV propios en el XML. Cierre según XML: 2026-12-11 14:00:00 (cierre_xml); no hay regla del pliego para contrastarlo. Procedimiento XML código 9.",
+  "Importes del XML incoherentes: valor estimado 24.000 y 'sin IVA' 29.040 (ver cuanto_pagan.importes_xml)."
+ ]
+}

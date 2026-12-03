@@ -1,0 +1,151 @@
+{
+ "expediente": "2611MS04",
+ "organo": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+ "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+ "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": false,
+  "motivo": "Objeto: \"subministrament de la subscripció de les llicències dels productes de RedHat\" (renovación de suscripciones de software de sistemas/middleware); implantación/suministro de licencias de software.",
+  "cita": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 18
+  }
+ },
+ "que_piden": {
+  "texto": "Renovar por un año más las suscripciones de licencias Red Hat existentes de la CCMA: 17 Red Hat Enterprise Linux Server Standard (nodos físicos o virtuales) y 1 Red Hat JBoss Enterprise Application Platform 16-Core Standard. Las suscripciones actuales están en mantenimiento hasta el 14/01/2027. Solo suministro de suscripciones; no se describen servicios de desarrollo.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 18
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "22.000,00 EUR (valor estimado y presupuesto base de licitación)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 18
+   }
+  },
+  "importe_con_iva": {
+   "valor": "26.620,00 EUR (22.000,00 + 21% IVA)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 18
+   }
+  },
+  "duracion": {
+   "valor": "1 any (durada inicial)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 19
+   }
+  },
+  "prorrogas": {
+   "numero": "no (Pròrrogues: NO)",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 19
+   }
+  },
+  "forma_pago": {
+   "valor": "\"La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l'adjudicatari, el dia 30 del mes següent al de la data de la factura.\" Sin condiciones especiales de pago (apartado K: No).",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Preu (proposició econòmica)",
+    "puntos": "100",
+    "como_se_calcula": "Proporcional a la oferta más baja: P = N·(Om/Ov). Oferta en blanco = precio máximo; oferta a 0 € se considera 1 €; superar el importe máximo de licitación supone exclusión.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 20
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 20
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades, i d’acord amb el que s’estableix a l’article 149 de la LCSP, la Mesa de Contractació apreciarà, en el seu cas, que aquesta proposició no pot ser complida com a conseqüència de la inclusió de valors anormals o desproporcionats.",
+   "umbral": "20% inferior a la media de las ofertas presentadas",
+   "metodo": "Media de las ofertas; justificación en 5 días hábiles desde la notificación; la Mesa puede declararla anormalmente baja y excluirla.",
+   "nota": "",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 21
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 13:00:59",
+  "regla_pliego": {
+   "texto_literal": "Les propostes es podran presentar fins a les 13:00:59 hores del dia 9 de desembre del 2026",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   },
+   "n": null,
+   "tipo": "fecha_expresa",
+   "fecha_expresa": "2026-12-09T13:00:59"
+  },
+  "lugar_o_medio": "Telemático, Plataforma de la Contractació Pública de la Generalitat de Catalunya desde el perfil del contratante de CCMA, SA (Sobre digital)",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 4
+  },
+  "coherente": true,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cataluña",
+   "fecha_calculada": "2026-12-09T13:00:59"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 25
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 1
+  }
+ ],
+ "observaciones": [
+  "Procedimiento: abierto simplificado (PCAP p.1) / \"Obert Més Simplificat\" (cuadro, p.19); tramitación ordinaria.",
+  "Plazo de consultas hasta el 4 de diciembre de 2026 (PCAP p.5).",
+  "El apartado H remite al \"model que s'adjunta com a Annex 4\" para la oferta económica, pero el apartado F y el pliego solo contienen Annex 1 y Annex 2 (oferta económica = Annex 2 según F); incoherencia interna menor.",
+  "Solvencia: \"No aplica\"; garantía definitiva: no; revisión de precios: no; penalidades: no; modificación prevista: no.",
+  "El apartado K de condiciones especiales de pago está en p.22, y la cláusula 16 remite por error al \"apartat J\" (PCAP p.8); no afecta a los datos.",
+  "Valor estimado = importe sin IVA = 22.000 EUR, coherente con no haber prórrogas. XML sin importe con IVA; el pliego lo da (26.620 EUR).",
+  "Unidad de seguimiento: Departament de Ciberseguretat (PCAP p.22)."
+ ]
+}

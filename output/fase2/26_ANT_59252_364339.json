@@ -1,0 +1,189 @@
+{
+ "expediente": "26/ANT/59252",
+ "organo": "Rectorado de la Universidad de Sevilla",
+ "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": false,
+  "motivo": "El objeto es el suministro (renovación anual) de una licencia de software ChemDraw con soporte técnico telefónico y actualizaciones de versión. Es adquisición de licencias de software, sin hardware ni desarrollo; entra como licencia de software.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 1
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro de la licencia Signals ChemDraw University Edition Medium (151 a 300 usuarios) para uso docente en centros de la Universidad de Sevilla, con un año de mantenimiento y soporte. Incluye soporte técnico telefónico durante el contrato y actualización automática de versiones. Es la renovación de la licencia vigente del 11/11/2025 al 10/11/2026.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I)",
+    "pagina": 1
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "21.098,00 EUR",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 06)",
+    "pagina": 1
+   }
+  },
+  "importe_con_iva": {
+   "valor": "25.528,58 EUR (IVA 4.430,58 EUR)",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 06)",
+    "pagina": 1
+   }
+  },
+  "duracion": {
+   "valor": "Entrega/puesta a disposición: 11/11/2026 o fecha de formalización si fuese posterior; duración hasta el 10/11/2027",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 12)",
+    "pagina": 1
+   }
+  },
+  "prorrogas": {
+   "numero": "No procede",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 13)",
+    "pagina": 1
+   }
+  },
+  "forma_pago": {
+   "valor": "Facturación anual anticipada a partir del 1 de enero de 2027",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 16)",
+    "pagina": 1
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Valoración económica del precio",
+    "puntos": "100 (máximo)",
+    "como_se_calcula": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+    "cita": {
+     "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo III)",
+     "pagina": 5
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Puntos = Puntuación máxima x Oferta más baja / Oferta licitador",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo III)",
+    "pagina": 5
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas.",
+   "umbral": "no consta (remite al reglamento)",
+   "metodo": "no consta (remite al reglamento)",
+   "nota": "remite al art. 85 RGLCAP",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo III)",
+    "pagina": 5
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-10 18:00:00",
+  "regla_pliego": {
+   "texto_literal": "Las proposiciones, junto con la documentación preceptiva se presentarán, dentro del plazo señalado en el anuncio",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo II)",
+    "pagina": 4
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público",
+  "cita_lugar": {
+   "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo II)",
+   "pagina": 4
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Andalucía",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [
+  {
+   "campo": "duracion",
+   "valor_xml": "10 MON",
+   "valor_pliego": "Entrega 11/11/2026 (o formalización si posterior); duración hasta el 10/11/2027 (el periodo equivale a 12 meses; con formalización posterior el plazo efectivo sería menor)",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 12)",
+    "pagina": 1
+   }
+  },
+  {
+   "campo": "procedimiento",
+   "valor_xml": "código 14",
+   "valor_pliego": "ABIERTO SIMPLIFICADO CON VALOR ESTIMADO INFERIOR A 60.000 € (el PCAP general habla de procedimiento abierto, con tres sobres; el Anexo II prevé archivo único)",
+   "cita": {
+    "documento": "ADICIONAL 05_ADICIONAL.txt (Anexo I, apartado 02)",
+    "pagina": 1
+   }
+  }
+ ],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 21
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 1
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "03_ADICIONAL.txt (Modelos A, B y C)",
+   "estado": "leido",
+   "paginas": 1
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "04_ADICIONAL.txt (Autorización reajuste anualidades, modelo en blanco)",
+   "estado": "leido",
+   "paginas": 1
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "05_ADICIONAL.txt (Anexos I a IV)",
+   "estado": "leido",
+   "paginas": 7
+  }
+ ],
+ "observaciones": [
+  "El PCAP (01) es el pliego general de suministros de la US; las características específicas (importes, plazos, pago, baremo) están en 05_ADICIONAL (Anexos I, II, III, IV).",
+  "El pliego no fija el plazo de presentación; remite al anuncio, así que cierre.regla_pliego.tipo = null y el cierre sale solo del XML (2026-12-10 18:00).",
+  "Anualidad 2027: 21.098,00 EUR + 4.031,83 EUR (IVA no deducible 9%) = 25.129,83 EUR (RC 25.130,00 EUR), distinta del total con IVA del presupuesto de licitación (25.528,58 EUR).",
+  "Fecha de entrega 11/11/2026 ya anterior a la publicación del anuncio (24/11/2026); el pliego dice 'o fecha de formalización si fuese posterior'.",
+  "Solvencia (Anexo IV): volumen anual de negocios al menos 1 vez el valor estimado (21.098 EUR); experiencia: importe anual acumulado en el año de mayor ejecución >= 50% del valor estimado, en los tres últimos años. No se exige acreditarla si consta en ROLECE o Registro de Licitadores de Andalucía; se permite empresas no inscritas.",
+  "No hay garantía definitiva, ni variantes, ni mejoras, ni prórrogas ni modificaciones previstas.",
+  "El PPT no menciona el número de usuarios fuera del título (151 a 300) ni la marca equivalente; no se evalúa si el suministro está de facto limitado al fabricante o su distribuidor (no consta en los documentos).",
+  "Fase 1 confirmada (INCLUIDA, licencia/software): es solo suministro de licencia con soporte, sin desarrollo."
+ ]
+}

@@ -13,7 +13,12 @@ Carpeta `data/raw/pliegos/<id>/` con:
 - Cada dato lleva su cita: `{"documento": "<rol y nombre del fichero>", "pagina": <n>}`. Si el dato viene del XML: `{"documento": "XML", "ruta": "<campo>"}`.
 - Copia LITERALMENTE (entre comillas, sin parafrasear) la fórmula del precio y el criterio de anormalidad/baja temeraria.
 - Si el pliego contradice al XML, registra ambos valores en `discrepancias_xml_pliego`.
-- Si un documento no se puede leer (formato no soportado, escaneado sin texto), indícalo en `incidencias`; no rellenes por suposición.
+- Si un documento no se puede leer (formato no soportado, "escaneado, no leído"), indícalo en `observaciones`; no rellenes por suposición.
+- Todas las incidencias, dudas y avisos van SOLO en el campo `observaciones` (lista de textos), separado de los 4 bloques.
+- Baja temeraria: copia el texto literal. Si el pliego solo remite al reglamento (p. ej. "los indicados reglamentariamente"), guarda ese texto literal y añade en `nota`: "remite al art. 85 RGLCAP".
+- Fórmulas o tablas que sean imágenes (el texto trae un hueco): indícalo en `observaciones` y en `formula_precio.texto_literal` pon "no consta en texto (imagen, p. X)"; el coordinador las transcribirá después con `render_page_png` y marcará `"fuente": "transcrito de imagen, p. X"`.
+- Duraciones: si el PCAP y el PPT dan duraciones distintas, rellena `cuanto_pagan.duraciones_pcap_ppt` = {"discrepancia": true, "PCAP": {"valor","cita"}, "PPT": {"valor","cita"}}. Si no hay pliegos disponibles, no los busques en portales autonómicos.
+- Cierre: NO calcules tú la coherencia. Rellena `regla_pliego` con el texto literal de la regla del plazo y, si es un plazo relativo, `n` (entero) y `tipo` ("naturales" | "habiles"); si el pliego da una fecha concreta, `tipo`="fecha_expresa" y `fecha_expresa` en ISO; si no hay regla, `tipo`=null. El código calculará `fecha_hora` (del XML) y `coherente` con festivos.
 - Si el baremo o la fórmula están en un anexo, búscalos en los ADICIONAL.
 - Con varios lotes, indica criterios e importes por lote cuando difieran.
 
@@ -40,14 +45,14 @@ Escribe el JSON (UTF-8, indentado) en `output/fase2/<id>.json` con esta forma:
     "criterios_automaticos": [{"criterio": "", "puntos": "", "como_se_calcula": "", "cita": {}}],
     "criterios_juicio_de_valor": [{"criterio": "", "puntos": "", "como_se_calcula": "", "cita": {}}],
     "formula_precio": {"texto_literal": "", "cita": {}},
-    "anormalidad_baja_temeraria": {"texto_literal": "", "umbral": "", "metodo": "", "cita": {}}
+    "anormalidad_baja_temeraria": {"texto_literal": "", "umbral": "", "metodo": "", "nota": "", "cita": {}}
   },
-  "cierre": {"fecha": "", "hora": "", "lugar_o_medio": "", "cita": {}, "coincide_con_xml": true},
+  "cierre": {"fecha_hora": "(lo rellena el código desde el XML)", "regla_pliego": {"texto_literal": "", "cita": {}, "n": null, "tipo": null, "fecha_expresa": null}, "lugar_o_medio": "", "cita_lugar": {}, "coherente": null},
   "lotes": [],
   "discrepancias_xml_pliego": [{"campo": "", "valor_xml": "", "valor_pliego": "", "cita": {}}],
   "documentos": [{"rol": "", "fichero": "", "estado": "leido|error", "paginas": 0}],
-  "incidencias": []
+  "observaciones": []
 }
 ```
 
-Responde solo con un resumen de 5 líneas (ruta del JSON, clasificación final, discrepancias, incidencias).
+Responde solo con un resumen de 5 líneas (ruta del JSON, clasificación final, discrepancias, observaciones).

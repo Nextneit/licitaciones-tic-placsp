@@ -52,13 +52,41 @@ def fase1():
         "expedientes_total": stats["expedientes_total"], "publicados_24_11": stats["publicadas_24_11"],
         "cumplen_importe": sum(1 for r in expedientes if r["importe_eval"]["estado"] == "incluible"),
         "dudosas_sin_importe": [r["folder_id"] for r in expedientes if r["importe_eval"]["estado"] == "dudosa"],
-        "candidatas": len(cands), "incluidas": len(inc), "descartadas": len(cands) - len(inc),
+        "candidatas": len(cands), "incluidas": len(inc),
+        "dudosas": sum(1 for r in cands if r["clasificacion"] == "DUDOSA"),
+        "descartadas": sum(1 for r in cands if r["clasificacion"] == "DESCARTADA"),
         "fronterizas": [flt.to_row(r)["expediente"] for r in cands if flt.to_row(r)["frontera"] == "sí"],
         "verificacion_primer_DOC_CN": dict(reglas), "expedientes_con_DOC_CN_cambiante_entre_versiones": cambian,
     }
     (OUT / "fase1_resumen.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=1), encoding="utf-8")
     (CACHE / "expedientes_24_11.json").write_text(json.dumps(expedientes, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({k: v for k, v in resumen.items() if k != "cobertura"}, ensure_ascii=False, indent=1))
+
+
+def fase2():
+    """Parte determinista: descarga/extrae pliegos de INCLUIDAS y DUDOSAS, escribe contextos y calcula `cierre`
+    en los JSON que ya hayan producido los subagentes (el análisis de los pliegos lo hacen los subagentes)."""
+    from . import extract_pliegos as ep
+    expedientes = json.loads((CACHE / "expedientes_24_11.json").read_text(encoding="utf-8"))
+    cands = flt.classify(flt.stage2(expedientes))
+    sel = [r for r in cands if r["clasificacion"] in ("INCLUIDA", "DUDOSA")]
+    (OUT / "fase2").mkdir(parents=True, exist_ok=True)
+    for r in sel:
+        m = ep.prepare(r)  # secuencial: respeta 1 petición/s por dominio
+        ctx = ep.write_context(r, flt.to_row(r))
+        out = OUT / "fase2" / f"{ep.safe_id(r)}.json"
+        estado = "JSON existente" if out.exists() else "pendiente de subagente"
+        if out.exists():
+            ep.finalize(out, ctx)
+        print(f"{r['folder_id']}: {len(m['documentos'])} documentos, {estado}")
+    # Descartadas tras leer el pliego (JSON existente): se recalcula también el cierre
+    for r in cands:
+        if r["clasificacion"] == "DESCARTADA":
+            out = OUT / "fase2" / f"{ep.safe_id(r)}.json"
+            ctx = ep.DOCS / ep.safe_id(r) / "contexto_xml.json"
+            if out.exists() and ctx.exists():
+                ep.finalize(out, ctx)
+                print(f"{r['folder_id']}: descartada, JSON existente (cierre recalculado)")
 
 
 def main():
@@ -72,6 +100,8 @@ def main():
             if a.fase == "all":
                 print("\nCHECKPOINT de la fase 1: revisa output/candidatas.csv antes de continuar (fase 2 no implementada aún).")
                 break
+        elif f == "2":
+            fase2()
         else:
             sys.exit(f"Fase {f} aún no implementada.")
 

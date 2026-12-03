@@ -27,7 +27,10 @@
   "decision": "INCLUIDA",
   "motivo": "Suministro SaaS de aplicación de RRHH/nóminas con mantenimiento",
   "confianza": "alta",
-  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de re"
+  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de re",
+  "tipos_extra": [
+   "licencia"
+  ]
  },
  "891/2026|G47030721": {
   "decision": "DESCARTADA",
@@ -108,13 +111,19 @@
   "decision": "INCLUIDA",
   "motivo": "Suministro de una plataforma de gestión de clubs de lectura virtuales (software) y licencias de ebooks",
   "confianza": "media",
-  "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura vir"
+  "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura vir",
+  "tipos_extra": [
+   "licencia"
+  ]
  },
  "2026000129/SERV/HAC|L01090597": {
   "decision": "INCLUIDA",
   "motivo": "Mantenimiento de aplicaciones de software (firma biométrica VIDsigner y control de presencia Evalos 8)",
   "confianza": "alta",
-  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas "
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas ",
+  "tipos_extra": [
+   "licencia"
+  ]
  },
  "962/2026|18599_18600_18601": {
   "decision": "DESCARTADA",
@@ -144,7 +153,10 @@
   "decision": "INCLUIDA",
   "motivo": "Plataforma GLPI en modalidad SaaS",
   "confianza": "alta",
-  "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en moda"
+  "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en moda",
+  "tipos_extra": [
+   "licencia"
+  ]
  },
  "914787/26|28027859": {
   "decision": "INCLUIDA",
@@ -162,12 +174,15 @@
   "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i c",
   "tipos_extra": [
    "IA"
+  ],
+  "tipos_quitar": [
+   "web"
   ]
  },
  "PR-2027-50|202037": {
-  "decision": "DUDOSA",
-  "motivo": "Anonimización de documentos (CPV 72512000); no queda claro si hay entregable de software. Confirmar en pliegos (fase 2)",
-  "confianza": "baja",
+  "decision": "DESCARTADA",
+  "motivo": "Fase 2: el PCAP/PPT describen anonimización manual de documentos con pago por unidad (2,12 €); no hay desarrollo de software, web, plataforma ni IA y la herramienta corporativa ya existe (PPT p.2)",
+  "confianza": "alta",
   "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per a"
  },
  "A/SUM-042476/2026|A13002915": {
@@ -186,15 +201,15 @@
   ]
  },
  "006_26001719|16054009": {
-  "decision": "DUDOSA",
-  "motivo": "Oficina técnica de apoyo a proyectos web (CPV 72220000); posible consultoría sin entregable de software. Confirmar en pliegos (fase 2)",
-  "confianza": "baja",
+  "decision": "DESCARTADA",
+  "motivo": "Fase 2: oficina técnica de coordinación de proyectos web con entregables de informes y cuadros de mando; el PPT (p. 5) excluye 'la realització directa de desenvolupaments'. Consultoría sin entregable de software",
+  "confianza": "media",
   "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per d"
  },
  "2026-02|25844_25845_26319": {
-  "decision": "DUDOSA",
-  "motivo": "Servicio integral de comunicación y gestión del entorno digital (CPV 79340000, no TIC); puede incluir desarrollo/gestión web. Confirmar en pliegos (fase 2)",
-  "confianza": "baja",
+  "decision": "DESCARTADA",
+  "motivo": "Fase 2: servicio integral de comunicación (prensa, contenidos, redes, diseño, memorias). La gestión web es 1 de 9 áreas, a cargo de un perfil de marketing/comunicación, y el CRM es solo consultoría funcional. Queda una parte accesoria de mantenimiento web no cuantificada en el pliego",
+  "confianza": "media",
   "añadir": "CPV 79340000 + 'entorno digital' (revisión de exhaustividad)",
   "titulo": "Mobility Lab Vitoria-Gasteiz entorno digital"
  }

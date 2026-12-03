@@ -1,0 +1,185 @@
+{
+ "expediente": "300/2026/00590",
+ "organo": "Área de Gobierno de Cultura, Turismo y Deporte (Ayuntamiento de Madrid; destinataria: Dirección General de Bibliotecas, Archivos y Museos)",
+ "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "software",
+   "licencia"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": true,
+  "motivo": "Se confirma INCLUIDA, pero se añade la etiqueta 'licencia' y el principal pasa de software a licencia: el objeto es el arrendamiento (SaaS) de una plataforma web ya existente con mantenimiento, soporte, personalización y licencias de ebooks; no hay desarrollo a medida. Es frontera: parte del valor son licencias/contenidos (ebooks) y no software.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 1
+  }
+ },
+ "que_piden": {
+  "texto": "Arrendamiento de una plataforma web para gestionar clubes de lectura virtuales (salas, chat, foro, mensajes privados, histórico, buscador, perfiles lector/administrador, personalizable con la imagen corporativa, accesible RD 1112/2018), con al menos 3 clubes simultáneos de 500 usuarios concurrentes cada uno, disponibilidad 24x7 y copias de seguridad diarias. Incluye las licencias de ebooks en préstamo simultáneo (epub, PDF, DRM o streaming; 3 títulos al mes de octubre a junio, hasta 900 usuarios/mes), mantenimiento, soporte de incidencias con tiempos máximos y 12 horas/año de formación.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 3
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "28.820,96 EUR (presupuesto base de licitación sin IVA, 24 meses); valor estimado 57.641,92 EUR sin IVA incluyendo la prórroga",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I)",
+    "pagina": 37
+   }
+  },
+  "importe_con_iva": {
+   "valor": "34.873,36 EUR (IVA 21%: 6.052,40 EUR). Anualidades: 2027 17.436,68 EUR; 2028 17.436,68 EUR",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I)",
+    "pagina": 37
+   }
+  },
+  "duracion": {
+   "valor": "24 meses desde la notificación de la adjudicación, inicio previsto el 1 de diciembre de 2026",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I)",
+    "pagina": 39
+   }
+  },
+  "prorrogas": {
+   "numero": "Podrá prorrogarse (no se indica número de prórrogas)",
+   "duracion": "hasta 24 meses; duración máxima con prórroga 4 años",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I)",
+    "pagina": 39
+   }
+  },
+  "forma_pago": {
+   "valor": "Precio a tanto alzado; factura trimestral por importe del adjudicado dividido entre 8; factura electrónica por FACe si supera 5.000 euros",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I)",
+    "pagina": 38
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Oferta económica",
+    "puntos": "35",
+    "como_se_calcula": "Porcentaje de descuento sobre el PBL sin IVA; 35 puntos al mayor descuento y 0 al que no ofrezca descuento; resto proporcional según fórmula (la fórmula está como imagen y no aparece en el texto extraído; variables Y, M=35, X, K)",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt (Anexo I ap. 14)",
+     "pagina": 40
+    }
+   },
+   {
+    "criterio": "Plazo de resolución de incidencias",
+    "puntos": "hasta 20",
+    "como_se_calcula": "Suma por gravedad. Alta (máx. PPT 3 h): <1h 12; 1-<2h 10; 2-<3h 8. Media (máx. 24 h): <8h 6; 8-<12h 4; 12-<24h 3. Baja (máx. 72 h): <24h 2; 24-<72h 1. Quien no reduzca los máximos del PPT, 0 puntos",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt (Anexo I ap. 14, 2.1)",
+     "pagina": 41
+    }
+   },
+   {
+    "criterio": "Plazo de disponibilidad de libros electrónicos",
+    "puntos": "hasta 15",
+    "como_se_calcula": "<8h 15; 8-<12h 10; 12-<16h 5; 16-<20h 3; 20-<24h 1; 24h 0",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt (Anexo I ap. 14, 2.2)",
+     "pagina": 42
+    }
+   },
+   {
+    "criterio": "Contenidos adicionales de la plataforma",
+    "puntos": "hasta 30",
+    "como_se_calcula": "7,5 puntos cada uno: alojamiento de audiovisuales (mp3, mp4, AVI, MOV); sala de videoconferencia; programación de contenidos de lecturas, actividades, chat y foros en las salas; foro permanente general independiente. 0 si no ofrece ninguno",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt (Anexo I ap. 14, 2.3)",
+     "pagina": 43
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Y = M x (X / K). Siendo: Y: Puntuación resultante de la oferta a valorar. M = Máxima puntuación a otorgar (35 puntos). X: Descuento ofertado sobre el PBL sin IVA. K: Mayor descuento ofertado de las ofertas admitidas. En todos los casos se entiende IVA excluido. (Se asignan 35 puntos a la proposición que oferte el mayor porcentaje de descuento y cero puntos a la que no ofrezca descuento; el resto se valora proporcionalmente.)",
+   "fuente": "transcrito de imagen, p. 41",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I ap. 14)",
+    "pagina": 41
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "\"Se considerarán, en principio, anormalmente bajas desproporcionadas o temerarias las ofertas cuyas bajas se encuentren en los siguientes supuestos: - Cuando, concurriendo un solo licitador, la baja total de su oferta sea superior a 25 unidades porcentuales. - Cuando concurran dos licitadores, la oferta cuya baja total supere en 20 unidades porcentuales a la baja total de la otra oferta. - Cuando concurran tres o más licitadores, las ofertas cuya baja total exceda al menos en 10 unidades porcentuales a la media aritmética de las bajas totales de todas las ofertas admitidas.\"",
+   "umbral": "1 licitador: baja total > 25 puntos porcentuales; 2 licitadores: superar en 20 puntos a la otra; 3 o más: exceder en al menos 10 puntos la media aritmética de las bajas totales",
+   "metodo": "Baja total = baja en precio + bajas adicionales por mejoras en incidencias (0,02%-0,40% según tramo), disponibilidad de ebooks (0,10%-0,50%) y contenidos adicionales (0,10% cada uno). Justificación en 5 días hábiles desde el requerimiento",
+   "nota": "",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt (Anexo I ap. 15)",
+    "pagina": 44
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-11 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "\"De conformidad con el artículo 159 LCSP, las proposiciones deberán presentarse en los términos que figuren en el anuncio de licitación.\"",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 11
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Medio electrónico (PLACSP), en un único sobre/archivo electrónico de declaración responsable y oferta de criterios valorables en cifras o porcentajes; posible envío en dos fases (huella hash y oferta en 24 h)",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 11
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Madrid",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 60
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 14
+  }
+ ],
+ "observaciones": [
+  "Contrato sin lotes (Anexo I 1.4, p. 35).",
+  "El pliego no fija plazo de presentación; remite al anuncio de licitación (cierre solo en XML: 2026-12-11 23:59).",
+  "Procedimiento abierto simplificado sumario; criterios 100% automáticos, sin juicio de valor.",
+  "Anexo I indica 'Incluye mantenimiento: NO' en el presupuesto, mientras el PPT (obj. y ap. 3) incluye el mantenimiento de la plataforma; revisar.",
+  "Es un arrendamiento/suministro (CPV 30211300 Plataformas informáticas) con gran componente de licencias de contenidos; sin desarrollo a medida. Clasificación frontera: mantenida INCLUIDA por ser SaaS.",
+  "Prórroga: 'Podrá prorrogarse hasta 24 meses'; el XML solo da 24 MON de duración y el valor estimado (57.641,92) equivale a 2 x PBL, es decir incluye la prórroga. Coherente.",
+  "Condición especial de ejecución social: formación de al menos 3 h al personal de asistencia técnica en los 3 primeros meses (p. 45).",
+  "Aviso: el inicio previsto (1 dic 2026) es anterior al cierre de ofertas (11 dic 2026) y a la adjudicación; las anualidades solo recogen 2027 y 2028 (2026: 0,00 EUR).",
+  "Fórmula del precio transcrita de imagen (p. 41, el texto introductorio está en la p. 40): página renderizada a PNG y leída visualmente (sin OCR automático)."
+ ]
+}

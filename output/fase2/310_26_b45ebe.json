@@ -1,0 +1,225 @@
+{
+ "expediente": "310/26",
+ "organo": "Junta de Gobierno del Ayuntamiento de Santander (XML); el Cuadro indica como órgano de contratación al Concejal de Economía, Contratación, Compras y Fondos Europeos por delegación de la Junta de Gobierno Local",
+ "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": true,
+  "motivo": "Se confirma INCLUIDA. Cambio menor: el tipo principal pasa de 'software' a 'licencia', porque la prestación principal es el suministro/renovación de licencias DocuWare (on-premise) con actualizaciones y soporte de fabricante; la bolsa de 50 h de consultoría técnica (actualización, adaptación o migración de la plataforma) es accesoria. Es un suministro de licencias de software, sin desarrollo a medida.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 1
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro, renovación y mantenimiento durante 36 meses de las licencias DocuWare (plataforma de gestión documental on-premise ya implantada: archivadores, Desktop Apps, procesamiento, Autoindex, usuarios, auditoría, integraciones), con actualizaciones, mantenimiento de fabricante y soporte asociado. Incluye con carácter accesorio una bolsa de 50 horas de consultoría técnica para actualización, adaptación o migración de la plataforma. Se exige mantener el modelo on-premise sin migrar a cloud/SaaS, y el adjudicatario debe ser partner oficial DocuWare (nivel Gold o equivalente), con ISO 27001 e ISO 9001.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 3
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 4
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 5
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 6
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "23.170,00 EUR (licencias 2027: 5.600; 2028: 5.720; 2029: 5.850; bolsa de 50 horas: 6.000)",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 4
+   }
+  },
+  "importe_con_iva": {
+   "valor": "28.035,70 EUR (IVA 21 %: 4.865,70 EUR)",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 4
+   }
+  },
+  "duracion": {
+   "valor": "36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 5
+   }
+  },
+  "prorrogas": {
+   "numero": "no procede (ampliación de plazo: no procede; no se prevén modificaciones)",
+   "duracion": "no consta",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 5
+   }
+  },
+  "forma_pago": {
+   "valor": "Una única factura por cada año de licencia, más las horas técnicas que se utilicen, que deberán quedar justificadas (parte de trabajo). Factura por FACe o sede electrónica, conformada por el responsable del servicio. Valor estimado igual al presupuesto de licitación (23.170 EUR). Revisión de precios: no procede.",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 14
+   }
+  },
+  "duraciones_pcap_ppt": {
+   "discrepancia": true,
+   "PCAP": {
+    "valor": "36 meses, a contar desde la fecha de aceptación de la resolución de adjudicación por el adjudicatario (Cuadro de características, que forma parte del pliego)",
+    "cita": {
+     "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+     "pagina": 5
+    }
+   },
+   "PPT": {
+    "valor": "Periodo de ejecución: 1 de enero de 2027 - 31 de diciembre de 2029",
+    "cita": {
+     "documento": "PPT 02_PPT.txt",
+     "pagina": 1
+    }
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Precio",
+    "puntos": "hasta 75",
+    "como_se_calcula": "P = 75 * (PL-Pov) / (PL-Pob)",
+    "cita": {
+     "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+     "pagina": 8
+    }
+   },
+   {
+    "criterio": "Experiencia en DocuWare: años de Partner acreditada",
+    "puntos": "hasta 10 (dentro del bloque de 25 puntos)",
+    "como_se_calcula": "Más de 5 años: 2 puntos; más de 10: 5; más de 15: 8; más de 20: 10",
+    "cita": {
+     "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+     "pagina": 9
+    }
+   },
+   {
+    "criterio": "Experiencia acreditada en entornos on premise de complejidad equivalente",
+    "puntos": "hasta 10 (dentro del bloque de 25 puntos)",
+    "como_se_calcula": "1 o 2 entornos: 2 puntos; 3 o 4: 4; 6 o 7: 8; 8 o más: 10 (el pliego no puntúa expresamente 5 entornos)",
+    "cita": {
+     "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+     "pagina": 9
+    }
+   },
+   {
+    "criterio": "Disponibilidad de personal técnico certificado",
+    "puntos": "hasta 5 (dentro del bloque de 25 puntos)",
+    "como_se_calcula": "1 técnico: 1 punto; 2: 3; 3: 4; 4 o más: 5",
+    "cita": {
+     "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+     "pagina": 10
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "P = 75 * (PL-Pov) / (PL-Pob)\nDonde:\nP = puntuación.\nPL = precio de licitación.\nPov = precio de la oferta a valorar.\nPob = precio de la oferta más baja.",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 8
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Se considerará que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas.",
+   "umbral": "más de 10 unidades porcentuales por debajo de la media aritmética de las ofertas admitidas",
+   "metodo": "Media aritmética de las ofertas admitidas; procedimiento del art. 149 LCSP",
+   "nota": "",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 11
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-10 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "PROCEDIMIENTO ABIERTO SÚPER-SIMPLIFICADO (Artículo 159.6 LCSP). 10 días hábiles desde publicación. El plazo finaliza a las 23:59 horas.",
+   "cita": {
+    "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+    "pagina": 6
+   },
+   "n": 10,
+   "tipo": "habiles",
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Formato electrónico: Plataforma de Contratación del Sector Público (un único sobre/archivo electrónico)",
+  "cita_lugar": {
+   "documento": "ADICIONAL 03_ADICIONAL.txt (Cuadro de características)",
+   "pagina": 7
+  },
+  "coherente": true,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cantabria",
+   "fecha_calculada": "2026-12-10",
+   "festivos_aplicados": [
+    "2026-12-07 Día de la Constitución (traslado al lunes)",
+    "2026-12-08 Inmaculada Concepción"
+   ]
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 38
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 6
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "03_ADICIONAL.txt (Cuadro de características)",
+   "estado": "leido",
+   "paginas": 19
+  },
+  {
+   "rol": "ADICIONAL",
+   "fichero": "04_ADICIONAL.txt (Anexos: DEUC y modelo de proposición económica)",
+   "estado": "leido",
+   "paginas": 2
+  }
+ ],
+ "observaciones": [
+  "El PCAP (01_PCAP.txt) es un pliego tipo genérico; los datos específicos (objeto, precio, baremo, plazos, anormalidad) están en el Cuadro de características (03_ADICIONAL).",
+  "Inconsistencia interna: el PPT fija ejecución 1/1/2027-31/12/2029, mientras el Cuadro (apartados 7 y 25) la cuenta desde la aceptación de la adjudicación; no es discrepancia con el XML pero conviene vigilarla.",
+  "Baremo: los 25 puntos de 'Experiencia' suman 10 (años de partner) + 10 (entornos on premise) + 5 (técnicos certificados) = 25. El tramo de 5 entornos on premise no está puntuado (laguna del pliego). El título del criterio dice 'experiencia de años en DocuWare' y el Anexo II pide 'años de partner acreditada', 'entornos on premise' y 'técnicos'.",
+  "Criterios no cuantificables por fórmula: 'no se establecen'; todos los criterios son automáticos (75 precio + 25 experiencia/medios).",
+  "Solvencia económica y técnica: no se exige acreditación (art. 159.6 b LCSP). Sin garantía definitiva ni provisional ni plazo de garantía. Subcontratación no permitida. Contrato no sujeto a regulación armonizada ni a recurso especial.",
+  "El PPT (13.2) exige ser partner oficial DocuWare nivel Gold o equivalente, e ISO 27001 e ISO 9001; pliego muy orientado a continuidad del proveedor actual/partner (posible exclusividad, 13.3 carta del fabricante).",
+  "Anexo II (oferta): licencias 36 meses, precio hora y bolsa de 50 horas, total y total con IVA, más los tres datos de experiencia. Hay precio hora, pero la fórmula de precio se aplica sobre 'precio de licitación'/'oferta' (no precisa si el total o solo parte).",
+  "Plazo de presentación: 10 días hábiles desde la publicación (PCAP p.5 admite 5 días hábiles en compras corrientes, pero el Cuadro fija 10). Tramitación anticipada: sí; procedimiento abierto súper-simplificado (art. 159.6 LCSP).",
+  "PCAP revisado solo por sus cláusulas pertinentes (procedimiento, publicidad, anormalidad, prórroga, sobres); no se detectaron contradicciones con el Cuadro en esos puntos."
+ ]
+}

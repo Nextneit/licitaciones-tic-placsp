@@ -1,0 +1,206 @@
+{
+ "expediente": "914787/26",
+ "organo": "Àrea Metropolitana de Barcelona",
+ "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+ "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": false,
+  "motivo": "El objeto es el suministro de suscripciones de licencias de software (BIMcollab Zoom Pro, 2 licencias flotantes, y BIMcollab Nexus Premium Plan, 50 usuarios). Es suministro de licencias SaaS/software, sin desarrollo ni servicios de implantación. Entra en 'implantación y configuración de plataformas o licencias de software'. Fase 1 daba tipo_principal 'software'; se propone 'licencia' como principal sin cambiar la decisión.",
+  "cita": {
+   "documento": "PPT 02_PPT.txt",
+   "pagina": 2
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro de suscripciones de licencias de los programas BIMcollab Zoom Pro (2 licencias concurrentes o flotantes) y BIMcollab Nexus Premium Plan (50 usuarios), para renovar las suscripciones existentes de la metodología BIM del AMB. Duración de 36 meses, sin prórroga. El licitador debe ser distribuidor autorizado de BIMcollab (certificado de KUBUS B.V.). Entrega en la sede del AMB.",
+  "citas": [
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 14
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "32.793,00 EUR (presupuesto máximo de licitación; valor estimado igual, IVA excluido)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "importe_con_iva": {
+   "valor": "39.679,53 EUR (32.793,00 + 6.886,53 de IVA al 21 %)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  "duracion": {
+   "valor": "3 años (36 meses)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 7
+   }
+  },
+  "prorrogas": {
+   "numero": "0",
+   "duracion": "no prevé ninguna prórroga",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 7
+   }
+  },
+  "forma_pago": {
+   "valor": "Una factura por cada una de las tres anualidades contratadas, previa autorización del responsable del contrato tras verificar el suministro de las licencias; factura a presentar en el registro del AMB en un máximo de dos días naturales desde el suministro; pago según art. 216 LCSP. Consignación: 13.226,51 EUR/año en 2027, 2028 y 2029.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 17
+   }
+  },
+  "tablas_transcritas_de_imagen": {
+   "fuente": "transcrito de imagen, p. 6",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   },
+   "valor_estimado_5_3": {
+    "Cost": "32.793,00 €",
+    "Possibles modificacions": "0,00 €",
+    "Possibles pròrrogues": "0,00 €",
+    "Valor estimat": "32.793,00 €"
+   },
+   "preus_de_mercat_5_4_sin_iva": [
+    {
+     "concepte": "BIMcollab Nexus Premium Plan / 50 usuaris",
+     "preu_any": "8.371,00 €",
+     "total_3_anys": "25.113,00 €"
+    },
+    {
+     "concepte": "BIMcollab ZOOM / 2 llicències concurrents",
+     "preu_any": "2.560,00 €",
+     "total_3_anys": "7.680,00 €"
+    },
+    {
+     "concepte": "TOTAL",
+     "preu_any": "10.931,00 €",
+     "total_3_anys": "32.793,00 €"
+    }
+   ],
+   "pbl_5_4": "32.793,00 euros + 6.886,53 euros (21 % de l'IVA) = 39.679,53 euros"
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Import total (IVA exclòs) del subministrament de les subscripcions de programari BimCollab",
+    "puntos": "100",
+    "como_se_calcula": "Proporcionalidad según fórmula (ver formula_precio): oferta de importe total mínimo = 100 puntos; oferta igual al importe de referencia = 0 puntos; oferta que exceda el importe de referencia = excluida.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 7
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "Pot = ((Pr − Of) / (Pr − Oe)) * 100, donde Pr = preu de referència de l'expedient; Oe = preu de l'oferta més econòmica; Of = preu de l'oferta analitzada. Oferta amb l'import total mínim: 100 punts. Oferta amb l'import total coincident amb l'import de referència de l'expedient: 0 punts. Oferta que excedeixi l'import de referència de l'expedient: exclosa.",
+   "fuente": "transcrito de imagen, p. 8",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "\"D'acord amb el que estableix l'article 149 de la LCSP, es considerarà i es calcularà les possibles ofertes anormalment baixes d'acord amb els paràmetres establerts a l'art. 85 del RGLCAP.\"",
+   "umbral": "no consta (remite al reglamento)",
+   "metodo": "art. 85 RGLCAP",
+   "nota": "remite al art. 85 RGLCAP",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 14:00:00",
+  "regla_pliego": {
+   "texto_literal": "\"Les propostes s'han de presentar en la forma, el termini i el lloc indicats a l'anunci de la licitació.\"",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Presentación electrónica en un único sobre digital (\"SOBRE ÚNIC\") a través de la Plataforma de Serveis de Contractació Pública (contractaciopublica.cat), perfil AMB",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 9
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cataluña",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [
+  {
+   "campo": "importe_con_iva",
+   "valor_xml": "null",
+   "valor_pliego": "39.679,53 EUR",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 6
+   }
+  },
+  {
+   "campo": "numero de expediente (PPT)",
+   "valor_xml": "914787/26",
+   "valor_pliego": "PPT indica 'Exp.914778/2026' (PCAP indica 914787/26)",
+   "cita": {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   }
+  }
+ ],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 27
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 2
+  }
+ ],
+ "observaciones": [
+  "Pliegos en catalán; datos traducidos al castellano, textos literales en catalán.",
+  "El pliego no fija regla de plazo de presentación; remite al anuncio de licitación. El cierre se toma del XML (2026-12-09 14:00).",
+  "Procedimiento: abierto simplificado abreviado, criterio único de precio (100 puntos).",
+  "Solvencia: volumen anual de negocios mínimo 22.802,00 EUR (IVA no incluido); solvencia técnica: ser distribuidor autorizado de BIMcollab con certificado de KUBUS B.V. (PCAP p. 5). Requisito restrictivo para posibles licitadores.",
+  "Adjudicación sometida a condición suspensiva de aprobación definitiva del presupuesto de 2027 (PCAP p. 7).",
+  "Sin ficheros ADICIONAL; no hay anexos con baremo.",
+  "Fórmula del precio (cláusula 10, p. 8) y tablas de las cláusulas 5.3 y 5.4 (p. 6) transcritas de imagen: se renderizaron las páginas a PNG y se leyeron visualmente (sin OCR automático)."
+ ]
+}

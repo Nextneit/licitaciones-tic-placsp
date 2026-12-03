@@ -1,0 +1,214 @@
+{
+ "expediente": "006_26001719",
+ "organo": "Institut de Cultura de Barcelona",
+ "titulo": "Servei d'oficina tècnica especialitzada en la planificació, coordinació i seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la ciutadania, i suport a la definició de solucions tecnològiques en l'àmbit digital",
+ "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+ "clasificacion": {
+  "decision": "DESCARTADA",
+  "tipos": [],
+  "tipo_principal": "",
+  "cambio_respecto_fase1": true,
+  "motivo": "Es una oficina técnica de gestión/coordinación de proyectos (PMO) y asesoría tecnológica con entregables de informes, cuadros de mando y documentación; el propio PPT excluye el desarrollo: \"El servei definit en aquest contracte no inclou la realització directa de desenvolupaments, sense perjudici del suport en la seva definició, coordinació i validació per part de l'oficina tècnica.\" Es consultoría sin entregable de software (CPV 72220000, consultoría en sistemas), por lo que cae en FUERA. Fase 1 la dejó DUDOSA (software|web).",
+  "cita": {
+   "documento": "02_PPT.txt (PPT)",
+   "pagina": 5
+  }
+ },
+ "que_piden": {
+  "texto": "Servicio de oficina técnica con un equipo mínimo de dos perfiles (sénior coordinador y júnior, ingeniería informática, conocimiento de Drupal 10+) para coordinar y hacer seguimiento de los proyectos web del ICUB (incluido el web del Festival Grec y unos tres proyectos anuales más), reporting mensual mediante Microsoft 365/Planner, y apoyo en el análisis y definición conceptual de soluciones tecnológicas y en el control del contrato de mantenimiento web. No incluye desarrollo directo; los equipos y proveedores de desarrollo son terceros.",
+  "citas": [
+   {
+    "documento": "02_PPT.txt (PPT)",
+    "pagina": 1
+   },
+   {
+    "documento": "02_PPT.txt (PPT)",
+    "pagina": 3
+   },
+   {
+    "documento": "02_PPT.txt (PPT)",
+    "pagina": 4
+   },
+   {
+    "documento": "02_PPT.txt (PPT)",
+    "pagina": 5
+   },
+   {
+    "documento": "02_PPT.txt (PPT)",
+    "pagina": 8
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "57.953,80 EUR (PBL, 1 año); valor estimado del contrato 278.178,24 EUR sin IVA incl. prórrogas",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 4
+   }
+  },
+  "importe_con_iva": {
+   "valor": "70.124,10 EUR (IVA 21%: 12.170,30 EUR)",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 4
+   }
+  },
+  "duracion": {
+   "valor": "1 año desde el 1 de enero de 2027 o desde la fecha del acta de inicio si es posterior",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 7
+   }
+  },
+  "prorrogas": {
+   "numero": "no consta número; prórroga hasta 3 años adicionales",
+   "duracion": "hasta 3 años en total (más hasta 9 meses por art. 29.4 LCSP en caso de retraso en nuevo contrato)",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 7
+   }
+  },
+  "forma_pago": {
+   "valor": "Precios unitarios máximos: 66,44 EUR/h ingeniero sénior/coordinador y 27,18 EUR/h ingeniero júnior. Factura electrónica mensual por las prestaciones del mes, conformada en máx. 10 días naturales.",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 28
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "C1 Oferta económica (precio/hora sénior 15 pts, júnior 10 pts)",
+    "puntos": "25",
+    "como_se_calcula": "Máxima puntuación al precio unitario más bajo admisible; resto por fórmula municipal (imagen, no extraída del texto). Máximos 66,44 y 27,18 EUR/h; precios válidos durante todo el contrato y prórrogas.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 21
+    }
+   },
+   {
+    "criterio": "C2 Mejora en mecanismos de seguimiento de proyectos",
+    "puntos": "10",
+    "como_se_calcula": "Sistema de indicadores avanzado (KPI, cuadros de mando): 5; mecanismos automatizados de monitorización (dashboards, integración con herramientas corporativas): 5. Declaración responsable.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 21
+    }
+   },
+   {
+    "criterio": "C3 Mejora en periodicidad y detalle del reporting",
+    "puntos": "10",
+    "como_se_calcula": "Informe adicional quincenal: 3 o semanal: 5; informes ejecutivos con análisis de riesgos, desviaciones y medidas correctoras: 5. Declaración responsable.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 22
+    }
+   },
+   {
+    "criterio": "C4 Mejora en gestión de riesgos e incidencias",
+    "puntos": "10",
+    "como_se_calcula": "Sistema de clasificación y priorización de incidencias: 3; procedimientos documentados de respuesta y escalado: 3; registro y trazabilidad integrado en herramientas corporativas: 4. Declaración responsable.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 22
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [
+   {
+    "criterio": "B1 Propuesta metodológica y de organización del servicio",
+    "puntos": "15",
+    "como_se_calcula": "Plan de trabajo (máx. 15 páginas) valorado con escala Excelente 100% / Muy buena 80% / Buena 60% / Aceptable 40% / Insuficiente 0%; subcriterios no detallados aquí.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 19
+    }
+   },
+   {
+    "criterio": "B2 Propuesta de coordinación y gobernanza del servicio",
+    "puntos": "15",
+    "como_se_calcula": "Misma escala; incluye subcriterio de gestión de dependencias y coordinación (hasta 5 pts).",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 19
+    }
+   },
+   {
+    "criterio": "B3 Propuesta técnica en definición de soluciones digitales",
+    "puntos": "15",
+    "como_se_calcula": "Misma escala.",
+    "cita": {
+     "documento": "01_PCAP.txt (PCAP)",
+     "pagina": 20
+    }
+   }
+  ],
+  "formula_precio": {
+   "texto_literal": "((Preu unitari màx. − preu unitari ofert) / (preu unitari màx − millor preu unitari ofert)) x Punts màx = Puntuació resultant. Puntos máximos: Preu/hora enginyer sènior/coordinador 15 punts (preu unitari màxim 66,44 €/h); Preu/hora enginyer junior 10 punts (27,18 €/h). Se otorga la máxima puntuación a la empresa que formule el precio unitario más bajo admisible.",
+   "fuente": "transcrito de imagen, p. 21",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 21
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "Es defineixen els límits per a la consideració d'ofertes presumptament anormals o desproporcionades aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d'un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitació.",
+   "umbral": "10% por debajo de la media aritmética de las ofertas; si hay un solo licitador, baja superior al 20% sobre el presupuesto neto",
+   "metodo": "media aritmética",
+   "nota": "",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 23
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-28 12:00:00",
+  "regla_pliego": {
+   "texto_literal": "El termini per a la presentació de la documentació exigida serà de com a mínim de 30 dies naturals comptats des de la data d'enviament de l'anunci de licitació a l'Oficina de Publicacions de la Unió Europea ... L'anunci en el perfil de contractant indica la data final del termini de presentació de proposicions. El límit horari per presentar les ofertes és les 12:00 hores del darrer dia establert com a data final del termini.",
+   "cita": {
+    "documento": "01_PCAP.txt (PCAP)",
+    "pagina": 14
+   },
+   "n": 30,
+   "tipo": "minimo_naturales_desde_envio_doue",
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Portal de contractació electrònica de l'Ajuntament de Barcelona (https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica), exclusivamente",
+  "cita_lugar": {
+   "documento": "01_PCAP.txt (PCAP)",
+   "pagina": 14
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Cataluña",
+   "nota": "regla con base distinta de la publicación en PLACSP (minimo_naturales_desde_envio_doue); no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 65
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 23
+  }
+ ],
+ "observaciones": [
+  "El plazo de 30 días naturales del pliego se cuenta desde el envío del anuncio a la OPUE (fecha no consta en los documentos); el cierre real se toma del XML (2026-12-28 12:00).",
+  "El PCAP se numera 'Pàgina n de 59' en cabecera pero el manifiesto indica 65 páginas; las citas usan los marcadores === PÁGINA n === del texto.",
+  "El XML no informa importe con IVA (null); el PCAP indica 70.124,10 EUR. Importe sin IVA y valor estimado (278.178,24) coinciden con el XML.",
+  "Frontera: CPV 72220000 consultoría en sistemas; no hay entregable de software, aunque el perfil requiere Drupal y se cita el contrato de mantenimiento web solo como objeto de supervisión.",
+  "Fórmula del precio (C1) transcrita de imagen, p. 21 (la imagen escribe 'preu unitati màx', errata del original): página renderizada a PNG y leída visualmente (sin OCR automático)."
+ ]
+}

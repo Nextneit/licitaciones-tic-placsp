@@ -3,6 +3,7 @@ import hashlib
 import threading
 import time
 import urllib.error
+import urllib.robotparser
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -59,11 +60,35 @@ def _get(url: str, dest: Path, timeout: int = 120) -> None:
     tmp.rename(dest)
 
 
+OFFICIAL_HOSTS = {PRIMARY, ALTERNATE}  # servicio oficial de datos abiertos (sindicación) y documentos enlazados
+_robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+
+
+def robots_allows(url: str) -> bool:
+    """Fuera de los feeds oficiales se comprueba SIEMPRE el robots.txt del host antes de cualquier petición."""
+    host = urlparse(url).netloc
+    if host in OFFICIAL_HOSTS:
+        return True
+    if host not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            _wait(host)
+            req = urllib.request.Request(f"https://{host}/robots.txt", headers={"User-Agent": USER_AGENT})
+            rp.parse(urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace").splitlines())
+        except Exception:
+            rp.disallow_all = True  # sin robots.txt legible, no se accede
+        _robots[host] = rp
+    return _robots[host].can_fetch(USER_AGENT, url)
+
+
 def fetch(url: str, raw: bool = False, retries: int = 2) -> Path | None:
     """Devuelve la ruta en caché; descarga si falta. None si el recurso no existe (404) en ambos dominios."""
     dest = cache_path(url, raw)
     if dest.exists():
         return dest
+    if not robots_allows(url):
+        print(f"[bloqueado por robots.txt] {url}")
+        return None
     dest.parent.mkdir(parents=True, exist_ok=True)
     candidates = [url, url.replace(PRIMARY, ALTERNATE)] if PRIMARY in url else [url]
     last_err = None

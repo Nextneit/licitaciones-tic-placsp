@@ -41,3 +41,45 @@
   - Auditoría/consultoría sin entregable de software: auditoría ISO 9001 y ENS, asistencia técnica SIRBEC (CPV 73200000/79311000), soporte técnico de calidad.
   - Videovigilancia, alarmas y control de accesos físico.
 - El resto de títulos (obras, suministros, servicios de limpieza, transporte, sanitarios, etc.) no guardan relación con TIC.
+
+## Fase 2: cambios de clasificación y criterios
+- **Estado tras fase 2 de prueba**: 13 INCLUIDAS, 2 DUDOSAS (`006_26001719`, `2026-02`) y 13 DESCARTADAS (28 candidatas).
+- **`PR-2027-50`: DUDOSA → DESCARTADA.** Motivo: el PCAP/PPT describen anonimización manual de documentos con pago por unidad (2,12 €); no hay desarrollo de software, web, plataforma ni IA y la herramienta corporativa ya existe (PPT p. 2).
+- **Etiqueta `licencia` añadida** a `2026-065` (SaaS A3Innuva) y `2026000129/SERV/HAC` (mantenimiento de licencias VIDsigner y Evalos 8). La categoría principal sigue la regla IA > web > software (los subagentes proponían `licencia` como principal; no es una categoría de reparto).
+- **Lectores de adjuntos**: añadidos `.xlsx` (openpyxl) y `.doc` (lector propio con olefile; no hay soffice ni antiword). No hay tesseract ni permisos para instalarlo (sudo pide contraseña): un PDF sin capa de texto se marca "escaneado, no leído".
+- **Cierre**: `fecha_hora` se toma del XML; `regla_pliego` es el texto literal del pliego; `coherente` lo calcula el código aplicando la regla desde la fecha de publicación (24/11/2026), con día siguiente como inicio, sábados, domingos y festivos inhábiles en los plazos de días hábiles, y prórroga al siguiente día hábil si el último día es inhábil (Ley 39/2015, art. 30). Festivos: nacionales (8/12, 25/12, 1/1, 6/1) y autonómicos según la CCAA del código NUTS del contrato (traslado del 6/12 al lunes 7/12 en Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Extremadura, Madrid, Murcia, La Rioja y Melilla; 3/12 en Navarra). No se contemplan festivos locales. Fuente: resolución de la Dirección General de Trabajo (BOE 28/10/2025) y su traslado del Día de la Constitución.
+- **Baja temeraria**: si el pliego solo remite al reglamento se guarda el texto literal y la nota "remite al art. 85 RGLCAP".
+- **Observaciones**: incidencias y avisos van en el campo `observaciones`, separado de los 4 bloques.
+- **`PcPG/2026/829652` (Invox, Galicia)**: el XML no incluye URL de pliegos (están en la plataforma autonómica). No se han descargado; sus datos de pliego quedan como "no consta".
+
+## Fase 2: resultado de los 16 pliegos analizados (13 incluidas + 2 dudosas + 1 de prueba descartada)
+Resumen por licitación en `output/fase2_resumen.md`; JSON completos en `output/fase2/`.
+
+### Cambios de clasificación tras leer el PCAP/PPT
+| Expediente | Antes | Después | Motivo |
+|---|---|---|---|
+| `PR-2027-50` | DUDOSA | DESCARTADA | Anonimización manual de documentos con pago por unidad; sin software, web, plataforma ni IA (PPT p. 2) |
+| `2026-02` | DUDOSA | DESCARTADA | Servicio integral de comunicación; la gestión web es 1 de 9 áreas, a cargo de perfil de marketing, y el CRM es solo consultoría funcional. Queda una parte accesoria de mantenimiento web no cuantificada |
+| `006_26001719` | DUDOSA | DESCARTADA | Oficina técnica de coordinación de proyectos web; el PPT (p. 5) excluye "la realització directa de desenvolupaments" |
+| `CONMIX-0310/2026` | INCLUIDA (IA, software, web) | INCLUIDA (IA, software) | Se retira `web`: es un producto de IA integrado en un portal existente; "web" solo aparece como adjetivo y en los CPV. Decisión marginal, revertible |
+| `2026-065`, `2026000129/SERV/HAC`, `8004330008-2026-0011604`, `300/2026/00590` | software | software + licencia | Suscripciones/licencias o mantenimiento de licencias |
+
+Sin cambios de decisión en el resto de incluidas. Estado final: 13 INCLUIDAS, 0 DUDOSAS, 15 DESCARTADAS.
+
+### Incidencias y limitaciones de la fase 2
+- `PcPG/2026/829652` (Invox, Galicia): el XML no incluye URL de pliegos. La ficha está en contratosdegalicia.gal, cuyo robots.txt (user-agent `*`) tiene `disallow: /` y solo permite `/portada.jsp`, `/inicio.jsp`, `/preguntas.jsp`, `/subscricion` e `/instrucciones.jsp`; `/licitacion?N=…` no está permitida, así que los pliegos no se descargan y baremo, fórmula, forma de pago, prórrogas y duración constan como "no consta". Importes del XML incoherentes: valor estimado 24.000 € y "sin IVA" 29.040 € (= 24.000 × 1,21; sugiere un importe con IVA mal etiquetado, pero no se infiere). Ambos se guardan en `cuanto_pagan.importes_xml`; cumple el límite con cualquiera de los dos.
+- Fórmulas del precio en imagen: `914787/26` (p. 8, y tablas 5.3/5.4 en p. 6), `300/2026/00590` (p. 41) y `006_26001719` (p. 21) se transcribieron renderizando las páginas a PNG y leyéndolas visualmente (sin OCR automático); en los JSON llevan `"fuente": "transcrito de imagen, p. X"`.
+- Adjunto `LIC_000014_2026.xml` leído con BeautifulSoup: es una plantilla DEUC/ESPD (cuestionario de exclusión), no el anuncio; no contiene plazos, importes ni baremo.
+- `8004330008-2026-0011604`: el cierre del XML (02/12/2026) es anterior a la fecha de referencia 03/12/2026 (cerrada).
+- `2026-02`: el Cuadro de Características al que remite el PCAP no está en el texto, por lo que baremo, anormalidad y plazo constan como "no consta".
+- Coherencia del cierre: 6 licitaciones con regla calculable y coherentes con el XML (`2026-065`, `2026000129/SERV/HAC`, `2026CONTRA000112`, `310/26`, `CONMIX-0310/2026`, `2611MS04` con fecha expresa); ninguna incoherente. En las demás el pliego remite al anuncio o a una base distinta, por lo que no se puede comprobar (`n/d`).
+
+### Cierre de la fase 2 (revisión posterior)
+- **Duraciones distintas entre PCAP y PPT** (campo `cuanto_pagan.duraciones_pcap_ppt`, con cita de cada documento): `2026CONTRA000112` (PCAP p. 5: 36 meses desde la formalización; PPT p. 4: 1/2/2027-31/1/2030), `2026000129/SERV/HAC` (misma duración de 3 años; el PPT p. 6 fija inicios el 1 y 15/11/2026, anteriores a la publicación) y `310/26` (PPT p. 1: 1/1/2027-31/12/2029; Cuadro de características p. 5: 36 meses desde la aceptación de la adjudicación). Se comprobó con una búsqueda de duraciones en los PPT de las otras incluidas: no hay más contradicciones entre PCAP y PPT; en `26/ANT/59252` el PPT habla de la licencia vigente (11/11/25-10/11/26), no del contrato nuevo.
+- **Robots.txt**: ver la sección "Robots.txt y acceso a fuentes".
+
+## Robots.txt y acceso a fuentes
+- **PLACSP.** Su `robots.txt` tiene `Disallow: /` para todos los agentes. Los ZIP y feeds de sindicación son un servicio oficial de datos abiertos del Ministerio de Hacienda, documentado para descarga automatizada, y por eso se utilizan como vía autorizada (reutilización de información del sector público amparada por la Ley 37/2007). No se ha consultado ni rastreado el buscador web.
+- **Pliegos.** Se descargaron solo desde las URLs que enlaza ese feed oficial: documentos públicos por la LCSP, únicamente los de las licitaciones analizadas (15 con documentos enlazados; Invox no enlaza ninguno), a 1 petición/s por dominio y con User-Agent identificable.
+- **contratosdegalicia.gal.** La ficha de la licitación de Invox (`PcPG/2026/829652`) no forma parte de ningún servicio de datos abiertos y su `robots.txt` (`user-agent: *`, `disallow: /`, con solo `/portada.jsp`, `/inicio.jsp`, `/preguntas.jsp`, `/subscricion` e `/instrucciones.jsp` permitidas) la prohíbe, así que no se usó. Por eso Invox queda sin pliegos.
+- **Incidencia.** Se hizo una única petición a esa ficha antes de comprobar el `robots.txt`. No se utilizó su contenido en ningún dato. El proceso se corrigió: `src/download.py` comprueba ahora siempre el `robots.txt` del host antes de cualquier petición a un dominio distinto de los feeds oficiales (y no accede si no puede leerlo).

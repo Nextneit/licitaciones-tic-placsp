@@ -1,0 +1,177 @@
+{
+ "expediente": "2026CONTRA000112",
+ "organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+ "titulo": "La adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+ "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+ "clasificacion": {
+  "decision": "INCLUIDA",
+  "tipos": [
+   "licencia",
+   "software"
+  ],
+  "tipo_principal": "licencia",
+  "cambio_respecto_fase1": false,
+  "motivo": "Contrato mixto de suministro y servicio: suscripción de 3 licencias Autodesk AEC Collection (3 años) con soporte técnico de instalación y mantenimiento. Es implantación/suministro de licencias de software; sin desarrollo. Se confirma INCLUIDA (tipo_principal fase 1 era 'software'; se ajusta a 'licencia' por ser puro suministro de suscripciones, sin cambio de decisión).",
+  "cita": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 1
+  }
+ },
+ "que_piden": {
+  "texto": "Suministro por suscripción de 3 licencias de Autodesk AEC Collection (Revit, Civil 3D, AutoCAD, InfraWorks, Navisworks, etc.) con vigencia de 3 años para el departamento de Urbanismo, para implantar la metodología BIM. Incluye soporte técnico de instalación y mantenimiento durante el periodo (soporte del fabricante, actualizaciones, herramientas administrativas) y técnico designado por el contratista con ISO 20000-1 y más de 5 años de experiencia en administración pública. Suscripciones a suministrar en 1 mes desde la firma.",
+  "citas": [
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 1
+   },
+   {
+    "documento": "PPT 02_PPT.txt",
+    "pagina": 2
+   },
+   {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "33.600,00 EUR (30.000 EUR licencias + 3.600 EUR instalación y soporte)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  },
+  "importe_con_iva": {
+   "valor": "40.656,00 EUR (IVA 21%: 7.056,00 EUR)",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 4
+   }
+  },
+  "duracion": {
+   "valor": "36 meses a contar desde la formalización del contrato (PCAP); el PPT indica 3 años del 1 de febrero de 2027 al 31 de enero de 2030",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "prorrogas": {
+   "numero": "0",
+   "duracion": "sin posibilidad de prórroga",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   }
+  },
+  "forma_pago": {
+   "valor": "Suministros efectivamente entregados y recibidos: previa factura conformada y Acta de Recepción cuando proceda; soporte y mantenimiento anual: al término de cada periodo. Según PPT, facturación en cuatro fases: licencias 30.000 EUR tras instalación y puesta en funcionamiento; soporte 1.200 EUR/año al término de cada uno de los 3 años. Anualidades PCAP: 2027 31.200 EUR; 2028 1.200 EUR; 2029 1.200 EUR (sin IVA). Valor estimado 33.600 EUR IVA excluido; sin revisión de precios.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 20
+   }
+  },
+  "duraciones_pcap_ppt": {
+   "discrepancia": true,
+   "PCAP": {
+    "valor": "36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 5
+    }
+   },
+   "PPT": {
+    "valor": "TRES (3) AÑOS, del 1 de febrero de 2027 al 31 de enero de 2030, ambos incluidos",
+    "cita": {
+     "documento": "PPT 02_PPT.txt",
+     "pagina": 4
+    }
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {
+    "criterio": "Menor oferta económica sobre el presupuesto base de licitación",
+    "puntos": "100",
+    "como_se_calcula": "100 puntos a la oferta más baja de las admitidas; el resto proporcional. Pt=(Ofx/Oft) x Pmax; dos decimales.",
+    "cita": {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 11
+    }
+   }
+  ],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "\"100 Puntos a la oferta más baja de las admitidas. - El resto, se puntuará de manera proporcional entre ambos valores. Sólo se considerarán dos decimales. Pt=(Ofx/Oft) x Pmax. Pt= Puntuación de la oferta a valorar. Ofx= Oferta más baja. Oft= Oferta que se valora. Pmax= Puntuación máxima (100 puntos).\"",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 11
+   }
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "\"El carácter anormal de las ofertas se apreciará en función de los siguientes parámetros únicamente respecto al criterio precio. CRITERIO: Precio ofertado; PARÁMETRO: De acuerdo con los parámetros establecidos en el artículo 85 del RGLCAP.\"",
+   "umbral": "no consta (remite al art. 85 RGLCAP)",
+   "metodo": "remite al art. 85 RGLCAP; plazo de 5 días hábiles para justificar",
+   "nota": "remite al art. 85 RGLCAP",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 12
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "\"dentro del plazo de quince días naturales contados a partir del día siguiente al de publicación del anuncio de licitación en el perfil de contratante\"",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 8
+   },
+   "n": 15,
+   "tipo": "naturales",
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Electrónico, a través de la Herramienta de Preparación y Presentación de ofertas de la Plataforma de Contratación del Sector Público",
+  "cita_lugar": {
+   "documento": "PCAP 01_PCAP.txt",
+   "pagina": 8
+  },
+  "coherente": true,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "Andalucía",
+   "fecha_calculada": "2026-12-09",
+   "festivos_aplicados": []
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 36
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 4
+  }
+ ],
+ "observaciones": [
+  "Sin lotes: el PCAP indica que no se establece la división en lotes (cláusula 1.2, pág. 3).",
+  "Procedimiento abierto simplificado (PCAP pág. 3), con único criterio de adjudicación: precio.",
+  "Inconsistencia interna PCAP/PPT en la duración: PCAP cláusula séptima, 36 meses desde la formalización sin prórroga (pág. 5); PPT cláusula 8, del 1-feb-2027 al 31-ene-2030 (pág. 4). El XML dice 3 ANN (coherente con ambos).",
+  "Errata en el PPT pág. 3: dice 'tres suscripciones por tres meses' donde el PCAP (pág. 4) dice 'por tres años'.",
+  "El PCAP pág. 11 menciona 'tres licencias de Autodesk AutoCAD' en la justificación del criterio único, mientras el objeto es la AEC Collection (inconsistencia del pliego).",
+  "El PPT exige técnico con 'ISO ... 20.000-1' (sic, ISO 20000-1) y experiencia de más de 5 años en soporte a la administración pública (pág. 2).",
+  "Cierre según XML 2026-12-09 23:59; publicación XML 2026-11-24 (15 días naturales a partir del día siguiente coincide): el cálculo formal lo hace el código."
+ ]
+}

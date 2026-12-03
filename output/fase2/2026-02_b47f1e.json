@@ -1,0 +1,141 @@
+{
+ "expediente": "2026-02",
+ "organo": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+ "titulo": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+ "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+ "clasificacion": {
+  "decision": "DESCARTADA",
+  "tipos": [],
+  "tipo_principal": "",
+  "cambio_respecto_fase1": true,
+  "motivo": "El objeto es un servicio integral de comunicación (estrategia, gabinete de prensa, contenidos, redes sociales, diseño gráfico/audiovisual, memorias). La gestión de la web (mantenimiento de CMS, nuevas páginas y funcionalidades, SEO, analítica) es solo una de las 9 áreas enunciadas (apdo. 3.7) y la ejecuta un perfil polivalente de marketing y comunicación; los perfiles mínimos exigidos son de periodismo/comunicación/marketing, no de desarrollo. El CRM es solo consultoría funcional (requisitos, selección, coordinación); la contratación de licencias, desarrollos e implantación se hará en procedimientos independientes. No es desarrollo de software ni implantación de licencias como prestación principal. Fase 1 la dejó DUDOSA (tipos software); se descarta. Matiz: hay una parte accesoria de mantenimiento y evolución web, no cuantificada en el pliego.",
+  "cita": {
+   "documento": "PPT (02_PPT.txt)",
+   "pagina": 4
+  }
+ },
+ "que_piden": {
+  "texto": "Servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, con la diseminación de los proyectos del Programa de Datos Espaciales (MOVDATA). Incluye estrategia y plan de comunicación, gabinete de prensa, contenidos, redes sociales (LinkedIn, YouTube), newsletters con CRM, diseño gráfico y vídeo ligero, apoyo a eventos e informes mensuales. En un apartado se incluye la gestión de la web corporativa (mantenimiento CMS, nuevas páginas y funcionalidades, SEO, analítica) y la definición/selección de un CRM, sin su implantación.",
+  "citas": [
+   {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 3
+   },
+   {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 4
+   },
+   {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 7
+   },
+   {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 8
+   }
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {
+   "valor": "42.000,00 EUR (valor estimado y sin IVA según XML; el Cuadro de Características con el apartado B no está en los documentos leídos)",
+   "cita": {
+    "documento": "XML",
+    "ruta": "importes_xml.sin_iva / estimado"
+   }
+  },
+  "importe_con_iva": {
+   "valor": "no consta",
+   "cita": {
+    "documento": "XML",
+    "ruta": "importes_xml.con_iva (null)"
+   }
+  },
+  "duracion": {
+   "valor": "\"El plazo máximo para la realización de los trabajos objeto del presente pliego es de 12 meses\"",
+   "cita": {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 11
+   }
+  },
+  "prorrogas": {
+   "numero": "1",
+   "duracion": "\"con posibilidad de prorrogarse por una anualidad\"",
+   "cita": {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 11
+   }
+  },
+  "forma_pago": {
+   "valor": "\"mediante transferencia bancaria con un vencimiento máximo de 30 días naturales. Se facturará mensualmente y el importe de cada factura será el importe de adjudicación, más el IVA correspondiente, dividido entre doce.\"",
+   "cita": {
+    "documento": "PPT (02_PPT.txt)",
+    "pagina": 11
+   }
+  }
+ },
+ "baremo": {
+  "criterios_automaticos": [],
+  "criterios_juicio_de_valor": [],
+  "formula_precio": {
+   "texto_literal": "no consta",
+   "cita": {}
+  },
+  "anormalidad_baja_temeraria": {
+   "texto_literal": "\"Serán consideradas ofertas anormalmente bajas aquéllas que se encuentren en los casos identificados de acuerdo con los parámetros que se especifican en el apartado N) del Cuadro de Características.\"",
+   "umbral": "no consta",
+   "metodo": "no consta",
+   "nota": "remite al apartado N) del Cuadro de Características (no incluido en los documentos) y a los arts. 149 LCSP y 85 RGLCAP",
+   "cita": {
+    "documento": "PCAP (01_PCAP.txt)",
+    "pagina": 9
+   }
+  }
+ },
+ "cierre": {
+  "fecha_hora": "2026-12-09 23:59:00",
+  "regla_pliego": {
+   "texto_literal": "\"podrá realizarse hasta el último día del plazo señalado en el apartado I) del Cuadro de Características. Si el último día del plazo fuera inhábil, éste se entenderá prorrogado al primer día hábil siguiente.\"",
+   "cita": {
+    "documento": "PCAP (01_PCAP.txt)",
+    "pagina": 7
+   },
+   "n": null,
+   "tipo": null,
+   "fecha_expresa": null
+  },
+  "lugar_o_medio": "Sistema de licitación y contratación electrónicas del portal institucional de la Fundación (apartado E del Cuadro de Características; instrucciones en Anexo XIII)",
+  "cita_lugar": {
+   "documento": "PCAP (01_PCAP.txt)",
+   "pagina": 7
+  },
+  "coherente": null,
+  "calculo": {
+   "fecha_publicacion_base": "2026-11-24",
+   "ccaa_calendario": "País Vasco",
+   "nota": "el pliego no fija regla ni fecha de cierre; no se puede comprobar"
+  }
+ },
+ "lotes": [],
+ "discrepancias_xml_pliego": [],
+ "documentos": [
+  {
+   "rol": "PCAP",
+   "fichero": "01_PCAP.txt",
+   "estado": "leido",
+   "paginas": 22
+  },
+  {
+   "rol": "PPT",
+   "fichero": "02_PPT.txt",
+   "estado": "leido",
+   "paginas": 11
+  }
+ ],
+ "observaciones": [
+  "El PCAP remite al Cuadro de Características (apartados A a W) pero ese cuadro no está en los textos descargados: no constan baremo, criterios automáticos/juicio de valor, fórmula de precio, umbral de anormalidad, plazo de presentación (apdo. I) ni presupuesto base (apdo. B).",
+  "No hay lotes (PCAP cláusula 1.2, pág. 4).",
+  "Las páginas citadas del PCAP son las de los marcadores === PÁGINA n === del texto (la numeración impresa del pliego va uno o tres números por debajo según la sección).",
+  "Clasificación: DESCARTADA, con matiz. Si el cliente quiere captar servicios web de mantenimiento/evolución sobre CMS, ese componente es accesorio, no está valorado por separado y exige además cubrir toda la parte de comunicación.",
+  "El PPT menciona IA solo como apoyo a la redacción (pág. 6-7), no como objeto; no se asigna etiqueta IA."
+ ]
+}

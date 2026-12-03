@@ -177,7 +177,7 @@ def stage1(jsonl: Path):
             "estado": last["estado"], "titulo": last["proyecto"].get("titulo"),
             "objeto": last["proyecto"].get("objeto"), "tipo_contrato": last["proyecto"].get("tipo_contrato"),
             "cpv": last["proyecto"].get("cpv") or [], "procedimiento": last["procedimiento"],
-            "duracion": last["proyecto"].get("duracion"),
+            "duracion": last["proyecto"].get("duracion"), "nuts": last["proyecto"].get("nuts"),
             "importes": last["proyecto"].get("importes"),
             "lotes": last["lotes"],
             "cierre": pick(desc, lambda v: v["cierre"] if v["cierre"].get("fecha") else None) or last["cierre"],
@@ -299,7 +299,7 @@ def classify(cands):
         else:
             r["lotes_ok"] = []
         tipos, principal = tipos_de(r, None)
-        tipos = sorted(set(tipos) | extra)
+        tipos = sorted((set(tipos) | extra) - set((m or {}).get("tipos_quitar", [])))
         if "IA" in extra:
             principal = "IA"
         r["tipos"], r["tipo_principal"] = tipos, principal
@@ -309,7 +309,7 @@ def classify(cands):
 CSV_COLS = ["expediente", "organo", "titulo", "enlace_placsp", "fecha_publicacion", "estado", "clasificacion",
             "motivo_clasificacion", "confianza", "tipos", "tipo_principal", "activadores", "cpv", "procedimiento",
             "base_sin_iva", "valor_estimado", "con_iva", "frontera", "motivo_frontera", "lotes_que_cumplen",
-            "importe_pendiente_pliego", "duracion", "cierre_fecha", "cierre_hora", "abierta_03_12_2026",
+            "importe_pendiente_pliego", "duracion", "nuts", "cierre_fecha", "cierre_hora", "abierta_03_12_2026",
             "cierre_anomalo", "motivo_cierre_anomalo", "n_versiones", "fuentes", "flags_fecha", "url_pcap",
             "url_ppt", "urls_adicionales"]
 
@@ -339,7 +339,7 @@ def to_row(r):
         "lotes_que_cumplen": ("|".join(f"lote {u['lote_id']}" for u in lotes_ok)
                               if r["clasificacion"] != "DESCARTADA" else ""),
         "importe_pendiente_pliego": "sí" if pend else "no",
-        "duracion": r["duracion"] or "no consta",
+        "duracion": r["duracion"] or "no consta", "nuts": r.get("nuts") or "no consta",
         "cierre_fecha": r["cierre"].get("fecha") or "no consta", "cierre_hora": r["cierre"].get("hora") or "no consta",
         "abierta_03_12_2026": r["abierta_03_12"], "cierre_anomalo": r["cierre_anomalia"],
         "motivo_cierre_anomalo": r["cierre_anomalia_motivo"], "n_versiones": r["n_versiones"],
