@@ -1,0 +1,201 @@
+{
+ "2026Qd600736|EA0035768": {
+  "decision": "DESCARTADA",
+  "motivo": "Suministro de gasóleo; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "Contrato de suministro de Gasóleo C para la calefacción de la sede principal de "
+ },
+ "LIC_000014/2026|A07279227": {
+  "decision": "INCLUIDA",
+  "motivo": "Suministro mixto de equipos y licencia AutoCAD LT; entra solo por el lote 4 (licencia de software), el resto de lotes es hardware/accesorios",
+  "confianza": "baja",
+  "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+  "tipos_extra": [
+   "licencia"
+  ],
+  "lotes_incluidos": [
+   4
+  ]
+ },
+ "2026/7318|L01350249": {
+  "decision": "DESCARTADA",
+  "motivo": "Suministro de carpintería; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "Suministro de carpintería exterior del Centro Cívico de Costa Teguise, cofinanci"
+ },
+ "2026-065|A07251895": {
+  "decision": "INCLUIDA",
+  "motivo": "Suministro SaaS de aplicación de RRHH/nóminas con mantenimiento",
+  "confianza": "alta",
+  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de re"
+ },
+ "891/2026|G47030721": {
+  "decision": "DESCARTADA",
+  "motivo": "Espectáculo; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "El objeto del presente contrato es la contratación del espectáculo itinirante \"A"
+ },
+ "2026CONTRA000112|L01290154": {
+  "decision": "INCLUIDA",
+  "motivo": "Licencias de software (Autodesk AEC Collection) por 3 años; solo licencias, sin desarrollo",
+  "confianza": "media",
+  "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Cons",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "CON-SERV-2026000086|L01100377": {
+  "decision": "DESCARTADA",
+  "motivo": "Organización de una carrera deportiva; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "Organización y desarrollo integral de la Media Maratón Cáceres Patrimonio de la "
+ },
+ "P4103400J-2026/000463-PCA|L01410346": {
+  "decision": "DESCARTADA",
+  "motivo": "Solo cumple importe el lote 3 (redes y comunicaciones, hardware, no TIC); el lote de plataforma de software (lote 5) supera 70.000 € sin IVA. Ningún lote cumple a la vez importe y temática",
+  "confianza": "media",
+  "titulo": "Suministro, instalación, integración y puesta en servicio de las soluciones de t"
+ },
+ "2026/7316|L01350249": {
+  "decision": "DESCARTADA",
+  "motivo": "Suministro de paneles fonoabsorbentes; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "Suministro e instalación de paneles fonoabsorbentes en el Salón 2  del Centro Cí"
+ },
+ "S-04790-2026|EA0008275": {
+  "decision": "DESCARTADA",
+  "motivo": "Línea de internet por fibra y firewall: telecomunicaciones / ciberseguridad sin desarrollo",
+  "confianza": "alta",
+  "titulo": "Londres - Linea Internet Fibra y Firewall Protección de Red"
+ },
+ "0008-26GPSU|A30243976": {
+  "decision": "DESCARTADA",
+  "motivo": "Alquiler de plataformas elevadoras (maquinaria); falso positivo",
+  "confianza": "alta",
+  "titulo": "Alquiler de plataformas elevadoras en regimen alquiler sin conductor para las ac"
+ },
+ "1126.1026R|L02000010": {
+  "decision": "DESCARTADA",
+  "motivo": "Suministro e instalación de megafonía (hardware); el CPV 48952000 no refleja software",
+  "confianza": "media",
+  "titulo": "Suministro e instalación del sistema de megafonía."
+ },
+ "26/ANT/59252|U01700001": {
+  "decision": "INCLUIDA",
+  "motivo": "Licencia de software ChemDraw con mantenimiento y soporte; solo licencia",
+  "confianza": "media",
+  "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "871/2026|G47030721": {
+  "decision": "DESCARTADA",
+  "motivo": "Espectáculo; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "El objeto del presente contrato es la contratación del espectáculo itinerante \"C"
+ },
+ "310/26|L01390759": {
+  "decision": "INCLUIDA",
+  "motivo": "Licencias DocuWare y bolsa de horas para actuaciones técnicas sobre la plataforma",
+  "confianza": "alta",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de l",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "300/2026/00590|LA0007396": {
+  "decision": "INCLUIDA",
+  "motivo": "Suministro de una plataforma de gestión de clubs de lectura virtuales (software) y licencias de ebooks",
+  "confianza": "media",
+  "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura vir"
+ },
+ "2026000129/SERV/HAC|L01090597": {
+  "decision": "INCLUIDA",
+  "motivo": "Mantenimiento de aplicaciones de software (firma biométrica VIDsigner y control de presencia Evalos 8)",
+  "confianza": "alta",
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas "
+ },
+ "962/2026|18599_18600_18601": {
+  "decision": "DESCARTADA",
+  "motivo": "Mantenimiento de equipos (Huawei, Mitel, HPE Simplivity, librerías de cintas): hardware/telecomunicaciones; 'aplicación' en el título no implica software",
+  "confianza": "media",
+  "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas"
+ },
+ "2026/CO_SSUM/0046|18745_21518_21527": {
+  "decision": "INCLUIDA",
+  "motivo": "Renovación de soporte y mantenimiento de licencias de software CA-PLEX",
+  "confianza": "alta",
+  "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "PcPG/2026/829652|A12019976": {
+  "decision": "INCLUIDA",
+  "motivo": "Suscripciones de software comercial (Invox, dictado y textualización)",
+  "confianza": "alta",
+  "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software com",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "8004330008-2026-0011604|19835594": {
+  "decision": "INCLUIDA",
+  "motivo": "Plataforma GLPI en modalidad SaaS",
+  "confianza": "alta",
+  "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en moda"
+ },
+ "914787/26|28027859": {
+  "decision": "INCLUIDA",
+  "motivo": "Suscripción de licencias del programa BIMcollab; solo licencias",
+  "confianza": "media",
+  "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llice",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "CONMIX-0310/2026|1502462": {
+  "decision": "INCLUIDA",
+  "motivo": "Sistema de digitalización y clasificación automática de documentos y chatbot",
+  "confianza": "alta",
+  "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i c",
+  "tipos_extra": [
+   "IA"
+  ]
+ },
+ "PR-2027-50|202037": {
+  "decision": "DUDOSA",
+  "motivo": "Anonimización de documentos (CPV 72512000); no queda claro si hay entregable de software. Confirmar en pliegos (fase 2)",
+  "confianza": "baja",
+  "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per a"
+ },
+ "A/SUM-042476/2026|A13002915": {
+  "decision": "DESCARTADA",
+  "motivo": "Suministro de alimentos; 'desarrollo' es falso positivo",
+  "confianza": "alta",
+  "titulo": "El presente contrato tiene por objeto el suministro de alimentos no perecederos "
+ },
+ "2611MS04|203758": {
+  "decision": "INCLUIDA",
+  "motivo": "Renovación de suscripción de licencias Red Hat (software de sistemas); solo licencias",
+  "confianza": "media",
+  "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 ",
+  "tipos_extra": [
+   "licencia"
+  ]
+ },
+ "006_26001719|16054009": {
+  "decision": "DUDOSA",
+  "motivo": "Oficina técnica de apoyo a proyectos web (CPV 72220000); posible consultoría sin entregable de software. Confirmar en pliegos (fase 2)",
+  "confianza": "baja",
+  "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per d"
+ },
+ "2026-02|25844_25845_26319": {
+  "decision": "DUDOSA",
+  "motivo": "Servicio integral de comunicación y gestión del entorno digital (CPV 79340000, no TIC); puede incluir desarrollo/gestión web. Confirmar en pliegos (fase 2)",
+  "confianza": "baja",
+  "añadir": "CPV 79340000 + 'entorno digital' (revisión de exhaustividad)",
+  "titulo": "Mobility Lab Vitoria-Gasteiz entorno digital"
+ }
+}

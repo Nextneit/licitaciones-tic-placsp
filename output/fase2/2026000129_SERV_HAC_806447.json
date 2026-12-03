@@ -1,0 +1,112 @@
+{
+  "expediente": "2026000129/SERV/HAC (expte. 136/2026/TRAM)",
+  "organo": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+  "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+  "clasificacion": {
+    "decision": "INCLUIDA",
+    "tipos": ["software", "licencia"],
+    "tipo_principal": "software",
+    "cambio_respecto_fase1": true,
+    "motivo": "Se mantiene INCLUIDA, pero se añade la etiqueta 'licencia': ambos lotes son mantenimiento de licencias de software de terceros (VIDsigner, Evalos 8) con soporte, suministro de nuevas versiones/parches, mantenimiento correctivo, preventivo y adaptativo, y bolsa de 50 horas anuales de servicio técnico especializado (lote 2). Es mantenimiento de software de fabricante, sin desarrollo a medida expreso.",
+    "cita": {"documento": "PPT 02_PPT.txt", "pagina": 5}
+  },
+  "que_piden": {
+    "texto": "Servicio de mantenimiento, soporte técnico y actualización de dos sistemas del Ayuntamiento de Burgos. Lote 1: solución de firma electrónica biométrica VIDsigner (Validated ID), con firmas ilimitadas y hasta 10 tabletas activas. Lote 2: aplicación de control de presencia y gestión de permisos Evalos 8 (Primion-Digitek), hasta 3.000 usuarios, Portal del Empleado y Servicios Web, con bolsa de 50 horas anuales. Incluye mantenimiento correctivo, preventivo, adaptativo, nuevas versiones y parches, y ANS (p. ej. disponibilidad mensual 99,5 % en lote 1).",
+    "citas": [
+      {"documento": "PCAP 01_PCAP.txt", "pagina": 3},
+      {"documento": "PPT 02_PPT.txt", "pagina": 5},
+      {"documento": "PPT 02_PPT.txt", "pagina": 6},
+      {"documento": "PPT 02_PPT.txt", "pagina": 9}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {"valor": "25.200,00 EUR (3 años, ambos lotes); valor estimado 42.000,00 EUR IVA excluido incluidas prórrogas", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+    "importe_con_iva": {"valor": "30.492,00 EUR (3 años, IVA 21 % = 5.292,00 EUR). El texto del PCAP dice 30.942,00 EUR (ver discrepancias)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+    "duracion": {"valor": "3 años en ambos lotes, desde la fecha que disponga la adjudicación (PCAP). El PPT fija inicio 1-nov-2026 (lote 1) y 15-nov-2026 (lote 2) o, si la formalización es posterior, la fecha del acta de inicio", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 5}},
+    "prorrogas": {"numero": "2 (anuales)", "duracion": "1 año cada una, máximo 2 años", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 5}},
+    "forma_pago": {"valor": "Abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada. Sin revisión de precios.", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 15}}
+  },
+  "baremo": {
+    "criterios_automaticos": [
+      {
+        "criterio": "Proposición económica (único criterio, ambos lotes)",
+        "puntos": "100",
+        "como_se_calcula": "Fórmula sobre el porcentaje de baja, aplicada en ambos lotes en función del precio por anualidad (ver formula_precio). Precio máximo por año sin IVA: lote 1 = 3.975 EUR; lote 2 = 4.425 EUR.",
+        "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 8}
+      }
+    ],
+    "criterios_juicio_de_valor": [],
+    "formula_precio": {
+      "texto_literal": "\"Pi = Pmax (Ofx/Ofi)\" Siendo: \"Pi: puntuación de la oferta a valorar\"; \"Pmax: puntuación máxima del criterio (100 puntos)\"; \"Ofx: mayor porcentaje de baja que no incurra en temeridad\"; \"Ofi: porcentaje de baja de la oferta a valorar\"",
+      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 8}
+    },
+    "anormalidad_baja_temeraria": {
+      "texto_literal": "\"Para la consideración de que una oferta incurre en presunta anormalidad o desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real Decreto 1098/2001, de 12 de octubre. En este caso, se tramitará el procedimiento previsto en el artículo 149.4 de la LCSP.\"",
+      "umbral": "no consta en el pliego (remite al art. 85 RGLCAP sin reproducir porcentajes)",
+      "metodo": "Criterios objetivos del art. 85 RGLCAP; procedimiento del art. 149.4 LCSP",
+      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 9}
+    }
+  },
+  "cierre": {
+    "fecha": "no consta fecha concreta en el PCAP: finaliza el décimo día hábil desde el siguiente a la publicación del anuncio en PLACSP. XML: 2026-12-10",
+    "hora": "23:59",
+    "lugar_o_medio": "Exclusivamente electrónico, a través de la Plataforma de Contratación del Sector Público (no por Registro electrónico del Ayuntamiento). Solo licitadores inscritos en ROLECE (o con solicitud presentada antes del cierre).",
+    "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 9},
+    "coincide_con_xml": true
+  },
+  "lotes": [
+    {
+      "lote": "1",
+      "titulo": "Mantenimiento del sistema de firma electrónica biométrica VIDsigner (Validated ID)",
+      "cpv": "72500000 (según XML; el PCAP lista 72500000 y 72200000 en la fila del lote 1 y 72267000 en la del lote 2, tabla ambigua)",
+      "importe_anual_sin_iva": {"valor": "3.975,00 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "importe_anual_con_iva": {"valor": "4.809,75 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "importe_3_anos_sin_iva": {"valor": "11.925,00 EUR (3.975 x 3, coincide con XML; cálculo, no figura literal en PCAP)", "cita": {"documento": "XML", "ruta": "lotes_xml[1].importes.sin_iva"}},
+      "importe_3_anos_con_iva": {"valor": "14.429,25 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "alcance": {"valor": "Servicio de firma VIDsigner con firmas ilimitadas y hasta 10 tabletas simultáneamente activas; actualizaciones, soporte, mantenimiento correctivo; disponibilidad mensual mínima 99,5 % en ventana 7:00-19:00 laborables", "cita": {"documento": "PPT 02_PPT.txt", "pagina": 6}},
+      "inicio_segun_ppt": {"valor": "1 de noviembre de 2026, 3 años + 2 prórrogas anuales", "cita": {"documento": "PPT 02_PPT.txt", "pagina": 6}},
+      "solvencia": {"valor": "Económica: volumen anual de negocios >= 3.975 EUR; técnica: importe anual acumulado en el año de mayor ejecución >= 2.782,50 EUR (70 %). Se exime de acreditarla en la oferta (art. 159.6 b LCSP).", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 8}},
+      "ens": {"valor": "Certificado ENS categoría ALTA (a aportar por el licitador de la mejor oferta)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 12}},
+      "baremo": "100 % precio, misma fórmula que lote 2; oferta máxima 3.975 EUR/año sin IVA",
+      "clasificacion_lote": "INCLUIDA (software/licencia)"
+    },
+    {
+      "lote": "2",
+      "titulo": "Mantenimiento de la aplicación de control de presencia Evalos 8 (Primion-Digitek)",
+      "cpv": "72200000 y 72267000 según XML",
+      "importe_anual_sin_iva": {"valor": "4.425,00 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "importe_anual_con_iva": {"valor": "5.354,25 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "importe_3_anos_sin_iva": {"valor": "13.275,00 EUR (4.425 x 3, coincide con XML; cálculo, no figura literal en PCAP)", "cita": {"documento": "XML", "ruta": "lotes_xml[2].importes.sin_iva"}},
+      "importe_3_anos_con_iva": {"valor": "16.062,75 EUR", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      "alcance": {"valor": "Mantenimiento Evalos 8 (BD SQL/Oracle, licencia hasta 3.000 usuarios activos), Portal del Empleado, Módulo Servicios Web, integraciones con sistemas de personal y directorio; soporte, nuevas versiones; bolsa de 50 horas anuales de servicio técnico especializado (acumulables a la anualidad siguiente); adecuación normativa registro horario", "cita": {"documento": "PPT 02_PPT.txt", "pagina": 9}},
+      "inicio_segun_ppt": {"valor": "15 de noviembre de 2026, 3 años + 2 prórrogas anuales", "cita": {"documento": "PPT 02_PPT.txt", "pagina": 6}},
+      "solvencia": {"valor": "Económica: volumen anual de negocios >= 4.425 EUR; técnica: importe anual acumulado en el año de mayor ejecución >= 3.097,50 EUR (70 %). Se exime de acreditarla en la oferta (art. 159.6 b LCSP).", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 8}},
+      "ens": {"valor": "Certificado ENS categoría MEDIA o superior (a aportar por el licitador de la mejor oferta)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 12}},
+      "baremo": "100 % precio, misma fórmula que lote 1; oferta máxima 4.425 EUR/año sin IVA",
+      "clasificacion_lote": "INCLUIDA (software/licencia)"
+    }
+  ],
+  "discrepancias_xml_pliego": [
+    {
+      "campo": "Presupuesto base de licitación con IVA (3 años)",
+      "valor_xml": "30.492,00 EUR",
+      "valor_pliego": "Texto de la cláusula 3A: 30.942,00 EUR; tabla inmediatamente debajo: 30.492,00 EUR (inconsistencia interna del PCAP, probable errata de transposición)",
+      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}
+    }
+  ],
+  "documentos": [
+    {"rol": "PCAP", "fichero": "01_PCAP.txt", "estado": "leido", "paginas": 33},
+    {"rol": "PPT", "fichero": "02_PPT.txt", "estado": "leido", "paginas": 44},
+    {"rol": "ADICIONAL", "fichero": "Dec Responsable.doc", "estado": "error", "paginas": 0},
+    {"rol": "ADICIONAL", "fichero": "Anexo II.doc", "estado": "error", "paginas": 0},
+    {"rol": "ADICIONAL", "fichero": "Mod Proposicion.doc", "estado": "error", "paginas": 0}
+  ],
+  "incidencias": [
+    "Los tres ADICIONAL (.doc: 'Dec Responsable.doc', 'Anexo II.doc', 'Mod Proposicion.doc') no se pudieron extraer (formato no soportado). No afectan al baremo (criterio único: precio, en el PCAP); el modelo de proposición y el Anexo II (encargado de tratamiento) también figuran en el PCAP (págs. 23 y 26).",
+    "El PCAP no indica fecha concreta de cierre, solo 'décimo día hábil'; la fecha 2026-12-10 procede del XML. El cómputo desde la publicación del XML (2026-11-24) es coherente con esa fecha, pero no se contrasta con el pliego.",
+    "El PPT fija inicios de prestación el 1 y el 15 de noviembre de 2026 (pág. 6), anteriores a la publicación (2026-11-24); el PCAP (pág. 5) dice 'en la fecha que se disponga en la adjudicación'. El propio PPT prevé acta de inicio si la formalización es posterior.",
+    "Tabla de CPV del PCAP (pág. 3) con maquetación ambigua en la asignación de CPV por lote; se toma la del XML.",
+    "Procedimiento abierto simplificado abreviado (art. 159.6 LCSP); no sujeto a regulación armonizada; no cabe recurso especial; ofertas solo vía PLACSP con inscripción en ROLECE; se requiere certificado ENS (lote 1 ALTA, lote 2 MEDIA) al licitador de la mejor oferta."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "expediente": "PR-2027-50",
+  "organo": "Departament de la Presidència",
+  "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+  "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+  "clasificacion": {
+    "decision": "DESCARTADA",
+    "tipos": [],
+    "tipo_principal": "no consta",
+    "cambio_respecto_fase1": true,
+    "motivo": "El objeto es un servicio de revisión y anonimización manual de documentos (resoluciones de SAIP) con entrega en PDF accesible, pagado por unidad documental. No hay desarrollo de software, web, app, implantación de plataforma/licencia ni IA/analítica. El pliego indica que la herramienta corporativa (GD. Anonimitzador) ya existe y requiere supervisión manual (~10 min por documento). Es gestión documental/consultoría sin entregable de software. Fase 1 era DUDOSA con tipos software|web.",
+    "cita": {"documento": "PPT 02_PPT.txt", "pagina": 2}
+  },
+  "que_piden": {
+    "texto": "Servicio de trabajos técnicos de gestión documental para anonimizar datos personales e identificativos (nombre, DNI, direcciones, firmas, CSV, QR, datos indirectos) de las resoluciones y comunicaciones sustitutivas de solicitudes de derecho de acceso (SAIP) que se publican en el Portal de la Transparencia. Incluye recepción, anonimización, controles de calidad, adaptación a accesibilidad (Decreto 209/2023) y entrega en PDF en un máximo de 10 días. Volumen estimado 2027: 6.715 SAIP. La unidad de medida es el documento anonimizado completo.",
+    "citas": [
+      {"documento": "PPT 02_PPT.txt", "pagina": 2},
+      {"documento": "PPT 02_PPT.txt", "pagina": 3},
+      {"documento": "PCAP 01_PCAP.txt", "pagina": 1}
+    ]
+  },
+  "cuanto_pagan": {
+    "importe_sin_iva": {"valor": "14.235,80 EUR (presupuesto base de licitación). Valor estimado del contrato: 51.248,88 EUR IVA excluido. Precio unitario máximo de referencia: 2,12 EUR/unidad IVA excluido", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
+    "importe_con_iva": {"valor": "17.225,32 EUR (IVA 21%: 2.989,52 EUR)", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
+    "duracion": {"valor": "Del 1 de enero de 2027 (o desde la aceptación de la adjudicación si es posterior) hasta el 31 de diciembre de 2027", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
+    "prorrogas": {"numero": "Sí; hasta el 31 de diciembre de 2029 (dos posibles prórrogas anuales; preaviso 2 meses)", "duracion": "Anual como máximo", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 2}},
+    "forma_pago": {"valor": "Factura mensual tras la conformidad y aceptación del servicio; pago en un máximo de 30 días naturales (PCAP 17.2). Sin volumen mínimo garantizado (DA 33a LCSP)", "cita": {"documento": "PPT 02_PPT.txt", "pagina": 5}}
+  },
+  "baremo": {
+    "criterios_automaticos": [
+      {"criterio": "Oferta económica (precio unitario)", "puntos": "50", "como_se_calcula": "Fórmula proporcional sobre el precio unitario respecto al mejor y al máximo, valor de ponderación 1", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      {"criterio": "Reducción del plazo de entrega del documento anonimizado (máximo 10 días)", "puntos": "30", "como_se_calcula": "5 días o menos: 30; 6 días: 20; 7: 15; 8: 10; 9: 5; 10: 0", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}},
+      {"criterio": "Capacidad de respuesta ante incidencias (tiempo máximo de corrección de errores)", "puntos": "20", "como_se_calcula": "<=24 h: 20; <=48 h: 15; <=72 h: 10; <=96 h: 5; más de 96 h: 0", "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 5}}
+    ],
+    "criterios_juicio_de_valor": [],
+    "formula_precio": {
+      "texto_literal": "Pv= [1 −((Ov−Om)/IL) * (1/VP)] * Pc ; Pv= Puntuació de l’oferta a valorar; Pc= Punts criteri econòmic; Ov= Preu unitari a valorar; Om= Preu unitari millor; IL= Preu unitari màxim; VP=Valor de ponderació. \"El valor de ponderació és 1.\"",
+      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 4}
+    },
+    "anormalidad_baja_temeraria": {
+      "texto_literal": "\"En el cas que concorrin a la licitació tres o més empreses, es considera una oferta incursa en valors anormalment baixos quan la puntuació obtinguda pels criteris d’adjudicació que no són preu estigui per damunt de la suma de les següents variables 1 i 3, i que, al mateix temps, l’oferta obtinguda per preu sigui inferior a la mitjana aritmètica (*) de les ofertes econòmiques presentades en un percentatge superior al 20%\"; \"En el cas que concorrin a la licitació dues empreses, es considera que l’oferta és anormalment baixa si es compleixen aquests dos supòsits: 1. L’oferta econòmica oferta per una de les empreses és inferior en més d’un 20% a l’oferta econòmica oferta per l’altra empresa. 2. El sumatori de les puntuacions diferents del preu d’una de les empreses és superior en més d’un 20% al sumatori de les puntuacions diferents del preu de l’altra empresa.\"; \"Quan concorri un únic licitador, es considera l’oferta incursa en valors anormalment baixos quan aquesta oferta sigui inferior en un 35% al preu unitari màxim establert.\"",
+      "umbral": "3 o más licitadores: precio más de 20% por debajo de la media aritmética (excluyendo ofertas más de 15 puntos porcentuales por encima de la media) y puntuación no-precio por encima de media + desviación media; 2 licitadores: 20% de diferencia en precio y 20% en puntuación no-precio; 1 licitador: 35% por debajo del precio unitario máximo",
+      "metodo": "Art. 149 LCSP y art. 85 RGLCAP; audiencia mínima de 5 días naturales; el precio considerado es el precio unitario",
+      "cita": {"documento": "PCAP 01_PCAP.txt", "pagina": 5}
+    }
+  },
+  "cierre": {
+    "fecha": "no consta en los pliegos (XML: 2026-12-09)",
+    "hora": "no consta en los pliegos (XML: 14:00:00)",
+    "lugar_o_medio": "Presentación electrónica, herramienta de licitación telemática de la Plataforma de Servicios de Contratación Pública",
+    "cita": {"documento": "XML", "ruta": "cierre_xml"},
+    "coincide_con_xml": null
+  },
+  "lotes": [],
+  "discrepancias_xml_pliego": [],
+  "documentos": [
+    {"rol": "PCAP", "fichero": "01_PCAP.txt", "estado": "leido", "paginas": 49},
+    {"rol": "PPT", "fichero": "02_PPT.txt", "estado": "leido", "paginas": 5}
+  ],
+  "incidencias": [
+    "El PCAP no indica fecha ni hora de cierre de ofertas; solo consta en el XML, por lo que no se puede contrastar.",
+    "El XML no trae importe con IVA (null); el pliego sí: 17.225,32 EUR (no es una contradicción).",
+    "Sin lotes (PCAP apartado A1: 'No')."
+  ]
+}

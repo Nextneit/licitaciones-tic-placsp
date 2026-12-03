@@ -1,0 +1,74 @@
+{
+ "cobertura": {
+  "zips": [
+   {
+    "zip": "9aaa4c17fd_licitacionesPerfilesContratanteCompleto3_202611.zip",
+    "ficheros": 122,
+    "en_cadena": 122,
+    "fuera_de_cadena": [],
+    "fin_cadena": "licitacionesPerfilesContratanteCompleto3_20261030_202205.atom",
+    "fuente": "643"
+   },
+   {
+    "zip": "1d8bbaaa3b_licitacionesPerfilesContratanteCompleto3_202612.zip",
+    "ficheros": 1,
+    "en_cadena": 1,
+    "fuera_de_cadena": [],
+    "fin_cadena": "licitacionesPerfilesContratanteCompleto3_20261130_201526.atom",
+    "fuente": "643"
+   },
+   {
+    "zip": "74ac2f291d_PlataformasAgregadasSinMenores_202611.zip",
+    "ficheros": 52,
+    "en_cadena": 52,
+    "fuera_de_cadena": [],
+    "fin_cadena": "PlataformasAgregadasSinMenores_20261031_030101.atom",
+    "fuente": "1044"
+   },
+   {
+    "zip": "3b9a7a2ae8_PlataformasAgregadasSinMenores_202612.zip",
+    "ficheros": 9,
+    "en_cadena": 9,
+    "fuera_de_cadena": [],
+    "fin_cadena": "PlataformasAgregadasSinMenores_20261128_030105.atom",
+    "fuente": "1044"
+   }
+  ],
+  "live": {
+   "643": {
+    "paginas": [
+     "licitacionesPerfilesContratanteCompleto3.atom"
+    ],
+    "enlaza_con": "licitacionesPerfilesContratanteCompleto3_20261130_201526.atom"
+   },
+   "1044": {
+    "paginas": [
+     "PlataformasAgregadasSinMenores.atom"
+    ],
+    "enlaza_con": "PlataformasAgregadasSinMenores_20261203_030100.atom"
+   }
+  },
+  "total_registros": 88767
+ },
+ "huecos": [],
+ "feeds_sin_enlace": [],
+ "expedientes_total": 55742,
+ "publicados_24_11": 570,
+ "cumplen_importe": 294,
+ "dudosas_sin_importe": [],
+ "candidatas": 28,
+ "incluidas": 13,
+ "descartadas": 15,
+ "fronterizas": [
+  "2026Qd600736",
+  "2026-065",
+  "CON-SERV-2026000086",
+  "006_26001719"
+ ],
+ "verificacion_primer_DOC_CN": {
+  "DOC_CN con fecha 24/11 en alguna versión/medio": 771,
+  "  de ellos, ya publicados antes (republicación/corrección/otro medio) -> excluidos": 203,
+  "  de ellos, 24/11 es la primera fecha": 568
+ },
+ "expedientes_con_DOC_CN_cambiante_entre_versiones": 2087
+}
