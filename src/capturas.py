@@ -49,6 +49,9 @@ def main():
             pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
             res[scheme] = pg.evaluate(CHECK)
             pg.screenshot(path=str(IMG / f"informe-{scheme}-completo.png"), full_page=True)
+            if scheme == "light":
+                pg.add_style_tag(content=".filters{position:static!important}")
+                pg.locator("details.annex").nth(1).screenshot(path=str(IMG / "informe-anexo-republicadas.png"))
             ctx.close()
         # móvil
         ctx = b.new_context(viewport={"width": 390, "height": 800}, color_scheme="light", device_scale_factor=2)

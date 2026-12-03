@@ -59,9 +59,10 @@
 - Ejecución: `python -m src.main --fase N` (1-4) o `--fase all`.
 - Muestras aleatorias (verificación): semilla fija **42**.
 
-## Estado del proyecto
+## Estado del proyecto: COMPLETADO
 (Actualizar al terminar cada fase.)
 - [x] Fase 1 – Localización (`docs/fases/fase1_localizacion.md`): `output/candidatas.csv` listo (revisado con el usuario; reglas de lotes y exhaustividad aplicadas).
+  - Republicadas: los 201 expedientes con primer anuncio anterior y un DOC_CN del 24/11 quedan fuera de la lista principal; 9 candidatas TIC < 70.000 € (3 TIC, 4 descartadas, 2 falsos positivos) se documentan en `output/republicadas.csv` (`src/republicadas.py`, veredictos en `src/republicadas_manual.json`) y en el anexo del informe; ninguna es nueva licitación, por eso no pasan por la fase 2.
   - Resultado: 55.742 expedientes → 570 publicados el 24/11 → 294 cumplen importe → 28 candidatas (13 INCLUIDAS, 3 DUDOSAS, 12 DESCARTADAS; ver `output/candidatas.csv` y `output/fase1_resumen.json`).
   - Datos: el XML de los feeds NO trae descripción del objeto (solo título y títulos de lote), así que las palabras clave se buscan ahí.
   - Clasificación: reglas + revisión manual en `src/clasificacion_manual.json` (campo `confianza`).
@@ -72,4 +73,4 @@
   - Fórmulas en imagen transcritas a mano (PNG, `render_page_png`) con `"fuente": "transcrito de imagen, p. X"`; duraciones distintas PCAP/PPT en `cuanto_pagan.duraciones_pcap_ppt`.
   - Limitaciones: `PcPG/2026/829652` sin pliegos (robots.txt de contratosdegalicia.gal lo prohíbe; importes XML incoherentes 24.000/29.040). Sin OCR automático.
 - [x] Fase 3 – Entregables (`docs/fases/fase3_entregables.md`): `python -m src.main --fase 3` genera `output/informe.html`, `licitaciones.xlsx` y `licitaciones.json` con `src/build_report.py` (sin datos a mano). Capturas y comprobaciones de maqueta con `python -m src.capturas` (Playwright) en `docs/img/`. **Pendiente de revisión del usuario.**
-- [ ] Fase 4 – Verificación (`docs/fases/fase4_verificacion.md`)
+- [x] Fase 4 – Verificación (`docs/fases/fase4_verificacion.md`): `python -m src.main --fase 4` (o `python -m src.verificar`) escribe `output/verificacion.md` y `output/verificacion_auto.json`. 101 comprobaciones correctas, 9 avisos explicados, 0 errores. Revisión independiente (semilla 42: CONMIX-0310/2026, 2026/CO_SSUM/0046, 2026-065) con subagente nuevo: 33 campos, 0 contradicciones, 5 omisiones/abreviaturas corregidas. Resultado final: **13 licitaciones**, 379.041,81 € sin IVA (12 de 13; Invox sin importe en pliegos).

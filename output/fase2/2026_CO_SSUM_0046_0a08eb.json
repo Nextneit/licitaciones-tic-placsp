@@ -61,11 +61,21 @@
    }
   },
   "forma_pago": {
-   "valor": "Pago anual; abonos a cuenta: NO. Anualidades IVA incluido: 18.000 € en 2027, 2028 y 2029",
-   "cita": {
-    "documento": "PCAP 01_PCAP.txt",
-    "pagina": 8
-   }
+   "valor": "Pago anual; abonos a cuenta: NO. Anualidades IVA incluido: 18.000 € en 2027, 2028 y 2029. Facturación electrónica obligatoria (importes superiores a 5.000 € IVA incluido) al registro de facturas www.vitoria-gasteiz.org/facturas. Si el Ayuntamiento no abona en el plazo de treinta días siguientes a la aprobación de los documentos de conformidad, se devengan intereses de demora.",
+   "cita": [
+    {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 8
+    },
+    {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 40
+    },
+    {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 42
+    }
+   ]
   }
  },
  "baremo": {
@@ -100,7 +110,7 @@
   ],
   "criterios_juicio_de_valor": [],
   "formula_precio": {
-   "texto_literal": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima) ... Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
+   "texto_literal": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima). Siendo: Puntuación oferta = Puntuación de la oferta; Puntuación máxima = Puntuación máxima posible a obtener; Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
    "cita": {
     "documento": "PCAP 01_PCAP.txt",
     "pagina": 11
@@ -120,8 +130,11 @@
  "cierre": {
   "fecha_hora": "2026-12-16 14:00:00",
   "regla_pliego": {
-   "texto_literal": "no consta",
-   "cita": {},
+   "texto_literal": "Las ofertas deberán ser presentadas única y exclusivamente, con carácter obligatorio, de forma electrónica a través de la Plataforma de contratación de Euskadi antes de la fecha y hora establecidas en el anuncio de licitación para la entrega de las ofertas.",
+   "cita": {
+    "documento": "PCAP 01_PCAP.txt",
+    "pagina": 5
+   },
    "n": null,
    "tipo": null,
    "fecha_expresa": null
@@ -169,6 +182,7 @@
   "Incoherencia interna en el pliego: la PPT exige experiencia superior a 2 años (p. 2) mientras que el criterio de mejoras puntúa los años que superen los 5 años (p. 11).",
   "Pequeña incoherencia interna: valor estimado total 44.628,08 € frente a tipo de licitación 44.628,09 € (p. 6).",
   "Exención de solvencia económica y técnica (art. 159.6 LCSP) (p. 9). Garantía definitiva 5 % (p. 7). Lotes: no procede (p. 6).",
-  "Los criterios automáticos suman 100 puntos (75 + 10 + 15); la carátula marca no ser 'único criterio precio' (p. 7)."
+  "Los criterios automáticos suman 100 puntos (75 + 10 + 15); la carátula marca no ser 'único criterio precio' (p. 7).",
+  "Revisión independiente (fase 4): se amplió la forma de pago y se copió el texto literal del pliego sobre el plazo de presentación (remite a la fecha y hora del anuncio); no hay regla de plazo comprobable. La fórmula del precio se completó con el texto literal íntegro (antes abreviada)."
  ]
 }

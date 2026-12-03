@@ -136,7 +136,7 @@
    }
   ],
   "formula_precio": {
-   "texto_literal": "(OfM / OfP) x PUN",
+   "texto_literal": "(OfM / OfP) x PUN. PUN: Puntos que se reparten por el criterio PRECIO. OfM: Importe de la Oferta MENOR valida. OfP: Importe de la Oferta del Licitante.",
    "cita": {
     "documento": "PCAP 01_PCAP.txt",
     "pagina": 12
@@ -156,11 +156,17 @@
  "cierre": {
   "fecha_hora": "2026-12-09 23:59:00",
   "regla_pliego": {
-   "texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante",
-   "cita": {
-    "documento": "PCAP 01_PCAP.txt",
-    "pagina": 6
-   },
+   "texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante. Hora límite: 23:59 h",
+   "cita": [
+    {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 6
+    },
+    {
+     "documento": "PCAP 01_PCAP.txt",
+     "pagina": 7
+    }
+   ],
    "n": 15,
    "tipo": "naturales",
    "fecha_expresa": null
@@ -223,6 +229,7 @@
   "El PCAP indica 'Se comunicará con una antelación mínima de XX meses' en prórroga (plantilla sin rellenar), irrelevante al no admitirse prórroga.",
   "No se establecen criterios de desempate, umbrales mínimos ni fases de procedimiento (campos vacíos en PCAP pp.15-16).",
   "El adicional 03_ADICIONAL.txt es la declaración responsable (formulario), sin baremo ni fórmulas.",
-  "Tras añadir el lector de .xlsx se leyó MODELO OFERTA.xlsx (04_ADICIONAL, hoja 1): precios máximos sin IVA: línea 1 suscripción anual A3 INNUVA SaaS, 3 uds x 16.900 €; línea 2 migración de A3EQUIPO, 1 ud x 3.000 €; línea 3 bolsa de 90 horas x 75 €; total 60.450 €, coincide con el importe del PCAP."
+  "Tras añadir el lector de .xlsx se leyó MODELO OFERTA.xlsx (04_ADICIONAL, hoja 1): precios máximos sin IVA: línea 1 suscripción anual A3 INNUVA SaaS, 3 uds x 16.900 €; línea 2 migración de A3EQUIPO, 1 ud x 3.000 €; línea 3 bolsa de 90 horas x 75 €; total 60.450 €, coincide con el importe del PCAP.",
+  "Revisión independiente (fase 4): se completaron la fórmula del precio (definición de variables) y la regla del plazo (hora límite 23:59 h) con el texto literal del pliego."
  ]
 }

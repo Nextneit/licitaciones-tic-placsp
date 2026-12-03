@@ -29,6 +29,8 @@ def fase1():
     expedientes, stats = flt.stage1(jsonl)
     cands = flt.classify(flt.stage2(expedientes))
     flt.write_csv(cands, OUT / "candidatas.csv")
+    from . import republicadas
+    rep = republicadas.build(jsonl, OUT / "republicadas.csv")  # republicadas el 24/11 (anexo, fuera de la lista principal)
 
     # Verificación de la regla "primer DOC_CN"
     reglas = collections.Counter()
@@ -52,6 +54,7 @@ def fase1():
         "expedientes_total": stats["expedientes_total"], "publicados_24_11": stats["publicadas_24_11"],
         "cumplen_importe": sum(1 for r in expedientes if r["importe_eval"]["estado"] == "incluible"),
         "dudosas_sin_importe": [r["folder_id"] for r in expedientes if r["importe_eval"]["estado"] == "dudosa"],
+        "republicadas_tic_o_candidatas": len(rep),
         "candidatas": len(cands), "incluidas": len(inc),
         "dudosas": sum(1 for r in cands if r["clasificacion"] == "DUDOSA"),
         "descartadas": sum(1 for r in cands if r["clasificacion"] == "DESCARTADA"),
@@ -102,6 +105,9 @@ def main():
                 break
         elif f == "2":
             fase2()
+        elif f == "4":
+            from . import verificar
+            verificar.main_all()
         elif f == "3":
             from . import build_report
             build_report.main()

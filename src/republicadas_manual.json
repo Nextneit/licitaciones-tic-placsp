@@ -1,0 +1,38 @@
+{
+ "1952|17047_17048_17049": {
+  "clasificacion": "TIC",
+  "motivo": "Mantenimiento, desarrollos evolutivos, actualizaciones y soporte de Microsoft Dynamics 365 Business Central (PPT p. 1): mantenimiento evolutivo de software. Base sin IVA 25.200 € (valor estimado 75.600 € con prórrogas)."
+ },
+ "50/2026-8044F|18705_18706_18708": {
+  "clasificacion": "TIC",
+  "motivo": "Suministro de licencia de software de copias de seguridad (CPV 48218000); licencia. Base sin IVA 5.418,90 €."
+ },
+ "1223/2026|18512_18513_18515": {
+  "clasificacion": "DESCARTADA",
+  "motivo": "Asistencia técnica al departamento de informática (CPV 72590000): soporte informático genérico, sin entregable de software."
+ },
+ "CP00155/2026|G08215824": {
+  "clasificacion": "DESCARTADA",
+  "motivo": "Servicio de publicación de ofertas de empleo y acceso a base de datos de candidatos en un portal de terceros (CPV 72400000): servicio de acceso, sin desarrollo ni implantación de software."
+ },
+ "80/26|18143_18144_18145": {
+  "clasificacion": "DESCARTADA",
+  "motivo": "Programa municipal de promoción juvenil gamificado (CPV 80310000); la plataforma y los recursos digitales son un componente accesorio y el PPT excluye el suministro aislado de una plataforma."
+ },
+ "2026-060521|24446_24448_25089": {
+  "clasificacion": "FALSO POSITIVO",
+  "motivo": "Alquiler de equipos de iluminación y sonido; 'plataforma' es un falso positivo de palabra clave."
+ },
+ "26/085|18158_18159_18160": {
+  "clasificacion": "FALSO POSITIVO",
+  "motivo": "Asistencia técnica para un plan de igualdad; 'desarrollo' es un falso positivo de palabra clave."
+ },
+ "10/2026|17341_17342_17343": {
+  "clasificacion": "TIC",
+  "motivo": "Suscripción anual de licencias de software Autodesk (licencias, etiqueta licencia). Base sin IVA 66.115,70 € < 70.000, pero valor estimado 132.231,40 € (caso frontera de importe)."
+ },
+ "33/2026|17732_17733_17734": {
+  "clasificacion": "DESCARTADA",
+  "motivo": "Soporte y mantenimiento Forticare y suscripciones para hardware de seguridad (firewall): hardware y ciberseguridad sin desarrollo."
+ }
+}

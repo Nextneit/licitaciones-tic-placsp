@@ -1,0 +1,42 @@
+{
+ "id": "2026-065_af325e",
+ "que_piden": {
+  "texto": "Contrato mixto de suministro en modalidad SaaS de la aplicación de gestión de RR.HH. y nóminas A3INNUVA (Laboral-Nóminas, hasta 800 trabajadores, con módulo de gestión de la formación y módulo WebServices, 8 usuarios concurrentes) y servicio de mantenimiento, para Calvià 2000, S.A. Incluye análisis funcional, configuración, puesta en funcionamiento y migración de datos desde A3EQUIPO (máximo 30 días naturales desde el inicio). Servicio de soporte/mantenimiento (actualizaciones y cambios legales, atención al usuario L-V 9:00-16:00, ANS con disponibilidad 99,9%), formación y bolsa de 90 horas para integraciones e informes a medida (esta última consta en el modelo de oferta). Exige habilitación de Partner Gold de Wolters Kluwer para A3INNUVA.",
+  "citas": [
+   {"documento": "01_PCAP.txt", "pagina": 1},
+   {"documento": "02_PPT.txt", "pagina": 1},
+   {"documento": "02_PPT.txt", "pagina": 2},
+   {"documento": "02_PPT.txt", "pagina": 5},
+   {"documento": "03_ADICIONAL.txt (modelo de oferta, hoja Hoja1)", "pagina": 1},
+   {"documento": "01_PCAP.txt", "pagina": 6}
+  ]
+ },
+ "cuanto_pagan": {
+  "importe_sin_iva": {"valor": "60.450,00 € (presupuesto máximo/indicativo para la duración inicial; valor estimado 60.450,00 € contrato inicial 3 años). Modelo de oferta: línea 1 suscripción anual 3 x 16.900 €; línea 2 migración 1 x 3.000 €; línea 3 bolsa de horas 90 x 75 €", "cita": {"documento": "01_PCAP.txt", "pagina": 2}},
+  "importe_con_iva": {"valor": "73.144,50 € (IVA 12.694,50 €)", "cita": {"documento": "01_PCAP.txt", "pagina": 2}},
+  "duracion": {"valor": "3 años desde la formalización del contrato (PCAP). PPT: 'El contrato tendrá una duración de 3 años'. Plazo de migración y puesta en funcionamiento: máximo 30 días naturales desde el inicio del contrato (PPT)", "cita": {"documento": "01_PCAP.txt", "pagina": 3}},
+  "prorrogas": {"numero": "No se admite prórroga (casilla NO marcada; número máximo en blanco)", "duracion": "no consta", "cita": {"documento": "01_PCAP.txt", "pagina": 4}},
+  "forma_pago": {"valor": "Calvià 2000 abonará en 30 días siguientes a la aprobación de los documentos de conformidad (que se aprueban/rechazan en 30 días desde la entrega efectiva). El contratista presenta factura mensualmente en facturas@calvia2000.es en 30 días desde la entrega efectiva. Anualidades (sin IVA): 2027 22.150,00 €; 2028 19.150,00 €; 2029 19.150,00 €. Revisión de precios: no procede.", "cita": {"documento": "01_PCAP.txt", "pagina": 8}}
+ },
+ "baremo": {
+  "criterios_automaticos": [
+   {"criterio": "Valoración económica (precio)", "puntos": "hasta 80 (80 %)", "como_se_calcula": "(OfM / OfP) x PUN. Exclusión si no se ofertan todos los elementos del modelo de oferta o si se supera algún precio máximo unitario (línea 1: 16.900 €/ud; línea 2: 3.000 €; línea 3: 75 €/h).", "cita": {"documento": "01_PCAP.txt", "pagina": 12}}
+  ],
+  "criterios_juicio_de_valor": [
+   {"criterio": "2.1 Conocimiento funcional de la aplicación (demostración práctica)", "puntos": "hasta 4 (20 % del bloque)", "como_se_calcula": "Escala: Excelente 100 % (4,0), Buena 75 % (3,0), Suficiente 50 % (2,0), Insuficiente 25 % (1,0), No realizada o inadecuada 0 %", "cita": {"documento": "01_PCAP.txt", "pagina": 12}},
+   {"criterio": "2.2 Diagnóstico y resolución de incidencias", "puntos": "hasta 5 (25 %)", "como_se_calcula": "Se valora la metodología para identificar el origen, comprobar, determinar consecuencias, ejecutar/proponer la solución y verificar su resolución; no se fija escala de porcentajes en el texto", "cita": {"documento": "01_PCAP.txt", "pagina": 13}},
+   {"criterio": "2.3 Conocimiento de normativa laboral, fiscal y de Seguridad Social", "puntos": "hasta 3 (15 %)", "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 %", "cita": {"documento": "01_PCAP.txt", "pagina": 13}},
+   {"criterio": "2.4 Organización del soporte, priorización y escalado de incidencias", "puntos": "hasta 5 (25 %)", "como_se_calcula": "Se valora la metodología propuesta y demostrada desde la recepción hasta el cierre (registro, clasificación, prioridad, asignación, incidencias críticas, coordinación, seguimiento); no se fija escala de porcentajes", "cita": {"documento": "01_PCAP.txt", "pagina": 13}},
+   {"criterio": "2.5 Comunicación y atención al usuario", "puntos": "hasta 3 (15 %)", "como_se_calcula": "Escala: Excelente 100 % (3,00), Buena 75 % (2,25), Suficiente 50 % (1,50), Insuficiente 25 % (0,75), No realizada o inadecuada 0 % (0,00)", "cita": {"documento": "01_PCAP.txt", "pagina": 14}}
+  ],
+  "formula_precio": {"texto_literal": "(OfM / OfP) x PUN  -- PUN: Puntos que se reparten por el criterio PRECIO; OfM: Importe de la Oferta MENOR valida; OfP: Importe de la Oferta del Licitante.", "cita": {"documento": "01_PCAP.txt", "pagina": 12}},
+  "anormalidad_baja_temeraria": {"texto_literal": "K. PARÁMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149 LCSP): Los indicados reglamentariamente", "umbral": "no consta (remisión a 'los indicados reglamentariamente'; el pliego no fija porcentaje)", "metodo": "no consta (remisión reglamentaria, sin detalle en el pliego)", "cita": {"documento": "01_PCAP.txt", "pagina": 7}}
+ },
+ "cierre": {
+  "fecha_hora": "no consta fecha concreta; solo la regla del pliego, con hora límite 23:59 h",
+  "regla_pliego": {"texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante. Hora límite: 23:59 h. (Preguntas: hasta dos días hábiles antes de la finalización del plazo de presentación de ofertas indicado en la Plataforma de Contratación del Sector Público.)", "cita": {"documento": "01_PCAP.txt", "pagina": 6}},
+  "lugar_o_medio": "Licitación electrónica, mediante la herramienta de presentación electrónica de ofertas (sobre mixto de documentación administrativa y juicio de valor, y sobre de criterios cuantificables automáticamente; modelo de oferta como plantilla firmada). Lugar sólo para licitación no electrónica: c/Illes Balears, 25, 07180 Calvià.",
+  "cita_lugar": {"documento": "01_PCAP.txt", "pagina": 6}
+ },
+ "observaciones": "Procedimiento abierto simplificado, no sujeto a regulación armonizada. Discrepancia PCAP/PPT en certificaciones: PCAP F.2 exige ISO 9001 e ISO 14001 (p. 5); PPT 3.1 exige además ISO 27001 y ENS nivel medio (p. 1). Demostración práctica se agenda de mutuo acuerdo en la semana siguiente a la apertura del sobre mixto (PCAP p. 15). Garantía definitiva 5 % (PCAP p. 6); sin umbral mínimo de puntuación."
+}

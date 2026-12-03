@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T19:16:56",
+ "generado": "2026-12-03T19:34:19",
  "titulo": "Licitaciones TIC publicadas el 24/11/2026 (< 70.000 €)",
  "fuente": "Datos abiertos de la Plataforma de Contratación del Sector Público (sindicación 643 y 1044) y pliegos PCAP/PPT enlazados en ellos",
  "fecha_referencia_estado": "2026-12-03",
@@ -394,7 +394,7 @@
       }
      ],
      "formula_precio": {
-      "texto_literal": "(OfM / OfP) x PUN",
+      "texto_literal": "(OfM / OfP) x PUN. PUN: Puntos que se reparten por el criterio PRECIO. OfM: Importe de la Oferta MENOR valida. OfP: Importe de la Oferta del Licitante.",
       "cita": {
        "documento": "PCAP 01_PCAP.txt",
        "pagina": 12
@@ -414,11 +414,17 @@
     "cierre": {
      "fecha_hora": "2026-12-09 23:59:00",
      "regla_pliego": {
-      "texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante",
-      "cita": {
-       "documento": "PCAP 01_PCAP.txt",
-       "pagina": 6
-      },
+      "texto_literal": "Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en que aparezca publicado en el perfil del contratante. Hora límite: 23:59 h",
+      "cita": [
+       {
+        "documento": "PCAP 01_PCAP.txt",
+        "pagina": 6
+       },
+       {
+        "documento": "PCAP 01_PCAP.txt",
+        "pagina": 7
+       }
+      ],
       "n": 15,
       "tipo": "naturales",
       "fecha_expresa": null
@@ -481,7 +487,8 @@
      "El PCAP indica 'Se comunicará con una antelación mínima de XX meses' en prórroga (plantilla sin rellenar), irrelevante al no admitirse prórroga.",
      "No se establecen criterios de desempate, umbrales mínimos ni fases de procedimiento (campos vacíos en PCAP pp.15-16).",
      "El adicional 03_ADICIONAL.txt es la declaración responsable (formulario), sin baremo ni fórmulas.",
-     "Tras añadir el lector de .xlsx se leyó MODELO OFERTA.xlsx (04_ADICIONAL, hoja 1): precios máximos sin IVA: línea 1 suscripción anual A3 INNUVA SaaS, 3 uds x 16.900 €; línea 2 migración de A3EQUIPO, 1 ud x 3.000 €; línea 3 bolsa de 90 horas x 75 €; total 60.450 €, coincide con el importe del PCAP."
+     "Tras añadir el lector de .xlsx se leyó MODELO OFERTA.xlsx (04_ADICIONAL, hoja 1): precios máximos sin IVA: línea 1 suscripción anual A3 INNUVA SaaS, 3 uds x 16.900 €; línea 2 migración de A3EQUIPO, 1 ud x 3.000 €; línea 3 bolsa de 90 horas x 75 €; total 60.450 €, coincide con el importe del PCAP.",
+     "Revisión independiente (fase 4): se completaron la fórmula del precio (definición de variables) y la regla del plazo (hora límite 23:59 h) con el texto literal del pliego."
     ]
    }
   },
@@ -887,11 +894,21 @@
       }
      },
      "forma_pago": {
-      "valor": "Pago anual; abonos a cuenta: NO. Anualidades IVA incluido: 18.000 € en 2027, 2028 y 2029",
-      "cita": {
-       "documento": "PCAP 01_PCAP.txt",
-       "pagina": 8
-      }
+      "valor": "Pago anual; abonos a cuenta: NO. Anualidades IVA incluido: 18.000 € en 2027, 2028 y 2029. Facturación electrónica obligatoria (importes superiores a 5.000 € IVA incluido) al registro de facturas www.vitoria-gasteiz.org/facturas. Si el Ayuntamiento no abona en el plazo de treinta días siguientes a la aprobación de los documentos de conformidad, se devengan intereses de demora.",
+      "cita": [
+       {
+        "documento": "PCAP 01_PCAP.txt",
+        "pagina": 8
+       },
+       {
+        "documento": "PCAP 01_PCAP.txt",
+        "pagina": 40
+       },
+       {
+        "documento": "PCAP 01_PCAP.txt",
+        "pagina": 42
+       }
+      ]
      }
     },
     "baremo": {
@@ -926,7 +943,7 @@
      ],
      "criterios_juicio_de_valor": [],
      "formula_precio": {
-      "texto_literal": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima) ... Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
+      "texto_literal": "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima). Siendo: Puntuación oferta = Puntuación de la oferta; Puntuación máxima = Puntuación máxima posible a obtener; Baja oferta = Porcentaje de baja de la oferta a valorar; Baja máxima = Mayor porcentaje de baja de las ofertas presentadas. Cuando el mayor porcentaje de baja ofertado por las ofertas admitidas sea inferior a un 10% el valor de este parámetro será 10%.",
       "cita": {
        "documento": "PCAP 01_PCAP.txt",
        "pagina": 11
@@ -946,8 +963,11 @@
     "cierre": {
      "fecha_hora": "2026-12-16 14:00:00",
      "regla_pliego": {
-      "texto_literal": "no consta",
-      "cita": {},
+      "texto_literal": "Las ofertas deberán ser presentadas única y exclusivamente, con carácter obligatorio, de forma electrónica a través de la Plataforma de contratación de Euskadi antes de la fecha y hora establecidas en el anuncio de licitación para la entrega de las ofertas.",
+      "cita": {
+       "documento": "PCAP 01_PCAP.txt",
+       "pagina": 5
+      },
       "n": null,
       "tipo": null,
       "fecha_expresa": null
@@ -995,7 +1015,8 @@
      "Incoherencia interna en el pliego: la PPT exige experiencia superior a 2 años (p. 2) mientras que el criterio de mejoras puntúa los años que superen los 5 años (p. 11).",
      "Pequeña incoherencia interna: valor estimado total 44.628,08 € frente a tipo de licitación 44.628,09 € (p. 6).",
      "Exención de solvencia económica y técnica (art. 159.6 LCSP) (p. 9). Garantía definitiva 5 % (p. 7). Lotes: no procede (p. 6).",
-     "Los criterios automáticos suman 100 puntos (75 + 10 + 15); la carátula marca no ser 'único criterio precio' (p. 7)."
+     "Los criterios automáticos suman 100 puntos (75 + 10 + 15); la carátula marca no ser 'único criterio precio' (p. 7).",
+     "Revisión independiente (fase 4): se amplió la forma de pago y se copió el texto literal del pliego sobre el plazo de presentación (remite a la fecha y hora del anuncio); no hay regla de plazo comprobable. La fórmula del precio se completó con el texto literal íntegro (antes abreviada)."
     ]
    }
   },
@@ -3375,5 +3396,164 @@
    "motivo": "Fase 2: oficina técnica de coordinación de proyectos web con entregables de informes y cuadros de mando; el PPT (p. 5) excluye 'la realització directa de desenvolupaments'. Consultoría sin entregable de software",
    "enlace_placsp": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888"
   }
- ]
+ ],
+ "republicadas_24_11": {
+  "criterio": "Primer anuncio de licitación anterior al 24/11 con un nuevo anuncio fechado el 24/11; fuera de la lista principal.",
+  "expedientes": [
+   {
+    "expediente": "10/2026",
+    "organo": "DonostiaTIK-Gerente",
+    "titulo": "Suministro para la suscripción anual de los productos software AUTODESK del Ayuntamiento de San Sebastián y demás entidades municipales",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755170/es_doc/index.html",
+    "cpv": "48000000",
+    "base_sin_iva": "66115.70",
+    "valor_estimado": "132231.40",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-11-02",
+    "fechas_DOC_CN": "2026-11-02 (Perfil del contratante) | 2026-11-18 (Perfil del contratante) | 2026-11-24 (Perfil del contratante)",
+    "estado_xml": "EV",
+    "cierre_fecha": "2026-11-17",
+    "cierre_hora": "23:59:00",
+    "abierta_03_12_2026": "cerrada",
+    "clasificacion_tic": "TIC",
+    "motivo_clasificacion": "Suscripción anual de licencias de software Autodesk (licencias, etiqueta licencia). Base sin IVA 66.115,70 € < 70.000, pero valor estimado 132.231,40 € (caso frontera de importe).",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-17 (sin cambios); estado EV → EV; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20825462 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755170/es_doc/index.html), actualizada 2026-11-24T13:27:40.928+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "1952",
+    "organo": "Sociedad Pública de Gestión Ambiental, IHOBE, S.A.-Director general",
+    "titulo": "Servicio de mantenimiento, desarrollos evolutivos, actualizaciones y soporte y acompañamiento al usuario para Microsoft Dynamics 365 Business Central",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso748809/es_doc/index.html",
+    "cpv": "72000000",
+    "base_sin_iva": "25200.00",
+    "valor_estimado": "75600.00",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-11-02",
+    "fechas_DOC_CN": "2026-11-02 (Perfil del contratante) | 2026-11-16 (Perfil del contratante) | 2026-11-18 (Perfil del contratante) | 2026-11-24 (Perfil del contratante) | 2026-11-25 (Perfil del contratante) | 2026-11-27 (Perfil del contratante) | 2026-11-30 (Perfil del contratante)",
+    "estado_xml": "EV",
+    "cierre_fecha": "2026-11-16",
+    "cierre_hora": "12:00:00",
+    "abierta_03_12_2026": "cerrada",
+    "clasificacion_tic": "TIC",
+    "motivo_clasificacion": "Mantenimiento, desarrollos evolutivos, actualizaciones y soporte de Microsoft Dynamics 365 Business Central (PPT p. 1): mantenimiento evolutivo de software. Base sin IVA 25.200 € (valor estimado 75.600 € con prórrogas).",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-16 (sin cambios); estado EV → EV; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20825532 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso748809/es_doc/index.html), actualizada 2026-11-25T15:11:59.731+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "50/2026-8044F",
+    "organo": "Ayuntamiento de Leioa-Alcaldia",
+    "titulo": "Suministro de la licencia del software para la realización y gestión de las copias de seguridad de los servidores municipales.",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758222/es_doc/index.html",
+    "cpv": "48218000",
+    "base_sin_iva": "5418.90",
+    "valor_estimado": "5418.90",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-11-10",
+    "fechas_DOC_CN": "2026-11-10 (Perfil del contratante) | 2026-11-24 (Perfil del contratante) | 2026-11-25 (Perfil del contratante)",
+    "estado_xml": "EV",
+    "cierre_fecha": "2026-11-24",
+    "cierre_hora": "17:00:00",
+    "abierta_03_12_2026": "cerrada",
+    "clasificacion_tic": "TIC",
+    "motivo_clasificacion": "Suministro de licencia de software de copias de seguridad (CPV 48218000); licencia. Base sin IVA 5.418,90 €.",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-24 (sin cambios); estado PUB → EV; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881484 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758222/es_doc/index.html), actualizada 2026-11-25T15:11:34.568+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "1223/2026",
+    "organo": "Ayuntamiento de Galdakao-Alcalde",
+    "titulo": "Contrato de asistencia técnica al departamento de informática",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html",
+    "cpv": "72590000",
+    "base_sin_iva": "33057.85",
+    "valor_estimado": "132231.40",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-11-20",
+    "fechas_DOC_CN": "2026-11-20 (Perfil del contratante) | 2026-11-24 (Perfil del contratante)",
+    "estado_xml": "PUB",
+    "cierre_fecha": "2026-12-07",
+    "cierre_hora": "18:00:00",
+    "abierta_03_12_2026": "abierta",
+    "clasificacion_tic": "DESCARTADA",
+    "motivo_clasificacion": "Asistencia técnica al departamento de informática (CPV 72590000): soporte informático genérico, sin entregable de software.",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-12-07 (sin cambios); estado PUB → PUB; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20972005 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html), actualizada 2026-11-24T15:11:48.163+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "33/2026",
+    "organo": "Aguas Municipales de Vitoria-Gasteiz, S.A.U. -Consejo de Administración",
+    "titulo": "Servicios de soporte y mantenimiento Forticare premium y otros servicios de suscripción para el hardware y software de los equipos de comunicaciones y seguridad Fortinet propiedad de AMVISA",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762098/es_doc/index.html",
+    "cpv": "72500000",
+    "base_sin_iva": "35050.00",
+    "valor_estimado": "77110.00",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-11-11",
+    "fechas_DOC_CN": "2026-11-11 (Perfil del contratante) | 2026-11-24 (Perfil del contratante) | 2026-11-26 (Perfil del contratante) | 2026-11-30 (Perfil del contratante)",
+    "estado_xml": "EV",
+    "cierre_fecha": "2026-11-26",
+    "cierre_hora": "14:00:00",
+    "abierta_03_12_2026": "cerrada",
+    "clasificacion_tic": "DESCARTADA",
+    "motivo_clasificacion": "Soporte y mantenimiento Forticare y suscripciones para hardware de seguridad (firewall): hardware y ciberseguridad sin desarrollo.",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-26 (sin cambios); estado PUB → PUB; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20891246 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762098/es_doc/index.html), actualizada 2026-11-24T13:27:30.198+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "80/26",
+    "organo": "Ayuntamiento de Basauri-Alcalde",
+    "titulo": "Servicio de desarrollo, implantación y dinamización del proyecto “Lotu Basauri” para el Ayuntamiento de Basauri.",
+    "enlace_placsp": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750877/es_doc/index.html",
+    "cpv": "80310000",
+    "base_sin_iva": "62510.74",
+    "valor_estimado": "75012.89",
+    "con_iva": "no consta",
+    "primer_anuncio": "2026-10-16",
+    "fechas_DOC_CN": "2026-10-16 (Perfil del contratante) | 2026-10-30 (Perfil del contratante) | 2026-11-02 (Perfil del contratante) | 2026-11-16 (Perfil del contratante) | 2026-11-24 (Perfil del contratante)",
+    "estado_xml": "EV",
+    "cierre_fecha": "2026-11-02",
+    "cierre_hora": "18:00:00",
+    "abierta_03_12_2026": "cerrada",
+    "clasificacion_tic": "DESCARTADA",
+    "motivo_clasificacion": "Programa municipal de promoción juvenil gamificado (CPV 80310000); la plataforma y los recursos digitales son un componente accesorio y el PPT excluye el suministro aislado de una plataforma.",
+    "motivo_nuevo_anuncio": "Sin motivo expreso en el XML: nuevo anuncio en el Perfil sin cambios en documentos, importes ni plazo",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-02 (sin cambios); estado EV → EV; tipos de aviso en el expediente: DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20707870 (enlace de la entrada: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750877/es_doc/index.html), actualizada 2026-11-24T09:11:53.203+01:00, fichero PlataformasAgregadasSinMenores_20261126_030048_4.atom",
+    "en_anexo": "sí"
+   },
+   {
+    "expediente": "CP00155/2026",
+    "organo": "Secretaría General de ASEPEYO. Mutua Colaboradora con la Seguridad Social, num. 151",
+    "titulo": "Servicio de publicación de ofertas de trabajo y búsqueda en base de datos de candidatos a través de portal de empleo para ASEPEYO",
+    "enlace_placsp": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OoYQZ5dHzvx9Zh%2FyRJgM8w%3D%3D",
+    "cpv": "72400000",
+    "base_sin_iva": "53170.00",
+    "valor_estimado": "223314.00",
+    "con_iva": "64335.70",
+    "primer_anuncio": "2026-10-27",
+    "fechas_DOC_CN": "2026-10-27 (Perfil del contratante) | 2026-11-24 (DOUE)",
+    "estado_xml": "PUB",
+    "cierre_fecha": "2026-12-03",
+    "cierre_hora": "14:00:00",
+    "abierta_03_12_2026": "abierta",
+    "clasificacion_tic": "DESCARTADA",
+    "motivo_clasificacion": "Servicio de publicación de ofertas de empleo y acceso a base de datos de candidatos en un portal de terceros (CPV 72400000): servicio de acceso, sin desarrollo ni implantación de software.",
+    "motivo_nuevo_anuncio": "Ampliación de plazo (cierre 2026-11-26 → 2026-12-03) con publicación en DOUE el 24/11",
+    "evidencia": "Documentos idénticos (mismo hash); importes idénticos; cierre 2026-11-26 → 2026-12-03; estado PUB → PUB; tipos de aviso en el expediente: DOC_CD, DOC_CN (sin anulación ni desistimiento)",
+    "fuente": "Entrada ATOM https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20787996 (enlace de la entrada: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OoYQZ5dHzvx9Zh%2FyRJgM8w%3D%3D), actualizada 2026-11-24T11:16:58.170+01:00, fichero licitacionesPerfilesContratanteCompleto3_20261126_205008_13.atom",
+    "en_anexo": "sí"
+   }
+  ]
+ }
 }

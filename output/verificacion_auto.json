@@ -1,0 +1,662 @@
+[
+ {
+  "check": "campos",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "2 campos 'no consta', todos con motivo (prorrogas.numero, prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 23:59:00 vs CSV/XML 2026-12-09 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-09 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (3 criterios: 67, 13, 20)"
+ },
+ {
+  "check": "campos",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "1 campos 'no consta', todos con motivo (prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 23:59:00 vs CSV/XML 2026-12-09 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-09 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (6 criterios: 80, 4, 5, 3, 5, 3)"
+ },
+ {
+  "check": "campos",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "1 campos 'no consta', todos con motivo (prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-02 14:00:00 vs CSV/XML 2026-12-02 14:00:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "recalculado: cerrada; informe: cerrada"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "8004330008-2026-0011604",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (13 criterios: 20, 10, 5, 5, 5, 10, 10, 5, 5, 10, 5, 7, 3)"
+ },
+ {
+  "check": "campos",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-16 14:00:00 vs CSV/XML 2026-12-16 14:00:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (3 criterios: 75, 10, 15)"
+ },
+ {
+  "check": "campos",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 23:59:00 vs CSV/XML 2026-12-09 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-09 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 14:00:00 vs CSV/XML 2026-12-09 14:00:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "914787/26",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-11 23:59:00 vs CSV/XML 2026-12-11 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "300/2026/00590",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (4 criterios: 35, 20, 15, 30)"
+ },
+ {
+  "check": "campos",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-10 23:59:00 vs CSV/XML 2026-12-10 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-10 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "1 campos 'no consta', todos con motivo (prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-10 23:59:00 vs CSV/XML 2026-12-10 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-10 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (4 criterios: 75, 10, 10, 5)"
+ },
+ {
+  "check": "campos",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "1 campos 'no consta', todos con motivo (prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 13:00:59 vs CSV/XML 2026-12-09 13:00:59"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "regla del pliego da 2026-12-09T13:00:59 = fecha del XML"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "1 campos 'no consta', todos con motivo (prorrogas.duracion)"
+ },
+ {
+  "check": "iva",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-10 18:00:00 vs CSV/XML 2026-12-10 18:00:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "26/ANT/59252",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "todos los campos presentes"
+ },
+ {
+  "check": "iva",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "con/sin = 1.2100 (IVA 21 %)"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-09 23:59:00 vs CSV/XML 2026-12-09 23:59:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "LIC_000014/2026",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "suma de puntos = 100 (1 criterios: 100)"
+ },
+ {
+  "check": "campos",
+  "expediente": "PcPG/2026/829652",
+  "status": "ok",
+  "detalle": "11 campos 'no consta', todos con motivo (importe_sin_iva, importe_con_iva, duracion, prorrogas.numero, prorrogas.duracion, forma_pago, baremo.criterios, baremo.formula_precio, baremo.baja_temeraria, cierre.regla_pliego, cierre.lugar_o_medio)"
+ },
+ {
+  "check": "iva",
+  "expediente": "PcPG/2026/829652",
+  "status": "aviso",
+  "detalle": "importe no disponible (no consta): no se puede comprobar"
+ },
+ {
+  "check": "cierre_xml",
+  "expediente": "PcPG/2026/829652",
+  "status": "ok",
+  "detalle": "fecha_hora JSON = 2026-12-11 14:00:00 vs CSV/XML 2026-12-11 14:00:00"
+ },
+ {
+  "check": "estado_03_12",
+  "expediente": "PcPG/2026/829652",
+  "status": "ok",
+  "detalle": "recalculado: abierta; informe: abierta"
+ },
+ {
+  "check": "cierre_anomalo",
+  "expediente": "PcPG/2026/829652",
+  "status": "ok",
+  "detalle": "normal"
+ },
+ {
+  "check": "cierre_regla",
+  "expediente": "PcPG/2026/829652",
+  "status": "aviso",
+  "detalle": "el pliego no fija una regla de cierre comprobable (remite al anuncio o no consta)"
+ },
+ {
+  "check": "baremo_suma",
+  "expediente": "PcPG/2026/829652",
+  "status": "aviso",
+  "detalle": "sin baremo (pliegos no disponibles)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "CONMIX-0310/2026",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "2026-065",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "8004330008-2026-0011604",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "2026/CO_SSUM/0046",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "2026CONTRA000112",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "914787/26",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "300/2026/00590",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "2026000129/SERV/HAC",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "310/26",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "2611MS04",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "26/ANT/59252",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "LIC_000014/2026",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia",
+  "expediente": "PcPG/2026/829652",
+  "status": "ok",
+  "detalle": "JSON, xlsx y HTML coinciden (importes, cierre, estado, categoría, nº criterios)"
+ },
+ {
+  "check": "consistencia_totales",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "suma sin IVA 379.041,81 €, con IVA 458.640,60 €; JSON 379041.81/458640.6; portada 379.041,81 € / 458.640,60 €"
+ },
+ {
+  "check": "consistencia_totales",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "suma de la hoja Incluidas (sin IVA) = 379041.81"
+ },
+ {
+  "check": "republicadas",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "7 republicadas: CSV, xlsx, JSON y HTML coinciden"
+ },
+ {
+  "check": "republicadas",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "ninguna republicada está en la lista principal"
+ },
+ {
+  "check": "republicadas",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "todas con clasificación, motivo, evidencia y fuente"
+ },
+ {
+  "check": "republicadas",
+  "expediente": "(global)",
+  "status": "ok",
+  "detalle": "la lista principal tiene 13 licitaciones"
+ }
+]

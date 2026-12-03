@@ -86,6 +86,14 @@ def load():
     return rows, incl, desc
 
 
+def load_rep():
+    """Republicadas el 24/11 (anexo): solo las que tienen en_anexo = sí."""
+    path = OUT / "republicadas.csv"
+    if not path.exists():
+        return []
+    return [r for r in csv.DictReader(open(path, encoding="utf-8-sig")) if r["en_anexo"] == "sí"]
+
+
 def tags_of(r, d):
     tags = []
     if "licencia" in r["tipos"].split("|"):
@@ -399,10 +407,10 @@ dl.kv{margin:0}dl.kv dt{font-size:.78rem;color:var(--muted);margin-top:8px}dl.kv
 dl.kv.grid{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:0 18px}
 dl.kv.grid dt{margin:0;padding:8px 0;border-bottom:1px solid var(--border)}dl.kv.grid dd{margin:0;padding:8px 0;border-bottom:1px solid var(--border)}
 .sub{color:var(--muted);font-size:.85rem}.sub dl.kv{margin-top:4px}
-.cite{color:var(--muted);font-size:.76rem;margin-left:2px;white-space:normal}
+.cite{color:var(--muted);font-size:.76rem;margin-left:2px;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
 .nc{color:var(--muted);font-style:italic}
 .tw{overflow-x:auto}
-td.mono{white-space:nowrap;font-size:.78rem}.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+td.mono{white-space:nowrap;font-size:.78rem}.rep-table{table-layout:fixed;min-width:1000px}.rep-table th:nth-child(1){width:140px}.rep-table th:nth-child(3){width:150px}.rep-table th:nth-child(4){width:120px}.rep-table th:nth-child(5){width:24%}.rep-table td.num{white-space:normal}.rep-table td.mono{white-space:normal;overflow-wrap:anywhere}.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media print{.clamp3{display:block}}
 table{border-collapse:collapse;width:100%;font-size:.9rem}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border)}
@@ -465,7 +473,7 @@ JS = """
 """
 
 
-def build_html(rows, incl, desc):
+def build_html(rows, incl, desc, rep):
     n = len(incl)
     tot_sin = sum(i["sin"] for i in incl if i["sin"] is not None)
     tot_con = sum(i["con"] for i in incl if i["con"] is not None)
@@ -481,7 +489,7 @@ def build_html(rows, incl, desc):
     alias = lambda i: "Invox" if "invox" in i["row"]["titulo"].lower() else i["row"]["expediente"]
     sum_note = f"suma de {n - len(sin_imp)} de {n}" + (f"; {', '.join(esc(alias(i)) for i in sin_imp)} sin importe en pliegos" if sin_imp else "")
     kpis = [
-        (str(n), "Licitaciones incluidas", f"{len(desc)} descartadas tras revisión"),
+        (str(n), "Licitaciones incluidas", f"{len(desc)} descartadas · {len(rep)} republicadas en anexo"),
         (money(tot_sin), "Importe total sin IVA", sum_note),
         (money(tot_con), "Importe total con IVA", sum_note),
         (f"{abiertas} / {cerradas}", "Abiertas / cerradas a 03/12/2026", "según la fecha de cierre del XML"),
@@ -508,10 +516,28 @@ def build_html(rows, incl, desc):
              '<div class="inner"><div class="tw"><table><thead><tr><th>Expediente</th><th>Licitación</th><th>Base sin IVA</th><th>Momento</th>'
              f'<th>Motivo</th><th>Enlace</th></tr></thead><tbody>{drows}</tbody></table></div></div></details>')
 
+    n_tic_rep = sum(1 for r in rep if r["clasificacion_tic"] == "TIC")
+    rrows = "".join(
+        f'<tr><td class="mono">{esc(r["expediente"])}</td>'
+        f'<td><div class="clamp3">{esc(r["titulo"])}</div><div class="sub">{esc(r["organo"])}</div></td>'
+        f'<td class="num">{text(money(num_es(r["base_sin_iva"]) if r["base_sin_iva"] != NC else None))}'
+        f'<div class="sub">estimado {text(money(num_es(r["valor_estimado"]) if r["valor_estimado"] != NC else None))}</div></td>'
+        f'<td>{esc(r["primer_anuncio"])}<div class="sub">Cierre {esc(r["cierre_fecha"])} · {esc(r["abierta_03_12_2026"])}</div></td>'
+        f'<td>{badge("TIC" if r["clasificacion_tic"] == "TIC" else "Descartada", "ok" if r["clasificacion_tic"] == "TIC" else "soft")}'
+        f'<div>{text(r["motivo_clasificacion"])}</div></td>'
+        f'<td>{text(r["motivo_nuevo_anuncio"])}<div class="sub">{esc(r["evidencia"])}</div>'
+        f'<div class="cite">[{esc(r["fuente"])}]</div></td></tr>' for r in rep)
+    annex_rep = (f'<details class="annex"><summary>Anexo · Republicadas el 24/11 ({len(rep)} candidatas TIC &lt; 70.000 €; {n_tic_rep} TIC)</summary>'
+                 '<div class="inner"><p class="sub">Expedientes cuyo <strong>primer</strong> anuncio de licitación es anterior al 24/11 pero que tienen un nuevo anuncio '
+                 'fechado el 24/11. Se excluyen de la lista principal porque el criterio es la fecha del primer anuncio; se documentan aparte por si el '
+                 'buscador de PLACSP los lista por la fecha del último anuncio. «TIC» = cumplirían importe y temática si se contase esa fecha. '
+                 'El XML no indica el motivo del nuevo anuncio: se muestra la evidencia disponible (documentos, importes, plazo y avisos) y la fuente.</p>'
+                 '<div class="tw"><table class="rep-table"><thead><tr><th>Expediente</th><th>Licitación</th><th>Base sin IVA</th><th>Primer anuncio</th>'
+                 f'<th>Clasificación</th><th>Motivo del nuevo anuncio, evidencia y fuente</th></tr></thead><tbody>{rrows}</tbody></table></div></div></details>') if rep else ""
     cat_opts = "".join(f'<option value="{c}">{CAT_LABEL[c]}</option>' for c in CAT_ORDER if cats[c])
     method = f"""<div class="method"><ul>
 <li><strong>Fuentes:</strong> ZIP mensuales (nov y dic 2026) y feeds en vivo de las sindicaciones 643 (perfiles del contratante) y 1044 (plataformas autonómicas agregadas, sin menores) de PLACSP; pliegos PCAP/PPT enlazados en esos feeds.</li>
-<li><strong>Fecha:</strong> fecha de publicación = primer anuncio de licitación (DOC_CN) de cualquier versión del expediente = 24/11/2026; no se usa el campo «updated».</li>
+<li><strong>Fecha:</strong> fecha de publicación = primer anuncio de licitación (DOC_CN) de cualquier versión del expediente = 24/11/2026; no se usa el campo «updated». Los expedientes republicados el 24/11 que ya se habían publicado antes quedan fuera de la lista principal y se documentan en un anexo aparte.</li>
 <li><strong>Importe:</strong> presupuesto base sin IVA &lt; 70.000 € (también se guardan valor estimado y con IVA; «frontera» = pasa con un criterio y con otro no). Con lotes, un mismo lote debe cumplir importe y temática.</li>
 <li><strong>Temática:</strong> CPV 72*/48* o palabras clave en título/lotes; después clasificación manual y con el pliego: entran desarrollo y mantenimiento de software/web/apps, implantación de plataformas y licencias (incl. SaaS) e IA/datos; quedan fuera hardware, telecomunicaciones, soporte microinformático, ciberseguridad sin desarrollo y consultoría sin entregable de software.</li>
 <li><strong>Reglas:</strong> no se infiere ningún dato («no consta»), cada dato lleva su cita {{documento, página}}; 1 petición/s con User-Agent identificable y caché.</li>
@@ -541,14 +567,14 @@ def build_html(rows, incl, desc):
 <div id="count" role="status"></div></div>
 {cards}
 <div id="empty" class="empty" hidden>Ninguna licitación coincide con los filtros.</div></section>
-<section aria-label="Anexo"><h2>Anexo</h2>{annex}</section>
+<section aria-label="Anexo"><h2>Anexos</h2>{annex}{annex_rep}</section>
 <section aria-label="Metodología"><h2>Metodología</h2>{method}</section>
 <footer>Informe generado automáticamente por <code>src/build_report.py</code> a partir de <code>output/candidatas.csv</code> y <code>output/fase2/*.json</code>.</footer>
 </div><script>{JS}</script></body></html>"""
 
 
 # ------------------------------------------------------------------ XLSX y JSON
-def build_xlsx(incl, desc, path):
+def build_xlsx(incl, desc, rep, path):
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
@@ -623,10 +649,19 @@ def build_xlsx(incl, desc, path):
               r["activadores"].replace("|", ", "), r["enlace_placsp"]] for r in desc]
     sheet(ws3, ["Expediente", "Órgano", "Título", "Base sin IVA (€)", "Momento", "Motivo", "CPV", "Activadores", "Enlace PLACSP"],
           drows, [22, 34, 48, 16, 20, 80, 28, 30, 40], money_cols=(4,), link_cols=(9,))
+    ws4 = wb.create_sheet("Republicadas")
+    rr = [[r["expediente"], r["organo"], r["titulo"], num_es(r["base_sin_iva"]) if r["base_sin_iva"] != NC else NC,
+           num_es(r["valor_estimado"]) if r["valor_estimado"] != NC else NC, r["primer_anuncio"], r["fechas_DOC_CN"],
+           r["cierre_fecha"], r["abierta_03_12_2026"], r["clasificacion_tic"], r["motivo_clasificacion"],
+           r["motivo_nuevo_anuncio"], r["evidencia"], r["fuente"], r["enlace_placsp"]] for r in rep]
+    sheet(ws4, ["Expediente", "Órgano", "Título", "Base sin IVA (€)", "Valor estimado (€)", "Primer anuncio", "Fechas DOC_CN",
+                "Cierre", "Estado a 03/12/2026", "Clasificación", "Motivo de la clasificación", "Motivo del nuevo anuncio 24/11",
+                "Evidencia", "Fuente", "Enlace"], rr, [18, 32, 44, 15, 15, 13, 38, 12, 14, 14, 60, 50, 60, 60, 40],
+          money_cols=(4, 5), link_cols=(15,))
     wb.save(path)
 
 
-def build_json(incl, desc, path):
+def build_json(incl, desc, rep, path):
     out = {
         "generado": datetime.now().isoformat(timespec="seconds"),
         "titulo": "Licitaciones TIC publicadas el 24/11/2026 (< 70.000 €)",
@@ -651,15 +686,19 @@ def build_json(incl, desc, path):
             "pliegos": it["d"]})
     out["descartadas"] = [{"expediente": r["expediente"], "titulo": r["titulo"], "organo": r["organo"],
                            "motivo": r["motivo_clasificacion"], "enlace_placsp": r["enlace_placsp"]} for r in desc]
+    out["republicadas_24_11"] = {
+        "criterio": "Primer anuncio de licitación anterior al 24/11 con un nuevo anuncio fechado el 24/11; fuera de la lista principal.",
+        "expedientes": [dict(r) for r in rep]}
     Path(path).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def main():
     rows, incl, desc = load()
-    (OUT / "informe.html").write_text(build_html(rows, incl, desc), encoding="utf-8")
-    build_xlsx(incl, desc, OUT / "licitaciones.xlsx")
-    build_json(incl, desc, OUT / "licitaciones.json")
-    print(f"informe.html, licitaciones.xlsx y licitaciones.json generados: {len(incl)} incluidas, {len(desc)} descartadas")
+    rep = load_rep()
+    (OUT / "informe.html").write_text(build_html(rows, incl, desc, rep), encoding="utf-8")
+    build_xlsx(incl, desc, rep, OUT / "licitaciones.xlsx")
+    build_json(incl, desc, rep, OUT / "licitaciones.json")
+    print(f"informe.html, licitaciones.xlsx y licitaciones.json generados: {len(incl)} incluidas, {len(desc)} descartadas, {len(rep)} republicadas")
 
 
 if __name__ == "__main__":
