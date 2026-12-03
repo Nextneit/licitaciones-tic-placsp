@@ -81,7 +81,7 @@
    {
     "criterio": "Valoración económica (precio)",
     "puntos": "hasta 80 (80 %)",
-    "como_se_calcula": "Proporcional a la oferta más baja: (OfM / OfP) x PUN, siendo PUN los puntos del criterio precio, OfM el importe de la oferta menor válida y OfP el importe de la oferta del licitador. Oferta por precios máximos unitarios según modelo de oferta económica (MODELO OFERTA.xlsx, no leído).",
+    "como_se_calcula": "Proporcional a la oferta más baja: (OfM / OfP) x PUN, siendo PUN los puntos del criterio precio, OfM el importe de la oferta menor válida y OfP el importe de la oferta del licitador. Oferta por precios máximos unitarios según modelo de oferta económica (MODELO OFERTA.xlsx, ver observaciones).",
     "cita": {
      "documento": "PCAP 01_PCAP.txt",
      "pagina": 12
@@ -212,8 +212,8 @@
   {
    "rol": "ADICIONAL",
    "fichero": "MODELO OFERTA.xlsx",
-   "estado": "error",
-   "paginas": 0
+   "estado": "leido",
+   "paginas": 1
   }
  ],
  "observaciones": [

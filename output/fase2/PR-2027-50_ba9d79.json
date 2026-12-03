@@ -157,7 +157,7 @@
  ],
  "observaciones": [
   "El PCAP no indica fecha ni hora de cierre de ofertas; solo consta en el XML, por lo que no se puede contrastar.",
-  "El XML no trae importe con IVA (null); el pliego sí: 17.225,32 EUR (no es una contradicción).",
+  "El XML no trae importe con IVA (vacío); el pliego sí: 17.225,32 EUR (no es una contradicción).",
   "Sin lotes (PCAP apartado A1: 'No')."
  ]
 }

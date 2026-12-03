@@ -178,7 +178,7 @@
  ],
  "observaciones": [
   "El PCAP (01) es el pliego general de suministros de la US; las características específicas (importes, plazos, pago, baremo) están en 05_ADICIONAL (Anexos I, II, III, IV).",
-  "El pliego no fija el plazo de presentación; remite al anuncio, así que cierre.regla_pliego.tipo = null y el cierre sale solo del XML (2026-12-10 18:00).",
+  "El pliego no fija el plazo de presentación; remite al anuncio, así que no hay regla de cierre comprobable y el cierre sale solo del XML (2026-12-10 18:00).",
   "Anualidad 2027: 21.098,00 EUR + 4.031,83 EUR (IVA no deducible 9%) = 25.129,83 EUR (RC 25.130,00 EUR), distinta del total con IVA del presupuesto de licitación (25.528,58 EUR).",
   "Fecha de entrega 11/11/2026 ya anterior a la publicación del anuncio (24/11/2026); el pliego dice 'o fecha de formalización si fuese posterior'.",
   "Solvencia (Anexo IV): volumen anual de negocios al menos 1 vez el valor estimado (21.098 EUR); experiencia: importe anual acumulado en el año de mayor ejecución >= 50% del valor estimado, en los tres últimos años. No se exige acreditarla si consta en ROLECE o Registro de Licitadores de Andalucía; se permite empresas no inscritas.",

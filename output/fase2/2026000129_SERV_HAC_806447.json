@@ -6,12 +6,11 @@
  "clasificacion": {
   "decision": "INCLUIDA",
   "tipos": [
-   "software",
-   "licencia"
+   "software"
   ],
   "tipo_principal": "software",
-  "cambio_respecto_fase1": true,
-  "motivo": "Se mantiene INCLUIDA, pero se añade la etiqueta 'licencia': ambos lotes son mantenimiento de licencias de software de terceros (VIDsigner, Evalos 8) con soporte, suministro de nuevas versiones/parches, mantenimiento correctivo, preventivo y adaptativo, y bolsa de 50 horas anuales de servicio técnico especializado (lote 2). Es mantenimiento de software de fabricante, sin desarrollo a medida expreso.",
+  "cambio_respecto_fase1": false,
+  "motivo": "Se mantiene INCLUIDA como software: ambos lotes son mantenimiento de software de terceros (VIDsigner, Evalos 8) con soporte, suministro de nuevas versiones/parches, mantenimiento correctivo, preventivo y adaptativo, y bolsa de 50 horas anuales de servicio técnico especializado (lote 2). Es un servicio de mantenimiento, no un suministro de licencias, por lo que no lleva la etiqueta «licencia».",
   "cita": {
    "documento": "PPT 02_PPT.txt",
    "pagina": 5
@@ -307,20 +306,20 @@
   {
    "rol": "ADICIONAL",
    "fichero": "Dec Responsable.doc",
-   "estado": "error",
-   "paginas": 0
+   "estado": "leido",
+   "paginas": 1
   },
   {
    "rol": "ADICIONAL",
    "fichero": "Anexo II.doc",
-   "estado": "error",
-   "paginas": 0
+   "estado": "leido",
+   "paginas": 1
   },
   {
    "rol": "ADICIONAL",
    "fichero": "Mod Proposicion.doc",
-   "estado": "error",
-   "paginas": 0
+   "estado": "leido",
+   "paginas": 1
   }
  ],
  "observaciones": [

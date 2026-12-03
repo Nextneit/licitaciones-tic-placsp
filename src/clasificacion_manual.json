@@ -112,18 +112,14 @@
   "motivo": "Suministro de una plataforma de gestión de clubs de lectura virtuales (software) y licencias de ebooks",
   "confianza": "media",
   "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura vir",
-  "tipos_extra": [
-   "licencia"
-  ]
+  "tipos_extra": []
  },
  "2026000129/SERV/HAC|L01090597": {
   "decision": "INCLUIDA",
   "motivo": "Mantenimiento de aplicaciones de software (firma biométrica VIDsigner y control de presencia Evalos 8)",
   "confianza": "alta",
   "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas ",
-  "tipos_extra": [
-   "licencia"
-  ]
+  "tipos_extra": []
  },
  "962/2026|18599_18600_18601": {
   "decision": "DESCARTADA",

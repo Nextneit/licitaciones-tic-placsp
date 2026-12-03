@@ -171,7 +171,7 @@
   "Duración XML '18 MON' coincide con el pliego (1 año y 6 meses).",
   "Prórrogas: la cláusula cuarta remite al apartado D del cuadro de características, que no recoge ninguna prórroga; se registra 'no consta'.",
   "El xatbot se instala exclusivamente sobre sistemas municipales on premise (portal empleado epsilon RH de Grupo Castilla) en 6 meses (PPT p. 5).",
-  "Plazo de presentación relativo a la publicación del anuncio: fecha de publicación XML 2026-11-24 y cierre XML 2026-12-09 23:59; el código debe verificar la coherencia con festivos.",
-  "Etiqueta 'web' retirada respecto a fase 1 (ver clasificacion.motivo); decisión marginal."
+  "Plazo de presentación relativo a la publicación del anuncio: fecha de publicación XML 2026-11-24 y cierre XML 2026-12-09 23:59; la coherencia con festivos se muestra en el bloque «Cierre».",
+  "Etiqueta 'web' retirada respecto a fase 1 (ver «Clasificación» en los datos básicos); decisión marginal."
  ]
 }

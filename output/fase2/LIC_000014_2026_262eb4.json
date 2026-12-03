@@ -363,7 +363,7 @@
  ],
  "observaciones": [
   "Pliegos en catalán; los textos literales se copian en catalán.",
-  "El plazo de presentación el PCAP lo remite al Anunci de licitació (no leído): regla_pliego sin n/tipo. El PCAP añade que si el último día es sábado, domingo o festivo se prorroga hasta las 23:59 del primer día hábil siguiente (pág. 14). El XML indica cierre 2026-12-09 23:59 (duración XML '14 DAY').",
+  "El plazo de presentación el PCAP lo remite al Anunci de licitació (no disponible): sin regla de cierre comprobable. El PCAP añade que si el último día es sábado, domingo o festivo se prorroga hasta las 23:59 del primer día hábil siguiente (pág. 14). El XML indica cierre 2026-12-09 23:59 (duración XML '14 DAY').",
   "Baremo solo por precio y sin diferencias entre lotes; la fórmula usa 'preu de licitació' sin precisar si es por lote o unitario.",
   "El PCAP incluye el CPV 30237270-2 (maletines para portátiles) que no figura en el XML; el XML repite los mismos 9 CPV en todos los lotes. Sin impacto en la clasificación.",
   "Sin garantía provisional, definitiva ni complementaria. Sin prórrogas ni modificaciones previstas (valor estimado = presupuesto base).",

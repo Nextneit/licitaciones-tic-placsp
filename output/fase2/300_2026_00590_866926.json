@@ -6,12 +6,11 @@
  "clasificacion": {
   "decision": "INCLUIDA",
   "tipos": [
-   "software",
-   "licencia"
+   "software"
   ],
-  "tipo_principal": "licencia",
-  "cambio_respecto_fase1": true,
-  "motivo": "Se confirma INCLUIDA, pero se añade la etiqueta 'licencia' y el principal pasa de software a licencia: el objeto es el arrendamiento (SaaS) de una plataforma web ya existente con mantenimiento, soporte, personalización y licencias de ebooks; no hay desarrollo a medida. Es frontera: parte del valor son licencias/contenidos (ebooks) y no software.",
+  "tipo_principal": "software",
+  "cambio_respecto_fase1": false,
+  "motivo": "Se confirma INCLUIDA como software: el objeto es el arrendamiento (SaaS) de una plataforma web ya existente con mantenimiento, soporte y personalización, más licencias de ebooks; no hay desarrollo a medida. Caso límite de clasificación (parte del valor son licencias de contenidos, no de software), no frontera de importe; por eso no lleva la etiqueta «licencia».",
   "cita": {
    "documento": "PPT 02_PPT.txt",
    "pagina": 1
@@ -176,7 +175,7 @@
   "El pliego no fija plazo de presentación; remite al anuncio de licitación (cierre solo en XML: 2026-12-11 23:59).",
   "Procedimiento abierto simplificado sumario; criterios 100% automáticos, sin juicio de valor.",
   "Anexo I indica 'Incluye mantenimiento: NO' en el presupuesto, mientras el PPT (obj. y ap. 3) incluye el mantenimiento de la plataforma; revisar.",
-  "Es un arrendamiento/suministro (CPV 30211300 Plataformas informáticas) con gran componente de licencias de contenidos; sin desarrollo a medida. Clasificación frontera: mantenida INCLUIDA por ser SaaS.",
+  "Es un arrendamiento/suministro (CPV 30211300 Plataformas informáticas) con gran componente de licencias de contenidos; sin desarrollo a medida. Clasificación límite: mantenida INCLUIDA por ser SaaS.",
   "Prórroga: 'Podrá prorrogarse hasta 24 meses'; el XML solo da 24 MON de duración y el valor estimado (57.641,92) equivale a 2 x PBL, es decir incluye la prórroga. Coherente.",
   "Condición especial de ejecución social: formación de al menos 3 h al personal de asistencia técnica en los 3 primeros meses (p. 45).",
   "Aviso: el inicio previsto (1 dic 2026) es anterior al cierre de ofertas (11 dic 2026) y a la adjudicación; las anualidades solo recogen 2027 y 2028 (2026: 0,00 EUR).",

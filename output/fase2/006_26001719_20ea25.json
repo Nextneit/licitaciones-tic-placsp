@@ -207,7 +207,7 @@
  "observaciones": [
   "El plazo de 30 días naturales del pliego se cuenta desde el envío del anuncio a la OPUE (fecha no consta en los documentos); el cierre real se toma del XML (2026-12-28 12:00).",
   "El PCAP se numera 'Pàgina n de 59' en cabecera pero el manifiesto indica 65 páginas; las citas usan los marcadores === PÁGINA n === del texto.",
-  "El XML no informa importe con IVA (null); el PCAP indica 70.124,10 EUR. Importe sin IVA y valor estimado (278.178,24) coinciden con el XML.",
+  "El XML no informa importe con IVA (vacío); el PCAP indica 70.124,10 EUR. Importe sin IVA y valor estimado (278.178,24) coinciden con el XML.",
   "Frontera: CPV 72220000 consultoría en sistemas; no hay entregable de software, aunque el perfil requiere Drupal y se cita el contrato de mantenimiento web solo como objeto de supervisión.",
   "Fórmula del precio (C1) transcrita de imagen, p. 21 (la imagen escribe 'preu unitati màx', errata del original): página renderizada a PNG y leída visualmente (sin OCR automático)."
  ]

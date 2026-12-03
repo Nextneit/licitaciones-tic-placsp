@@ -66,11 +66,10 @@
   - Datos: el XML de los feeds NO trae descripción del objeto (solo título y títulos de lote), así que las palabras clave se buscan ahí.
   - Clasificación: reglas + revisión manual en `src/clasificacion_manual.json` (campo `confianza`).
   - Regla de fecha ampliada: primer DOC_CN en cualquier medio; si difiere del de Perfil del contratante se incluye como `frontera_fecha`.
-- [x] Fase 2 – Pliegos (`docs/fases/fase2_pliegos.md`): 16 licitaciones analizadas en `output/fase2/` (resumen en `output/fase2_resumen.md`). Estado final: 13 INCLUIDAS, 0 DUDOSAS, 15 DESCARTADAS. **Pendiente de visto bueno del usuario antes de la fase 3.**
+- [x] Fase 2 – Pliegos (`docs/fases/fase2_pliegos.md`): 16 licitaciones analizadas en `output/fase2/` (resumen en `output/fase2_resumen.md`). Estado final: 13 INCLUIDAS, 0 DUDOSAS, 15 DESCARTADAS.
   - Código: `src/extract_pliegos.py` (descarga/extracción pdf, docx, xlsx, doc, html; sin OCR: tesseract no instalable sin sudo), `src/calendario.py` (festivos y plazos), `python -m src.main --fase 2` (preparación + cálculo de `cierre.coherente`). El análisis lo hacen subagentes (prompt en `docs/fases/fase2_subagente_prompt.md`).
   - Campos de cada JSON: 4 bloques + `clasificacion`, `cierre` (`fecha_hora` del XML, `regla_pliego`, `coherente`), `discrepancias_xml_pliego`, `observaciones`.
   - Fórmulas en imagen transcritas a mano (PNG, `render_page_png`) con `"fuente": "transcrito de imagen, p. X"`; duraciones distintas PCAP/PPT en `cuanto_pagan.duraciones_pcap_ppt`.
   - Limitaciones: `PcPG/2026/829652` sin pliegos (robots.txt de contratosdegalicia.gal lo prohíbe; importes XML incoherentes 24.000/29.040). Sin OCR automático.
-  - Regenerar resumen: `python -m src.resumen_fase2`.
-- [ ] Fase 3 – Entregables (`docs/fases/fase3_entregables.md`)
+- [x] Fase 3 – Entregables (`docs/fases/fase3_entregables.md`): `python -m src.main --fase 3` genera `output/informe.html`, `licitaciones.xlsx` y `licitaciones.json` con `src/build_report.py` (sin datos a mano). Capturas y comprobaciones de maqueta con `python -m src.capturas` (Playwright) en `docs/img/`. **Pendiente de revisión del usuario.**
 - [ ] Fase 4 – Verificación (`docs/fases/fase4_verificacion.md`)

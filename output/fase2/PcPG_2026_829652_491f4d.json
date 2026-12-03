@@ -117,7 +117,7 @@
  "observaciones": [
   "Pliegos no descargados: el XML de PLACSP no trae URLs de documentos. La ficha está en contratosdegalicia.gal, cuyo robots.txt (user-agent *) tiene 'disallow: /' y solo permite /portada.jsp, /inicio.jsp, /preguntas.jsp, /subscricion e /instrucciones.jsp; la ruta /licitacion?N=… no está permitida, así que no se descargan los pliegos. Todo lo no extraíble del XML figura como 'no consta'.",
   "Clasificación apoyada solo en título y CPV 48000000; confianza razonable (suscripciones de software comercial), pero el alcance real no está verificado con pliego.",
-  "Lote 0 sin importe ni CPV propios en el XML. Cierre según XML: 2026-12-11 14:00:00 (cierre_xml); no hay regla del pliego para contrastarlo. Procedimiento XML código 9.",
-  "Importes del XML incoherentes: valor estimado 24.000 y 'sin IVA' 29.040 (ver cuanto_pagan.importes_xml)."
+  "Lote 0 sin importe ni CPV propios en el XML. Cierre según XML: 2026-12-11 14:00:00 (XML); no hay regla del pliego para contrastarlo. Procedimiento XML código 9.",
+  "Importes del XML incoherentes: valor estimado 24.000 y 'sin IVA' 29.040 (ver «Importes xml» en «Cuánto pagan»)."
  ]
 }

@@ -102,6 +102,9 @@ def main():
                 break
         elif f == "2":
             fase2()
+        elif f == "3":
+            from . import build_report
+            build_report.main()
         else:
             sys.exit(f"Fase {f} aún no implementada.")
 

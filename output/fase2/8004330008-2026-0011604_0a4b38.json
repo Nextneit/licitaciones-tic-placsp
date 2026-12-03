@@ -264,7 +264,7 @@
   "Sin lotes: el PCAP justifica no dividir en lotes (pág. 2).",
   "Sin criterios de juicio de valor: 100 puntos automáticos (20 precio + 80 mejoras). Las mejoras de IA (chatbot, clasificación automática, mantenimiento predictivo) son solo puntuables, no obligatorias; el cuadro de baremo suma 20+10+15+30+15+10=100.",
   "Incoherencia interna en el pliego: el título/objeto dice SaaS, pero PPT pág. 5-6 indica instancia 'On-Premise' de GLPI aprovisionada en cloud privado del adjudicatario (licencia GLPI Network Standard); no afecta a la clasificación.",
-  "Importe con IVA no consta en el XML (con_iva null); el valor con IVA (69.696,00 €) procede del PCAP.",
+  "Importe con IVA no consta en el XML (importe con IVA vacío); el valor con IVA (69.696,00 €) procede del PCAP.",
   "Desglose anual del presupuesto (PCAP Anexo II, pág. 32): licencia 3.600 € + hosting 4.800 € + mantenimiento avanzado 6.000 € = 14.400 € sin IVA; plazo de garantía 6 meses; revisión de precios: NO (PCAP pág. 5).",
   "Baja temeraria: el pliego no remite al RGLCAP sino que define parámetros propios en el Anexo XII (págs. 43-44)."
  ]
